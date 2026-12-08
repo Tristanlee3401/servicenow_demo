@@ -79,3 +79,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Tue Dec 08 AUDIT: a .now.ts file outside src/fluent is silently ignored (build exit 0, record missing from dist). Count the built records after every build.
 - Tue Dec 08 AUDIT: the scaffold editor files (src/jsconfig*.json, .vscode) are not needed by the build. dist was identical without them.
 - GAP: the platform only shows if top-level functions in a widget server script work once installed.
+- Tue Dec 08 FLUENT RULE: .now.ts files are declarative only. Tested in a scratch project: let, if, for, function declarations, ternaries and object spread are rejected by the compiler. A const string or object and a template literal without substitutions work.
+- Tue Dec 08 FLUENT RULE: an arrow function called inside a column compiled with exit 0 but its value was missing from every built file. Not inspected further. Exit 0 is not proof: after every build, count the built records and spot-check one value.
+- NOTE: logic stays outside Fluent files: the widget server script (procedural) and the parser (pure function). The scaffold example showed the seam: a declarative BusinessRule({...}) with script: pointing at a module function.
