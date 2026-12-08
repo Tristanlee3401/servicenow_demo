@@ -20,3 +20,11 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - OPEN: PDI admin password rotation (exposed in chat on Dec 08)
 - OPEN: can Node run src/server modules in tests, given import/export syntax and no "type" in package.json?
 - Tue Dec 08 11:30: style follows the scaffold (4 spaces, no semicolons, single quotes). Names follow snake_case with full words. No .editorconfig.
+- Tue Dec 08 11:44: npm view shows @servicenow/sdk latest is 4.14.4 and @servicenow/glide latest is 27.0.5, equal to our pins. No newer SDK exists.
+- Tue Dec 08 11:59: npm ls shows every deprecated package is transitive, via sdk-api, sdk-build-plugins and libxmljs2. None come from our code.
+- Tue Dec 08 12:04: @swc/core, libxmljs2 and @parcel/watcher all load. The 3 install scripts are not needed on this machine. Nothing approved or denied.
+- Tue Dec 08 12:05: npm audit reports 21 vulnerabilities (11 moderate, 10 high) in fast-xml-parser, glob, joi, minimatch, tar, undici and zod. Only tar has a non-breaking fix.
+- GAP: every other advisory can only be fixed with `npm audit fix --force`, which installs @servicenow/sdk@4.12.2 (older than the pinned 4.14.4). Rejected.
+- GAP: undici (high) is inside @servicenow/sdk-cli. Inferred: the CLI uses it to reach the instance. Run install only from a trusted network and rotate the admin password after submission.
+- Tue Dec 08 12:05: src/fluent/generated/keys.ts holds 5 Now.ID mappings, including the example's br0 and cs0. Committed.
+- OPEN: clean-clone test (npm ci and npm run build) to prove the skipped install scripts do not matter elsewhere
