@@ -5,6 +5,22 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    acl_demo_create: {
+                        table: 'sys_security_acl'
+                        id: '0b7ed41ad35344aeaea34a5913e734e5'
+                    }
+                    acl_demo_delete: {
+                        table: 'sys_security_acl'
+                        id: 'a0b26b59959a48d5894bff2d47f2d81e'
+                    }
+                    acl_demo_read: {
+                        table: 'sys_security_acl'
+                        id: 'f7bea9ad92bf450fbc6f42377d28d1a3'
+                    }
+                    acl_demo_write: {
+                        table: 'sys_security_acl'
+                        id: 'fa9def67ab6545f49f070aa48a6bd082'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '9452ab69f67c45ac9b801fa3fee5b40d'
@@ -40,11 +56,44 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '092c3a14b00040f0a9f910c255004152'
+                        key: {
+                            sys_security_acl: 'f7bea9ad92bf450fbc6f42377d28d1a3'
+                            sys_user_role: {
+                                id: '8f3282f51ea74369ac69529c5eb69952'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_user'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: '12b38ee04edb494694763cdf5f4fe9b2'
+                        key: {
+                            name: 'x_snc_demo_sidebar.demo_maintainer'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '1ba6dfc75c4e4aa5986491252939a5e6'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'persona_role'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '2913638ebbbf4f668504b0960342cf89'
+                        key: {
+                            sys_security_acl: 'a0b26b59959a48d5894bff2d47f2d81e'
+                            sys_user_role: {
+                                id: '12b38ee04edb494694763cdf5f4fe9b2'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_maintainer'
+                                }
+                            }
                         }
                     },
                     {
@@ -132,6 +181,26 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '8585e6e1935947e7b59f05f3d5fc88c5'
+                        key: {
+                            sys_security_acl: '0b7ed41ad35344aeaea34a5913e734e5'
+                            sys_user_role: {
+                                id: '12b38ee04edb494694763cdf5f4fe9b2'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_maintainer'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: '8f3282f51ea74369ac69529c5eb69952'
+                        key: {
+                            name: 'x_snc_demo_sidebar.demo_user'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '8fd6559ff254464a92365e5965f5be41'
                         key: {
@@ -181,6 +250,24 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_user_role_contains'
+                        id: 'b2232a38ab1b471db064cd85cd69caae'
+                        key: {
+                            role: {
+                                id: '12b38ee04edb494694763cdf5f4fe9b2'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_maintainer'
+                                }
+                            }
+                            contains: {
+                                id: '8f3282f51ea74369ac69529c5eb69952'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'b2ef482a34ad471d83f5c8475502acc6'
                         key: {
@@ -223,6 +310,19 @@ declare global {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'customer_logo'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'f385b7a7de3548f79dcebbec68a52709'
+                        key: {
+                            sys_security_acl: 'fa9def67ab6545f49f070aa48a6bd082'
+                            sys_user_role: {
+                                id: '12b38ee04edb494694763cdf5f4fe9b2'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_maintainer'
+                                }
+                            }
                         }
                     },
                     {
