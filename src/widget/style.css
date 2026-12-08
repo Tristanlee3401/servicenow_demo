@@ -1,0 +1,17 @@
+.sidebar {
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: 16px;
+	font-family: system-ui, monospace;
+	color: #000000;
+	background: #FFFFFF;
+	overflow-wrap: anywhere;
+}
+
+.sidebar pre {
+	white-space: pre-wrap;
+}
+
+.error_message {
+	font-weight: bold;
+}
