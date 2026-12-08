@@ -31,3 +31,12 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Tue Dec 08 12:12: npm audit fix --dry-run changed nothing, so the tar fix reported by npm audit is not applicable. tar is pinned inside node-gyp (via libxmljs2), so npm cannot move it. All 21 advisories are unfixable from this project. No dependency changed.
 - GAP: 21 npm advisories (11 moderate, 10 high) in the SDK tree, all unfixable here. The only fix offered is npm audit fix --force, which installs SDK 4.12.2 (older than the pin).
 - PDI instance URL: https://dev509982.service-now.com/
+- Tue Dec 08 12:13: clean-clone test (git clone, npm ci, npm run build) exited 0 with no install scripts approved. git status in the clone was empty, so the build reproduces src/fluent/generated/keys.ts byte for byte.
+- CLOSED: install scripts are not needed to build. keys.ts is reproducible, so committing it was right.
+- Tue Dec 08 12:15: read SDK 4.14.4 docs with `now-sdk explain` (needs no credentials). Widget server scripts cannot import modules. Pattern documented by the SDK: ES module + thin Script Include that calls require(). SPTheme header and footer are optional. SPPage takes a roles list. Now.attach() attaches images at build time.
+- GAP: portal, page and widget identifiers must start with the app scope per the SDK guide, so the sidebar link is long.
+- OPEN: where does the build put server modules in dist/, and what require() path does the bridge need?
+- OPEN: does a theme with no header render a bare page?
+- OPEN: does /x_snc_demo_sidebar?demo=<sys_id> load the home page without an id parameter?
+- Tue Dec 08 12:28: PDI build name is Brazil (reported by Tristan from stats.do).
+- CLOSED: PDI build is Brazil.
