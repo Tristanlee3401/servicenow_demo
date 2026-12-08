@@ -7,62 +7,98 @@ declare global {
                 explicit: {
                     access_control_create: {
                         table: 'sys_security_acl'
-                        id: '98cdb25ec885415785e88ddbb16c5f65'
+                        id: 'f30964e1fdb743d79561c742db3ccba5'
                     }
                     access_control_delete: {
                         table: 'sys_security_acl'
-                        id: 'c641425396534afb98439014007eca7c'
+                        id: '1ab27295a29c43d09b90414fbf4f7678'
                     }
                     access_control_read: {
                         table: 'sys_security_acl'
-                        id: '17c4d02eba8a463687280152ea3fc9bc'
+                        id: '28f9db93cda144aeb7e13e4b98d719b2'
                     }
                     access_control_write: {
                         table: 'sys_security_acl'
-                        id: 'ed962f5045aa456ba449a4d53036664c'
+                        id: '6397a564ca7b47bc938dba1a376e6a5e'
                     }
                     bom_json: {
                         table: 'sys_module'
-                        id: 'e85076d229824843bebe47cd68be9ed7'
+                        id: '95c365e6d3f84a4b9bd3d90023c1758a'
                     }
                     package_json: {
                         table: 'sys_module'
-                        id: '9fb2768035e346ee9be65af7858d5722'
+                        id: 'a49d894c713f4f478a91400879e76d16'
                     }
                 }
                 composite: [
                     {
-                        table: 'sys_dictionary'
-                        id: '0daebe0fb2e6425b854e46b5536c3fdc'
+                        table: 'sys_documentation'
+                        id: '161143073de94b7abdada523f7c9c8f5'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'flow_steps'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_choice'
+                        id: '1d3fd8f1efad463383743fca5cce62e2'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'layout'
+                            value: 'persona_card'
+                            language: 'en'
+                            dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: '22fc1714cfbd470ba83c075b51e9b68e'
+                        key: {
+                            name: 'x_snc_demo_sidebar.demo_user'
                         }
                     },
                     {
                         table: 'sys_security_acl_role'
-                        id: '11126efe52f142f4b6ebf908fea7f7d1'
+                        id: '2df276c0d7af4c73a5fb088d7f52c6ff'
                         key: {
-                            sys_security_acl: '17c4d02eba8a463687280152ea3fc9bc'
+                            sys_security_acl: 'f30964e1fdb743d79561c742db3ccba5'
                             sys_user_role: {
-                                id: 'a76f2cc9382048049a8c1bf30f433f8c'
+                                id: '90410208f86d42eebf595c3282c000c9'
                                 key: {
-                                    name: 'x_snc_demo_sidebar.demo_user'
+                                    name: 'x_snc_demo_sidebar.demo_maintainer'
                                 }
                             }
                         }
                     },
                     {
                         table: 'sys_dictionary'
-                        id: '17f5f793fd49425b974676af57dc8579'
+                        id: '31da4130872d4c4bbe1266bcf6142746'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
-                            element: 'persona_photo'
+                            element: 'NULL'
                         }
                     },
                     {
                         table: 'sys_documentation'
-                        id: '1903b32d6f8c4f8e95748e521ee3d6bf'
+                        id: '3fba5b50fda44820880b150fe30fcfd9'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'customer_logo'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '406a871580244f1e9598aec1941289cc'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'persona_name'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '46fc5db5737441fa8f89c725d1b31075'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'active'
@@ -70,8 +106,25 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_choice_set'
+                        id: '4fab493c9ca842fea85b43489cd60364'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'layout'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
-                        id: '1f4b521566a4469ca946b9690087f912'
+                        id: '523c3156a02f4e1da01934eefce47573'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'persona_role'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '5d5283989c504a789ef4c73d770ca686'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'persona_name'
@@ -79,171 +132,125 @@ declare global {
                         }
                     },
                     {
-                        table: 'sys_documentation'
-                        id: '288cab43d5894fad83d27d38befff847'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'persona_role'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_choice_set'
-                        id: '2c636a6b8c6c4340945af743f3b16cb5'
+                        table: 'sys_dictionary'
+                        id: '6dbe8e41f8844cc69054aef3f7ab88e3'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'layout'
                         }
                     },
                     {
+                        table: 'sys_security_acl_role'
+                        id: '6ff6512d89374aac857a85fc8b18b736'
+                        key: {
+                            sys_security_acl: '1ab27295a29c43d09b90414fbf4f7678'
+                            sys_user_role: {
+                                id: '90410208f86d42eebf595c3282c000c9'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_maintainer'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
-                        id: '2fd8db48316c40c38a5cd34b850bb745'
+                        id: '78f51b939b24427cb24ce3fad3da9ea2'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'customer_logo'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '7a08eb3c4d6b483da016ccb195d36a2b'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'scenario_subtitle'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '7c9dc8e4bba1417fbb1f66fcc8217ec8'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'customer_name'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '80309f93fc7b457584bcead012621a62'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'persona_photo'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '84266514488b4da29f18430bdf96897e'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'persona_photo'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '8fe27af9034448f9a56ec94657a4fb4a'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'NULL'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_user_role'
+                        id: '90410208f86d42eebf595c3282c000c9'
+                        key: {
+                            name: 'x_snc_demo_sidebar.demo_maintainer'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '90f06be2bb5c43be876bfe1f7fb6a25b'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'active'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'a623ad6bb9e8430a93ba95dec2153d11'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'scenario_title'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'b4f747bef044494e9a1544dc9e4ffbc7'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'persona_role'
                         }
                     },
                     {
-                        table: 'sys_dictionary'
-                        id: '30ae528b28a24d6c8c644642aaffc10b'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'customer_name'
-                        }
-                    },
-                    {
-                        table: 'sys_dictionary'
-                        id: '30db74aeece64f2b824ce9f2402175a0'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'scenario_subtitle'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: '347c1f4330054c3592019babba859bc6'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'customer_name'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: '3720ffd130f24db69c578270d86dcc15'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'scenario_title'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: '377345ef183c43a68ffefa40c100c853'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'customer_logo'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_security_acl_role'
-                        id: '389cbca34b9045f9a29825ce78d2e8da'
-                        key: {
-                            sys_security_acl: 'c641425396534afb98439014007eca7c'
-                            sys_user_role: {
-                                id: 'be9a46b6cb9b4d059800e09e62367934'
-                                key: {
-                                    name: 'x_snc_demo_sidebar.demo_maintainer'
-                                }
-                            }
-                        }
-                    },
-                    {
-                        table: 'sys_user_role_contains'
-                        id: '3a8fc78dc4924762b73c35bfedbf6bf2'
-                        key: {
-                            role: {
-                                id: 'be9a46b6cb9b4d059800e09e62367934'
-                                key: {
-                                    name: 'x_snc_demo_sidebar.demo_maintainer'
-                                }
-                            }
-                            contains: {
-                                id: 'a76f2cc9382048049a8c1bf30f433f8c'
-                                key: {
-                                    name: 'x_snc_demo_sidebar.demo_user'
-                                }
-                            }
-                        }
-                    },
-                    {
-                        table: 'sys_dictionary'
-                        id: '52022a4e2c67475f97e1eb3cbdf0caa9'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'customer_logo'
-                        }
-                    },
-                    {
                         table: 'sys_db_object'
-                        id: '53fa8e11ef1943629a2de171f9615885'
+                        id: 'b53f8e6542ee4be4be4fd2e3a149b8ab'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: '6b9bb622946449039d393f5f5981fb7c'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'flow_steps'
-                            language: 'en'
                         }
                     },
                     {
                         table: 'ua_table_licensing_config'
-                        id: '8dff723e86cd45539112ebd0e95319e2'
+                        id: 'b5a76eebeca14c29aac984363ebe8a6f'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: '94dd9cbaf5c2486faacb3dd425138252'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'NULL'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: '993ead9ed52f4f209777f23e81718de8'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'scenario_subtitle'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_user_role'
-                        id: 'a76f2cc9382048049a8c1bf30f433f8c'
-                        key: {
-                            name: 'x_snc_demo_sidebar.demo_user'
-                        }
-                    },
-                    {
-                        table: 'sys_dictionary'
-                        id: 'bb3631b75ed842c6bc13cfd5e636025d'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'NULL'
                         }
                     },
                     {
                         table: 'sys_choice'
-                        id: 'bc00ab4e11d440ec8193c000989bdf3b'
+                        id: 'bc0a3cb0a61e40b595d79373e7dd8719'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'layout'
@@ -253,69 +260,68 @@ declare global {
                         }
                     },
                     {
-                        table: 'sys_dictionary'
-                        id: 'bd1728df006a452ea983366fba68da7e'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'active'
-                        }
-                    },
-                    {
-                        table: 'sys_user_role'
-                        id: 'be9a46b6cb9b4d059800e09e62367934'
-                        key: {
-                            name: 'x_snc_demo_sidebar.demo_maintainer'
-                        }
-                    },
-                    {
-                        table: 'sys_dictionary'
-                        id: 'cbd0c499503b4bcca417e6fef2c1599f'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'layout'
-                        }
-                    },
-                    {
                         table: 'sys_documentation'
-                        id: 'cc6100b8ccd741beb99b6dc6a232267e'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'persona_photo'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_documentation'
-                        id: 'd2a8ab4aa3eb4f2f856157f7c81572fd'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'layout'
-                            language: 'en'
-                        }
-                    },
-                    {
-                        table: 'sys_dictionary'
-                        id: 'deac86b9ee2145f0a280f3b49b8519f1'
+                        id: 'c682af0d282148f093582d0abae6ac3d'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
                             element: 'scenario_title'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd1fb8c27ef214627be0eb5cb231e8e3e'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'customer_name'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd5987bd1021e4e21920996c811eb51b0'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'layout'
+                            language: 'en'
                         }
                     },
                     {
                         table: 'sys_dictionary'
-                        id: 'e3b53b06e58943d58bd056721b65d6f0'
+                        id: 'e2a81af7d13849288016c9d72cb84e7c'
                         key: {
                             name: 'x_snc_demo_sidebar_demo'
-                            element: 'persona_name'
+                            element: 'flow_steps'
                         }
                     },
                     {
                         table: 'sys_security_acl_role'
-                        id: 'e7bbf88904ea4fafa47ebd548a62f761'
+                        id: 'ed4404d543064370af21105d85f0b570'
                         key: {
-                            sys_security_acl: '98cdb25ec885415785e88ddbb16c5f65'
+                            sys_security_acl: '28f9db93cda144aeb7e13e4b98d719b2'
                             sys_user_role: {
-                                id: 'be9a46b6cb9b4d059800e09e62367934'
+                                id: '22fc1714cfbd470ba83c075b51e9b68e'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_user'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'f43c7e4cab5746368acfa76cda0fbe62'
+                        key: {
+                            name: 'x_snc_demo_sidebar_demo'
+                            element: 'scenario_subtitle'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'f7a943090eb648a8ba7df593f339a664'
+                        key: {
+                            sys_security_acl: '6397a564ca7b47bc938dba1a376e6a5e'
+                            sys_user_role: {
+                                id: '90410208f86d42eebf595c3282c000c9'
                                 key: {
                                     name: 'x_snc_demo_sidebar.demo_maintainer'
                                 }
@@ -323,27 +329,21 @@ declare global {
                         }
                     },
                     {
-                        table: 'sys_security_acl_role'
-                        id: 'f68d476a63454397aa127882f826410c'
+                        table: 'sys_user_role_contains'
+                        id: 'f848ab7b65384739b1c0d4a6ab514969'
                         key: {
-                            sys_security_acl: 'ed962f5045aa456ba449a4d53036664c'
-                            sys_user_role: {
-                                id: 'be9a46b6cb9b4d059800e09e62367934'
+                            role: {
+                                id: '90410208f86d42eebf595c3282c000c9'
                                 key: {
                                     name: 'x_snc_demo_sidebar.demo_maintainer'
                                 }
                             }
-                        }
-                    },
-                    {
-                        table: 'sys_choice'
-                        id: 'f8964598689d4791b4595e5deede617d'
-                        key: {
-                            name: 'x_snc_demo_sidebar_demo'
-                            element: 'layout'
-                            value: 'persona_card'
-                            language: 'en'
-                            dependent_value: 'NULL'
+                            contains: {
+                                id: '22fc1714cfbd470ba83c075b51e9b68e'
+                                key: {
+                                    name: 'x_snc_demo_sidebar.demo_user'
+                                }
+                            }
                         }
                     },
                 ]
