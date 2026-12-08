@@ -44,3 +44,10 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Tue Dec 08 12:29: `auth --help` on 4.14.4 says credentials are encrypted, location set by SN_SDK_CREDENTIALS_DIR. This contradicts the Brazil docs (OS keychain). `auth --add` has --username and --password-stdin for non-interactive use. `install` defaults: --async true, --demoData true.
 - CLOSED: the no-secret-service concern is probably moot. Superseded by the OPEN below.
 - OPEN: where does the SDK store credentials by default, and how is the key protected?
+- Tue Dec 08 12:33: the sys_module record for src/server/script.js holds the raw ES source, path x_snc_demo_sidebar/demo_sidebar/0.0.1/src/server/script.js.
+- Tue Dec 08 12:36: auth saved as alias pdi_admin (basic, user admin) in ~/.now-sdk/credentials.enc. Query on sys_properties returned ok with no records.
+- Sandbox check (Node 22.23.5, not this machine): ES-module .js and import-based tests run with no "type" in package.json. `node --test test/` fails; bare `node --test` works.
+- OPEN: re-run the node --test check on Node 24 in Phase 4.
+- GAP: icon names are listed in two places (field hint and parser map).
+- GAP: allowWebServiceAccess is on so now-sdk query can verify access. ACLs are the gate.
+- OPEN: does accessibleFrom package_private block attaching our own business rule?
