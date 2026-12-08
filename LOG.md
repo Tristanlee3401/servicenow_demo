@@ -61,3 +61,9 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Tue Dec 08 16:03: the sys_script file in author_elective_update has action="DELETE" for the exact example sys_id. It is a delete marker for a record never installed.
 - GAP: the delete markers for the three example records ship in the app and will appear in the reviewer's update set. Expected harmless, to be confirmed by the first install output.
 - DECISION: keys.ts is not regenerated to drop the markers. Deleting it is not documented, and it is the file that fixes record identity.
+- Tue Dec 08 NAMING: our names are spelled out in full (no sys, acl, c). Platform-owned names stay: sys_id, $id, $sp, api, GlideRecordSecure, getValue, the x_snc scope prefix, SDK function names. Renamed demo_sys_id, SYS_ID_PATTERN, acl_demo_* keys and the c controller alias.
+- Tue Dec 08 NESTING: never-nester standard. Scratch build (SDK 4.14.4, Node 22) showed a flattened portal gives byte-identical dist and keys.ts. Fluent rejects shorthand properties (TS304). Flat consts need SDK types (SPInstance, SPColumn, SPRow, SPContainer) or size widens to number. Measured max indent depth: portal 1, security 1, server script 1, table 2.
+- Tue Dec 08 SECURITY: widget server script denies by default (error set first, one-line guards, cleared only on success). Logic tested against a stub in Node, not on the platform.
+- GAP: the SDK sends telemetry to sdk-a.service-now.com unless NO_TELEMETRY=1 is set. What it sends was not read. Reviewers building the repo should set it too.
+- RULE: after the first install, keys.ts must never be regenerated and keys must never be renamed. Before it, regenerating is free.
+- GAP: the PDI alias pdi_admin is an abbreviation. It lives only in the local credentials file, not in the repo.
