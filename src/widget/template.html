@@ -1,9 +1,9 @@
 <div class="sidebar">
-    <p ng-if="widget_controller.data.error_message" class="error_message">
-        {{widget_controller.data.error_message}}
-    </p>
-    
-    <pre ng-if="!widget_controller.data.error_message">
-        {{widget_controller.data | json}}
-    </pre>
+	<p ng-if="widget_controller.data.error_message" class="error_message">
+		{{widget_controller.data.error_message}}
+	</p>
+
+	<pre ng-if="!widget_controller.data.error_message">
+		{{widget_controller.data | json}}
+	</pre>
 </div>

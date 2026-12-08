@@ -6,60 +6,60 @@ import { demo_user } from './security.now'
 // Identifiers start with the app scope, as the SDK guide requires.
 // The widget and the page both demand demo_user, so a missing role fails at either gate.
 export const sidebar_widget = SPWidget({
-    $id: Now.ID['sidebar_widget'],
-    name: 'Demo Sidebar',
-    id: 'x_snc_demo_sidebar_widget',
-    controllerAs: 'widget_controller',
-    clientScript: Now.include('../widget/client.js'),
-    serverScript: Now.include('../widget/server.js'),
-    htmlTemplate: Now.include('../widget/template.html'),
-    customCss: Now.include('../widget/style.css'),
-    roles: [demo_user],
+	$id: Now.ID['sidebar_widget'],
+	name: 'Demo Sidebar',
+	id: 'x_snc_demo_sidebar_widget',
+	controllerAs: 'widget_controller',
+	clientScript: Now.include('../widget/client.js'),
+	serverScript: Now.include('../widget/server.js'),
+	htmlTemplate: Now.include('../widget/template.html'),
+	customCss: Now.include('../widget/style.css'),
+	roles: [demo_user],
 })
 
 // The page is built from the inside out, one level per constant, to stay flat.
 const sidebar_instance: SPInstance = {
-    $id: Now.ID['sidebar_instance'],
-    widget: sidebar_widget,
-    order: 1,
+	$id: Now.ID['sidebar_instance'],
+	widget: sidebar_widget,
+	order: 1,
 }
 
 const sidebar_column: SPColumn = {
-    $id: Now.ID['sidebar_column'],
-    size: 12,
-    order: 1,
-    instances: [sidebar_instance]
+	$id: Now.ID['sidebar_column'],
+	size: 12,
+	order: 1,
+	instances: [sidebar_instance]
 }
 
 const sidebar_row: SPRow = {
-    $id: Now.ID['sidebar_row'],
-    order: 1,
-    columns: [sidebar_column]
+	$id: Now.ID['sidebar_row'],
+	order: 1,
+	columns: [sidebar_column]
 }
 
 const sidebar_container: SPContainer = {
-    $id: Now.ID['sidebar_container'],
-    order: 1,
-    rows: [sidebar_row]
+	$id: Now.ID['sidebar_container'],
+	order: 1,
+	rows: [sidebar_row]
 }
 
 export const sidebar_page = SPPage({
-    pageId: 'x_snc_demo_sidebar_home',
-    title: 'Demo Sidebar',
-    public: false,
-    roles: [demo_user],
-    containers: [sidebar_container],
+	pageId: 'x_snc_demo_sidebar_home',
+	title: 'Demo Sidebar',
+	public: false,
+	roles: [demo_user],
+	containers: [sidebar_container],
 })
 
 export const sidebar_theme = SPTheme({
-    $id: Now.ID['sidebar_theme'],
-    name: 'Demo Sidebar Theme',
+	$id: Now.ID['sidebar_theme'],
+	name: 'Demo Sidebar Theme',
 })
 
 export const sidebar_portal = ServicePortal({
-    $id: Now.ID['sidebar_portal'],
-    title: 'Demo Sidebar',
-    urlSuffix: 'x_snc_demo_sidebar',
-    theme: sidebar_theme,
-    homePage: sidebar_page,
+	$id: Now.ID['sidebar_portal'],
+	title: 'Demo Sidebar',
+	urlSuffix: 'x_snc_demo_sidebar',
+	theme: sidebar_theme,
+	homePage: sidebar_page,
 })
