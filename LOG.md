@@ -51,3 +51,9 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: icon names are listed in two places (field hint and parser map).
 - GAP: allowWebServiceAccess is on so now-sdk query can verify access. ACLs are the gate.
 - OPEN: does accessibleFrom package_private block attaching our own business rule?
+- Tue Dec 08 15:56: amended the example-removal commit message (now 8533135) because the original claimed keys.ts no longer lists the example.
+- Tue Dec 08 15:59: keys.ts keeps the 3 example entries under explicit, each flagged deleted: true. The SDK docs show a separate deleted block, but 4.14.4 flags per entry. Evidence wins over docs.
+- Tue Dec 08 15:59: persona_card is in dist/app/author_elective_update/sys_choice_x_snc_demo_sidebar_demo_layout.xml and dist/app/dictionary/x_snc_demo_sidebar_demo.xml. The earlier "choices missing" worry was my error: the uniq command searched only dist/app/update. CLOSED.
+- Tue Dec 08 16:00: build writes 3 files for the deleted example records into dist/app/author_elective_update. Contents not yet read.
+- OPEN: sys_choice_set and ua_table_licensing_config are listed in keys.ts but no file was found for them.
+- NOTE: Role API uses containsRoles (camelCase). Role $id is deprecated, ids derive from name. My earlier contains_roles sketch was wrong.
