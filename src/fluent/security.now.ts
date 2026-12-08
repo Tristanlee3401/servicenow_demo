@@ -1,6 +1,7 @@
 import '@servicenow/sdk/global'
 import { Role, Acl } from '@servicenow/sdk/core'
 
+// Must match the table name exactly. The build does not check this spelling.
 const TABLE_NAME = 'x_snc_demo_sidebar_demo'
 
 export const demo_user = Role({
@@ -8,12 +9,14 @@ export const demo_user = Role({
     description: 'Can read demo sidebars and open the sidebar page.',
 })
 
+// A maintainer contains demo_user, so nobody needs two role grants.
 export const demo_maintainer = Role({
     name: 'x_snc_demo_sidebar.demo_maintainer',
     description: 'Can create, edit and delete demo sidebars. Includes demo_user.',
     containsRoles: [demo_user],
 })
 
+// Admin override is on so the admin login can always manage demos.
 Acl({
     $id: Now.ID['access_control_read'],
     type: 'record',
