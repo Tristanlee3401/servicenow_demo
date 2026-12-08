@@ -67,3 +67,15 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: the SDK sends telemetry to sdk-a.service-now.com unless NO_TELEMETRY=1 is set. What it sends was not read. Reviewers building the repo should set it too.
 - RULE: after the first install, keys.ts must never be regenerated and keys must never be renamed. Before it, regenerating is free.
 - GAP: the PDI alias pdi_admin is an abbreviation. It lives only in the local credentials file, not in the repo.
+- Tue Dec 08 AUDIT: measured every file. Before: zero comments, longest line 203 columns. After: why-comments in all Fluent files and the widget script, longest line 122 (two column lines in table.now.ts, kept one-per-line for consistency).
+- Tue Dec 08 AUDIT: Fluent files are declarative only. The compiler rejected a helper function (TS243), a union type (TS192), shorthand properties (TS304) and string concatenation (TS226).
+- Tue Dec 08 AUDIT: a typo in the ACL table name BUILT SUCCESSFULLY. Nothing checks that spelling. Interim check: grep -L on the ACL files. To do: a Phase 4 test that the name is spelled the same in the table, the ACLs and the widget.
+- Tue Dec 08 AUDIT: a .now.ts file outside src/fluent is silently ignored (build exit 0, record missing from dist). Count the built records after every build.
+- Tue Dec 08 AUDIT: the scaffold editor files (src/jsconfig*.json, .vscode) are not needed by the build. dist was identical without them.
+- GAP: the platform only shows if top-level functions in a widget server script work once installed.
+- Tue Dec 08 AUDIT: measured every file. Before: zero comments, longest line 203 columns. After: why-comments in all Fluent files and the widget script, longest line 122 (two column lines in table.now.ts, kept one-per-line for consistency).
+- Tue Dec 08 AUDIT: Fluent files are declarative only. The compiler rejected a helper function (TS243), a union type (TS192), shorthand properties (TS304) and string concatenation (TS226).
+- Tue Dec 08 AUDIT: a typo in the ACL table name BUILT SUCCESSFULLY. Nothing checks that spelling. Interim check: grep -L on the ACL files. To do: a Phase 4 test that the name is spelled the same in the table, the ACLs and the widget.
+- Tue Dec 08 AUDIT: a .now.ts file outside src/fluent is silently ignored (build exit 0, record missing from dist). Count the built records after every build.
+- Tue Dec 08 AUDIT: the scaffold editor files (src/jsconfig*.json, .vscode) are not needed by the build. dist was identical without them.
+- GAP: the platform only shows if top-level functions in a widget server script work once installed.
