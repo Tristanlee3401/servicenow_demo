@@ -19,3 +19,4 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - OPEN: is the PDI build Brazil? (stats.do)
 - OPEN: PDI admin password rotation (exposed in chat on Dec 08)
 - OPEN: can Node run src/server modules in tests, given import/export syntax and no "type" in package.json?
+- Tue Dec 08 11:30: style follows the scaffold (4 spaces, no semicolons, single quotes). Names follow snake_case with full words. No .editorconfig.
