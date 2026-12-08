@@ -57,3 +57,7 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Tue Dec 08 16:00: build writes 3 files for the deleted example records into dist/app/author_elective_update. Contents not yet read.
 - OPEN: sys_choice_set and ua_table_licensing_config are listed in keys.ts but no file was found for them.
 - NOTE: Role API uses containsRoles (camelCase). Role $id is deprecated, ids derive from name. My earlier contains_roles sketch was wrong.
+- Tue Dec 08 16:03: layout choice file read. sys_choice_set for layout holds 2 sys_choice records, persona_card (Persona card) and scenario_flow (Scenario flow), exactly the values the widget will compare against. The sys_choice_set OPEN is closed.
+- Tue Dec 08 16:03: the sys_script file in author_elective_update has action="DELETE" for the exact example sys_id. It is a delete marker for a record never installed.
+- GAP: the delete markers for the three example records ship in the app and will appear in the reviewer's update set. Expected harmless, to be confirmed by the first install output.
+- DECISION: keys.ts is not regenerated to drop the markers. Deleting it is not documented, and it is the file that fixes record identity.
