@@ -40,3 +40,7 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - OPEN: does /x_snc_demo_sidebar?demo=<sys_id> load the home page without an id parameter?
 - Tue Dec 08 12:28: PDI build name is Brazil (reported by Tristan from stats.do).
 - CLOSED: PDI build is Brazil.
+- Tue Dec 08 12:28: dist/ holds only 6 XML files and no modules folder. The module script.js is a sys_module record, so the bridge require() path must come from that record, not from the doc example.
+- Tue Dec 08 12:29: `auth --help` on 4.14.4 says credentials are encrypted, location set by SN_SDK_CREDENTIALS_DIR. This contradicts the Brazil docs (OS keychain). `auth --add` has --username and --password-stdin for non-interactive use. `install` defaults: --async true, --demoData true.
+- CLOSED: the no-secret-service concern is probably moot. Superseded by the OPEN below.
+- OPEN: where does the SDK store credentials by default, and how is the key protected?
