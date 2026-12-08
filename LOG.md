@@ -28,3 +28,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: undici (high) is inside @servicenow/sdk-cli. Inferred: the CLI uses it to reach the instance. Run install only from a trusted network and rotate the admin password after submission.
 - Tue Dec 08 12:05: src/fluent/generated/keys.ts holds 5 Now.ID mappings, including the example's br0 and cs0. Committed.
 - OPEN: clean-clone test (npm ci and npm run build) to prove the skipped install scripts do not matter elsewhere
+- Tue Dec 08 12:12: npm audit fix --dry-run changed nothing, so the tar fix reported by npm audit is not applicable. tar is pinned inside node-gyp (via libxmljs2), so npm cannot move it. All 21 advisories are unfixable from this project. No dependency changed.
+- GAP: 21 npm advisories (11 moderate, 10 high) in the SDK tree, all unfixable here. The only fix offered is npm audit fix --force, which installs SDK 4.12.2 (older than the pin).
+- PDI instance URL: https://dev509982.service-now.com/
