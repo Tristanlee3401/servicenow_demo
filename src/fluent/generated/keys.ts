@@ -12,10 +12,12 @@ declare global {
                     br0: {
                         table: 'sys_script'
                         id: '462ea690b05342ac99fa4e7ccdb5aeb8'
+                        deleted: true
                     }
                     cs0: {
                         table: 'sys_script_client'
                         id: '23311cf35cfd42ae8d4bd8ec80a4361d'
+                        deleted: true
                     }
                     package_json: {
                         table: 'sys_module'
@@ -24,6 +26,7 @@ declare global {
                     src_server_script_js: {
                         table: 'sys_module'
                         id: '38710484f69f48ec89928434a836e6c9'
+                        deleted: true
                     }
                 }
                 composite: [
