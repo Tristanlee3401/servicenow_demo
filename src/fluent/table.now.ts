@@ -1,15 +1,17 @@
+// Demo Sidebar table: one record per demo. Docs: npx @servicenow/sdk explain table-api
+// The table name is repeated in security.now.ts and widget/server.js. The build does not check it.
 import { Table, StringColumn, MultiLineTextColumn, BooleanColumn, BasicImageColumn } from '@servicenow/sdk/core'
 
 const FLOW_STEPS_HINT =
-	'One step per line: Step name | Actor | Role note | Icon. Example: Submit PR | Shirley | Requester | document. Icons: document, user, check, cart, ticket, truck. A line with no step name is skipped.'
+	'One per line: Step name | Actor | Role note | Icon (document, user, check, cart, ticket, truck).'
 
 const LAYOUT_CHOICES = {
-	persona_card: { 
-		label: 'Persona card' 
+	persona_card: {
+		label: 'Persona card'
 	},
 
-	scenario_flow: { 
-		label: 'Scenario flow' 
+	scenario_flow: {
+		label: 'Scenario flow'
 	},
 }
 
@@ -23,14 +25,14 @@ export const x_snc_demo_sidebar_demo = Table({
 	accessibleFrom: 'package_private',
 	allowWebServiceAccess: true,
 	schema: {
-		customer_name: StringColumn({ 
-			label: 'Customer name', 
-			mandatory: true, 
-			maxLength: 80 
+		customer_name: StringColumn({
+			label: 'Customer name',
+			mandatory: true,
+			maxLength: 80
 		}),
 
-		customer_logo: BasicImageColumn({ 
-			label: 'Customer logo' 
+		customer_logo: BasicImageColumn({
+			label: 'Customer logo'
 		}),
 
 		layout: StringColumn({
@@ -40,39 +42,39 @@ export const x_snc_demo_sidebar_demo = Table({
 			choices: LAYOUT_CHOICES
 		}),
 
-		persona_name: StringColumn({ 
-			label: 'Persona name', 
-			maxLength: 80 
+		persona_name: StringColumn({
+			label: 'Persona name',
+			maxLength: 80
 		}),
 
-		persona_role: StringColumn({ 
-			label: 'Persona role', 
-			maxLength: 80 
+		persona_role: StringColumn({
+			label: 'Persona role',
+			maxLength: 80
 		}),
 
-		persona_photo: BasicImageColumn({ 
+		persona_photo: BasicImageColumn({
 			label: 'Persona photo'
 		}),
 
-		scenario_title: StringColumn({ 
-			label: 'Scenario title', 
-			maxLength: 80 
+		scenario_title: StringColumn({
+			label: 'Scenario title',
+			maxLength: 80
 		}),
 
-		scenario_subtitle: StringColumn({ 
-			label: 'Scenario subtitle', 
-			maxLength: 120 
+		scenario_subtitle: StringColumn({
+			label: 'Scenario subtitle',
+			maxLength: 120
 		}),
 
 		flow_steps: MultiLineTextColumn({
 			label: 'Flow steps',
 			maxLength: 4000,
-			hint: FLOW_STEPS_HINT 
+			hint: FLOW_STEPS_HINT
 		}),
 
-		active: BooleanColumn({ 
-			label: 'Active', 
-			default: true 
+		active: BooleanColumn({
+			label: 'Active',
+			default: true
 		}),
 	},
 })

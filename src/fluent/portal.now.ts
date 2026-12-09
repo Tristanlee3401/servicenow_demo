@@ -1,3 +1,5 @@
+// The sidebar portal: widget, page, theme and portal record. Widget files are in src/widget.
+// Docs: npx @servicenow/sdk explain spwidget-api (also sppage-api, sptheme-api, serviceportal-api)
 import '@servicenow/sdk/global'
 import { SPWidget, SPPage, SPTheme, ServicePortal } from '@servicenow/sdk/core'
 import type { SPInstance, SPColumn, SPRow, SPContainer } from '@servicenow/sdk/core'
