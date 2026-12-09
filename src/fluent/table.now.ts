@@ -18,8 +18,8 @@ const LAYOUT_CHOICES = {
 // Private: no other app needs this table, and the platform default is public.
 // Web service access is on only so read-only checks with now-sdk query can run.
 // Access is still decided by the ACLs in security.now.ts
-export const x_snc_demo_sidebar_demo = Table({
-	name: 'x_snc_demo_sidebar_demo',
+export const x_2342387_sidebar_demo = Table({
+	name: 'x_2342387_sidebar_demo',
 	label: 'Demo Sidebar',
 	display: 'customer_name',
 	accessibleFrom: 'package_private',

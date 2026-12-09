@@ -4,16 +4,16 @@ import '@servicenow/sdk/global'
 import { Role, Acl } from '@servicenow/sdk/core'
 
 // Must match the table name exactly. The build does not check this spelling.
-const TABLE_NAME = 'x_snc_demo_sidebar_demo'
+const TABLE_NAME = 'x_2342387_sidebar_demo'
 
 export const demo_user = Role({
-	name: 'x_snc_demo_sidebar.demo_user',
+	name: 'x_2342387_sidebar.demo_user',
 	description: 'Can read demo sidebars and open the sidebar page.',
 })
 
 // A maintainer contains demo_user, so nobody needs two role grants.
 export const demo_maintainer = Role({
-	name: 'x_snc_demo_sidebar.demo_maintainer',
+	name: 'x_2342387_sidebar.demo_maintainer',
 	description: 'Can create, edit and delete demo sidebars. Includes demo_user.',
 	containsRoles: [demo_user],
 })

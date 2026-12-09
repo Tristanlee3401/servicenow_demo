@@ -10,7 +10,7 @@
 		return
 
 	// GlideRecordSecure applies the ACLs, so a user without demo_user gets nothing.
-	var demo_record = new GlideRecordSecure('x_snc_demo_sidebar_demo')
+	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
 	if (!demo_record.get(demo_record_identifier))
 		return
 

@@ -10,7 +10,7 @@ import { demo_user } from './security.now'
 export const sidebar_widget = SPWidget({
 	$id: Now.ID['sidebar_widget'],
 	name: 'Demo Sidebar',
-	id: 'x_snc_demo_sidebar_widget',
+	id: 'x_2342387_sidebar_widget',
 	controllerAs: 'widget_controller',
 	clientScript: Now.include('../widget/client.js'),
 	serverScript: Now.include('../widget/server.js'),
@@ -46,7 +46,7 @@ const sidebar_container: SPContainer = {
 }
 
 export const sidebar_page = SPPage({
-	pageId: 'x_snc_demo_sidebar_home',
+	pageId: 'x_2342387_sidebar_home',
 	title: 'Demo Sidebar',
 	public: false,
 	roles: [demo_user],
@@ -61,7 +61,7 @@ export const sidebar_theme = SPTheme({
 export const sidebar_portal = ServicePortal({
 	$id: Now.ID['sidebar_portal'],
 	title: 'Demo Sidebar',
-	urlSuffix: 'x_snc_demo_sidebar',
+	urlSuffix: 'x_2342387_sidebar',
 	theme: sidebar_theme,
 	homePage: sidebar_page,
 })
