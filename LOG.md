@@ -125,3 +125,11 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Wed Dec 09 15:39: the Table API shows active as the string "true". The value seen by GlideRecord getValue in the widget is not yet known.
 - Wed Dec 09 15:39: sys_db_object on the instance: access package_private, ws_access true. Matches the table definition.
 - DECISION: sample demos use the customer name TL Fictional Industries.
+- Wed Dec 09 16:09: opened the four test URLs in Firefox as admin. URL 1 renders the raw JSON with no ServiceNow header, footer or menu. URLs 2, 3 and 4 (bad id, valid-format missing id, no id) all show "This demo is not available.". Roadmap step 2 done.
+- FACT: getValue('active') returns the string "1". flow_steps lines are separated by \r\n. An empty image is null. customer_logo with the Image type stores a library path (images/home_nav2.gif), not an attachment.
+- FOUND: the Layout field is a string with choice records, not a dropdown (internal_type string, no choice attribute, checked in a scratch build of the same code). ChoiceColumn gives internal_type choice in a scratch build.
+- FOUND: BasicImageColumn is the library picker. Consultants need to upload their own images, so user_image is the right type.
+- GAP: UserImageColumn is rejected in a table schema by SDK 4.14.4 (TS213). GenericColumn with columnType user_image builds.
+- FOUND: the first page load showed a banner: the instance auto-created a cross-scope privilege for GlideRecordSecure.getValue. That record exists only on this PDI and is not in our code.
+- OPEN: which cross-scope privileges exist, and declaring them with CrossScopePrivilege so the app does not depend on auto-grant.
+- OPEN: the Flow steps field has no visible label on the form (author's observation). The built output has the label Flow steps. A form screenshot is needed.
