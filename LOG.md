@@ -82,3 +82,18 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Tue Dec 08 FLUENT RULE: .now.ts files are declarative only. Tested in a scratch project: let, if, for, function declarations, ternaries and object spread are rejected by the compiler. A const string or object and a template literal without substitutions work.
 - Tue Dec 08 FLUENT RULE: an arrow function called inside a column compiled with exit 0 but its value was missing from every built file. Not inspected further. Exit 0 is not proof: after every build, count the built records and spot-check one value.
 - NOTE: logic stays outside Fluent files: the widget server script (procedural) and the parser (pure function). The scaffold example showed the seam: a declarative BusinessRule({...}) with script: pointing at a module function.
+- Tue Dec 08 22:14: DECISION: the parser goes in widget/server.js as top-level pure functions, tested by loading the real script in Node. No Script Include bridge, no src/server module, no validation business rule in v1.
+- GAP: no warning for bad step lines in v1 (a business rule would need the parser shared outside the widget).
+- Tue Dec 08 22:14: DECISION: keep src/jsconfig*.json and .vscode because the reviewer may use VS Code. The Brazil install page recommends the Fluent language server there. Whether widget scripts are type-checked is untested: their names do not match the jsconfig globs.
+- Tue Dec 08 22:14: DECISION: portal.now.ts stays one file. DECISION: the credentials alias stays pdi_admin.
+- Tue Dec 08 22:24: reading pasted files found three defects that all passed npm run build: accessibleForm typo (table built as public), persona_photo labelled Scenario title with a maxLength on an image column, and data,error_message with a comma in server.js. Fixed in 51d8ff5.
+- LESSON: the SDK does not reject unknown properties and exit 0 proves nothing about content. After every build, check content in dist.
+- Tue Dec 08 22:47: content checks pass. Access is package_private, no duplicate labels, frozen build exits 0, tree clean.
+- Tue Dec 08 22:50: DECISION: our files use tabs. portal.now.ts and template.html were converted by the author (dd79589).
+- Wed Dec 09 10:39: server.js has data.error_message on lines 5 and 25, no comma. Census: security.now.ts is still spaces (41 lines), the other files use tabs. table.now.ts has trailing whitespace.
+- Wed Dec 09 10:40: now-sdk query asked "Reset stored credentials and re-login?" and the answer was Yes, then failed with "Default Credential has not been set". Cause unknown.
+- OPEN: why did the stored login fail (sleeping PDI, changed password, reclaimed instance)? The alias may need re-adding.
+- CLOSED: ua_table_licensing_config is the SDK default licensing config with model none (Table API docs).
+- NOTE: docs site latest is 4.14.0 and has no 4.14.4 page, so pin /4.14.0/. The Brazil install page lists Node 20.18.0 and npm 8.19.3 as minimums. now-sdk explain takes one topic per run (tested).
+- DECISION: keep x_snc. The default company code is snc (property glide.appcreator.company.code). This PDI's own value is unverified.
+- NOTE: NO_TELEMETRY=1 is optional. Builds worked without it. What telemetry sends was not read.
