@@ -121,3 +121,7 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - NOTE: the cause of the first failure is not isolated. Two things changed between the failed and the successful install: the scope rename and the removal of the three delete markers by regenerating keys.ts. The prefix mismatch is the most likely cause but it is not proven.
 - FROZEN from now on: scope, table, role, widget, page and portal names, scopeId and every key in keys.ts. Never delete keys.ts. Only add.
 - CLOSED: the delete markers for the scaffold example are gone from the package.
+- Wed Dec 09 15:39: created the first demo by hand through the standard form as admin. sys_id efacc6617305171095fbf8ec4ab8b757, customer TL Fictional Industries, layout stored as scenario_flow. Hand-made instance data is not in git.
+- Wed Dec 09 15:39: the Table API shows active as the string "true". The value seen by GlideRecord getValue in the widget is not yet known.
+- Wed Dec 09 15:39: sys_db_object on the instance: access package_private, ws_access true. Matches the table definition.
+- DECISION: sample demos use the customer name TL Fictional Industries.
