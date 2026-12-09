@@ -133,3 +133,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - FOUND: the first page load showed a banner: the instance auto-created a cross-scope privilege for GlideRecordSecure.getValue. That record exists only on this PDI and is not in our code.
 - OPEN: which cross-scope privileges exist, and declaring them with CrossScopePrivilege so the app does not depend on auto-grant.
 - OPEN: the Flow steps field has no visible label on the form (author's observation). The built output has the label Flow steps. A form screenshot is needed.
+- Thu Dec 10: DECISION: the note above Flow steps lists the icon names (option B). The icon list is now in the note, the hint and the parser, so change them together.
+- Thu Dec 10: step 2b-1 applied. Layout is a ChoiceColumn. customer_logo and persona_photo are GenericColumn user_image. A Form with three sections and a note. A CrossScopePrivilege for GlideRecordSecure.getValue. Scratch build: only the expected files changed, keys.ts only grew (0 lines removed).
+- RISK: changing column types on an installed table is untested on the instance. A privilege that already exists as an auto-created record may be rejected as a duplicate.
