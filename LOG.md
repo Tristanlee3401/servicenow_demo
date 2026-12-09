@@ -97,3 +97,7 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - NOTE: docs site latest is 4.14.0 and has no 4.14.4 page, so pin /4.14.0/. The Brazil install page lists Node 20.18.0 and npm 8.19.3 as minimums. now-sdk explain takes one topic per run (tested).
 - DECISION: keep x_snc. The default company code is snc (property glide.appcreator.company.code). This PDI's own value is unverified.
 - NOTE: NO_TELEMETRY=1 is optional. Builds worked without it. What telemetry sends was not read.
+- Wed Dec 09 10:48: auth --list printed "No credentials found". Re-adding the alias pdi_admin with --password-stdin succeeded and a sys_user query returned admin. The instance was awake and the password valid, so the failure was local.
+- Wed Dec 09 10:50: SDK source (4.14.4): credentials.enc is encrypted with a random key held in the OS keyring by default. If the file exists but the key cannot be fetched, the SDK offers "Reset stored credentials and re-login?" (default No). Why the key was unavailable on this machine is not confirmed. Hypothesis: the keyring does not persist across restarts.
+- CORRECTION: the entry "no-secret-service concern is probably moot" (Tue Dec 08 12:29) was wrong. The keyring holds the encryption key. The Brazil docs were right.
+- GAP: after a restart or when the keyring is cleared, the SDK credentials may become unreadable. Fix: run auth --add again. Documented alternative: SN_SDK_KEY_SOURCE=env with SN_SDK_ENCRYPTION_KEY, which puts a key on disk. Not used.
