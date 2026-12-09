@@ -101,3 +101,9 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Wed Dec 09 10:50: SDK source (4.14.4): credentials.enc is encrypted with a random key held in the OS keyring by default. If the file exists but the key cannot be fetched, the SDK offers "Reset stored credentials and re-login?" (default No). Why the key was unavailable on this machine is not confirmed. Hypothesis: the keyring does not persist across restarts.
 - CORRECTION: the entry "no-secret-service concern is probably moot" (Tue Dec 08 12:29) was wrong. The keyring holds the encryption key. The Brazil docs were right.
 - GAP: after a restart or when the keyring is cleared, the SDK credentials may become unreadable. Fix: run auth --add again. Documented alternative: SN_SDK_KEY_SOURCE=env with SN_SDK_ENCRYPTION_KEY, which puts a key on disk. Not used.
+- Wed Dec 09 11:15: first install. Before it: build and frozen-key build exit 0, all eight sp_* records present, access package_private, no duplicate labels. The working tree was NOT clean (3 modified Fluent files) when npm run deploy ran.
+- Wed Dec 09 11:16: npm run deploy FAILED, exit 1: "Unable to install third party application x_snc_demo_sidebar". The message links to sys_execution_tracker sys_id 8512dde5734dd31095fbf8ec4ab8b73b. The text is not in the SDK package, so it is probably relayed from the instance.
+- Wed Dec 09 11:16: queries for scope, table, roles, ACLs, portal, widget and page all returned no records. Nothing was installed.
+- RULE: git status --short must print nothing before any install.
+- OPEN: why did the install fail? Cause unknown until the execution tracker is read.
+- Wed Dec 09 11:13: busctl found no Secret Service, running or startable. uptime -s is not supported on this system.
