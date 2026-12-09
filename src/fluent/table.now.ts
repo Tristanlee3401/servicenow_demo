@@ -1,6 +1,6 @@
 // Demo Sidebar table: one record per demo. Docs: npx @servicenow/sdk explain table-api
 // The table name is repeated in security.now.ts and widget/server.js. The build does not check it.
-import { Table, StringColumn, MultiLineTextColumn, BooleanColumn, BasicImageColumn } from '@servicenow/sdk/core'
+import { Table, StringColumn, ChoiceColumn, MultiLineTextColumn, BooleanColumn, GenericColumn } from '@servicenow/sdk/core'
 
 const FLOW_STEPS_HINT =
 	'One per line: Step name | Actor | Role note | Icon (document, user, check, cart, ticket, truck).'
@@ -31,11 +31,14 @@ export const x_2342387_sidebar_demo = Table({
 			maxLength: 80
 		}),
 
-		customer_logo: BasicImageColumn({
+		// UserImageColumn is rejected inside a table by SDK 4.14.4, so GenericColumn is used.
+		// user_image stores an uploaded attachment. The Image type only picks from the platform library.
+		customer_logo: GenericColumn({
+			columnType: 'user_image',
 			label: 'Customer logo'
 		}),
 
-		layout: StringColumn({
+		layout: ChoiceColumn({
 			label: 'Layout',
 			mandatory: true,
 			default: 'scenario_flow',
@@ -52,7 +55,8 @@ export const x_2342387_sidebar_demo = Table({
 			maxLength: 80
 		}),
 
-		persona_photo: BasicImageColumn({
+		persona_photo: GenericColumn({
+			columnType: 'user_image',
 			label: 'Persona photo'
 		}),
 
