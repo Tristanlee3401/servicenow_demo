@@ -107,3 +107,11 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - RULE: git status --short must print nothing before any install.
 - OPEN: why did the install fail? Cause unknown until the execution tracker is read.
 - Wed Dec 09 11:13: busctl found no Secret Service, running or startable. uptime -s is not supported on this system.
+- Wed Dec 09 15:24: execution tracker for the failed install: name "Zip Installation for x_snc_demo_sidebar:0.0.1", message "Unable to install third party application", detail "RollBack Context Id 8d12dde5734dd31095fbf8ec4ab8b73d". It started and completed in the same second (00:15:47 UTC) and rolled back. The upgrade-history query returned only platform records.
+- Wed Dec 09 15:24: glide.appcreator.company.code on this PDI is 2342387, not snc. Our scope prefix did not match.
+- CORRECTION: the decision to keep x_snc (Dec 09) was wrong for this instance. It was conditional on the company code being the default.
+- DECISION: the scope becomes x_2342387_sidebar (17 characters). One sed renames the table, roles, widget id, page id and portal suffix. keys.ts is regenerated because nothing is installed. Hypothesis, not proven: the prefix mismatch caused the failure.
+- REJECTED: adding the prefix to sn_appauthor.all_company_keys with background scripts. It edits instance state by hand and is not reproducible.
+- Wed Dec 09 15:27: rename verified. The sed hit five files. Zero x_snc strings remain in src or dist. Build and frozen-key build exit 0. Record counts unchanged: 8 sp_* records, 4 ACLs, 4 ACL role links, 2 roles, 1 containment. Access package_private. URL suffix x_2342387_sidebar. Widget id x_2342387_sidebar_widget. Page id x_2342387_sidebar_home.
+- GAP: the scope prefix 2342387 belongs to this PDI. Installing with the SDK on another instance may be rejected the same way. Update set import is the intended path. Say so in the README.
+- RULE: after the first successful install, the scope, table, role and portal names and keys.ts are frozen.
