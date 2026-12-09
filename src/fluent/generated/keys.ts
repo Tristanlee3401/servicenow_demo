@@ -77,6 +77,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '03b5dd63c7364bd0840ec8ca0da7d62b'
+                        key: {
+                            sys_ui_section: {
+                                id: '51828db6b61d45a4ba1a3695b41d04ee'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'persona_photo'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '050bdb218e9d4582a9c2f688bca2e1a1'
                         key: {
@@ -94,6 +116,39 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: '09007503d39f4744be4d1ed5d75352ec'
+                        key: {
+                            sys_ui_form: {
+                                id: '798f2a7569864f449686be9c5736b84e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '51828db6b61d45a4ba1a3695b41d04ee'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '0d40a187c84f464eb628ab6d79b3069c'
                         key: {
@@ -104,6 +159,7 @@ declare global {
                     {
                         table: 'sys_ui_form_section'
                         id: '0e9b7cd8451d404db058162c6ffe5f06'
+                        deleted: true
                         key: {
                             sys_ui_form: {
                                 id: '798f2a7569864f449686be9c5736b84e'
@@ -150,6 +206,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '199cb819487943108717db5b92a233f7'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5faabceeaec14fb7abcd45fb4200f52e'
@@ -209,6 +266,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '20869fb0f5ac4ef796805cd59f1f5b30'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5faabceeaec14fb7abcd45fb4200f52e'
@@ -226,6 +284,28 @@ declare global {
                             }
                             element: 'persona_role'
                             position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '286b1e5401754cc4a4f2d3f110ce594b'
+                        key: {
+                            sys_ui_section: {
+                                id: '51828db6b61d45a4ba1a3695b41d04ee'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'persona_name'
+                            position: '0'
                         }
                     },
                     {
@@ -266,6 +346,28 @@ declare global {
                             }
                             element: 'scenario_title'
                             position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '3edca05b61144ba18fa0670a83803433'
+                        key: {
+                            sys_ui_section: {
+                                id: '51828db6b61d45a4ba1a3695b41d04ee'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'persona_role'
+                            position: '1'
                         }
                     },
                     {
@@ -342,6 +444,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: '482a090a5c9e4213b075bac7943b079e'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: '5faabceeaec14fb7abcd45fb4200f52e'
@@ -390,6 +493,21 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: '51828db6b61d45a4ba1a3695b41d04ee'
+                        key: {
+                            name: 'x_2342387_sidebar_demo'
+                            caption: 'Persona card'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '54106cfd296b40609256eafd1c059a83'
                         key: {
@@ -416,6 +534,7 @@ declare global {
                     {
                         table: 'sys_ui_section'
                         id: '5faabceeaec14fb7abcd45fb4200f52e'
+                        deleted: true
                         key: {
                             name: 'x_2342387_sidebar_demo'
                             caption: 'Persona, card'

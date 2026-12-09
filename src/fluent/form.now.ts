@@ -40,7 +40,7 @@ export const demo_form = Form({
 			],
 		},
 		{
-			caption: 'Persona, card',
+			caption: 'Persona card',
 			content: [
 				{
 					layout: 'one-column',
