@@ -25,9 +25,17 @@ declare global {
                         table: 'sys_module'
                         id: '518a054cf9284e51872a910c6864282d'
                     }
+                    flow_steps_note: {
+                        table: 'sys_ui_annotation'
+                        id: 'f82f209bd4be46d38e1b335bb19e277a'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: '52c0ddb0b5ab44e59f2819c53548bf24'
+                    }
+                    record_value_privilege: {
+                        table: 'sys_scope_privilege'
+                        id: '74f2cb047208442c9b9199e414b107f8'
                     }
                     sidebar_column: {
                         table: 'sp_column'
@@ -94,6 +102,39 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: '0e9b7cd8451d404db058162c6ffe5f06'
+                        key: {
+                            sys_ui_form: {
+                                id: '798f2a7569864f449686be9c5736b84e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '5faabceeaec14fb7abcd45fb4200f52e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona, card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_security_acl_role'
                         id: '1467b5751f4c4156823422c6c878d64c'
                         key: {
@@ -107,6 +148,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '199cb819487943108717db5b92a233f7'
+                        key: {
+                            sys_ui_section: {
+                                id: '5faabceeaec14fb7abcd45fb4200f52e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona, card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'persona_photo'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '1a546cb6fb6e44bf80582223ad8e173d'
                         key: {
@@ -115,10 +178,54 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '1f58ddb9c3fc44eaaa6d11e452e1852a'
+                        key: {
+                            sys_ui_section: {
+                                id: '579c32467b1c41a898917391575b9868'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Customer'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'layout'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_user_role'
                         id: '2017f7f1215047269a7e0932c2f93a1b'
                         key: {
                             name: 'x_2342387_sidebar.demo_user'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '20869fb0f5ac4ef796805cd59f1f5b30'
+                        key: {
+                            sys_ui_section: {
+                                id: '5faabceeaec14fb7abcd45fb4200f52e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona, card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'persona_role'
+                            position: '1'
                         }
                     },
                     {
@@ -140,6 +247,61 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '39e381b6786b4e589370037e157caf39'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'scenario_title'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '42d70090f3d44ed3b7435c47d78cf606'
+                        key: {
+                            sys_ui_form: {
+                                id: '798f2a7569864f449686be9c5736b84e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '42fa46d297f244f79d002d8f7d6eb3ff'
                         key: {
@@ -149,10 +311,54 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '44e2f250db0344168c3e3ede2628099f'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'f82f209bd4be46d38e1b335bb19e277a'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_user_role'
                         id: '47c11385b00047ba872dc88ca1888a5a'
                         key: {
                             name: 'x_2342387_sidebar.demo_maintainer'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '482a090a5c9e4213b075bac7943b079e'
+                        key: {
+                            sys_ui_section: {
+                                id: '5faabceeaec14fb7abcd45fb4200f52e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Persona, card'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'persona_name'
+                            position: '0'
                         }
                     },
                     {
@@ -193,6 +399,36 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: '579c32467b1c41a898917391575b9868'
+                        key: {
+                            name: 'x_2342387_sidebar_demo'
+                            caption: 'Customer'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '5faabceeaec14fb7abcd45fb4200f52e'
+                        key: {
+                            name: 'x_2342387_sidebar_demo'
+                            caption: 'Persona, card'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '611e660a06964908a5899642b38fbd0d'
                         key: {
@@ -223,6 +459,64 @@ declare global {
                             name: 'x_2342387_sidebar_demo'
                             element: 'customer_name'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: '798f2a7569864f449686be9c5736b84e'
+                        key: {
+                            name: 'x_2342387_sidebar_demo'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '7f24913da1d044959d372c9f4f56aa11'
+                        key: {
+                            sys_ui_section: {
+                                id: '579c32467b1c41a898917391575b9868'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Customer'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'customer_name'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '81cbbf32788a4ecbace3a0557c2c2cfc'
+                        key: {
+                            sys_ui_section: {
+                                id: '579c32467b1c41a898917391575b9868'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Customer'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'active'
+                            position: '3'
                         }
                     },
                     {
@@ -265,6 +559,50 @@ declare global {
                             name: 'x_2342387_sidebar_demo'
                             element: 'flow_steps'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b487e4e3b53a4a5e9116579c0a90f2bf'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'scenario_substitle'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b49b5ec80f18493aaaf2e8c3f712783a'
+                        key: {
+                            sys_ui_section: {
+                                id: '579c32467b1c41a898917391575b9868'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Customer'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'customer_logo'
+                            position: '1'
                         }
                     },
                     {
@@ -363,6 +701,61 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'dfb2847d64884a7a8112430d9a199553'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'flow_stpes'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: 'e3c6fe6b850a4e0bac9d20a2e3a40920'
+                        key: {
+                            sys_ui_form: {
+                                id: '798f2a7569864f449686be9c5736b84e'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '579c32467b1c41a898917391575b9868'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Customer'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'f336c5fe73dc4120b2c09b990a087ac1'
                         key: {
@@ -379,6 +772,21 @@ declare global {
                         key: {
                             name: 'x_2342387_sidebar_demo'
                             element: 'persona_name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                        key: {
+                            name: 'x_2342387_sidebar_demo'
+                            caption: 'Scenario flow'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
                         }
                     },
                 ]
