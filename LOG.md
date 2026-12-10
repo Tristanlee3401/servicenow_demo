@@ -168,3 +168,18 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 15:48 Dec 10: persona card record verified by query and by the tester on the page: layout persona_card, active, logo and photo attachment ids stored; persona photo upload works
 - OPEN: 280 px and 480 px screenshots for both layouts not yet seen
 - 15:52 Dec 10: persona card page verified by screenshot at full width: logo, round photo, name and role, no chrome, no "null"
+- 19:xx Dec 10: reviewed all src/fluent files; found privilege.now.ts target name `GliderecordSecure.getValue` (lowercase r); corrected to `GlideRecordSecure.getValue` in the working tree
+- OPEN: privilege fix deployed? Expect one sys_scope_privilege row for our scope with the right name and no `Gliderecord` row
+- 19:00 Dec 10: server.js reviewed line by line: no bugs; step cap guard is back; only needed fields are sent; text is escaped by {{ }}
+- 19:06 Dec 10: static render of both layouts with the deployed CSS: no horizontal overflow at 280 px or 480 px; long step names wrap; the 2rem title takes three lines at 280 px (taste, kept)
+- OPEN: live portal check at 280 px and 480 px for both layouts
+- 19:10 Dec 10: scope decision: the sidebar page stays read-only; editing happens only on the form
+- 19:10 Dec 10: email to Chhavi drafted with three questions: how the app will be reviewed, whether Scenario flow also shows the persona, and whether drawn icons are wanted and from which source
+- OPEN: reply from Chhavi
+- OPEN: ui_action.now.ts still has only its header and imports; the two buttons are not built
+- OPEN: shared TABLE_NAME in src/fluent/names.ts; test on a branch and compare dist before and after; docs do not show a table object, so only a shared string constant is tried
+- OPEN: can demo_nobody fetch /sys_attachment.do for a logo? Only the form and list were reported denied
+- GAP: icons are shown as text labels such as [cart], not drawn; no icon source chosen yet (replaces the older "not displayed" line)
+- GAP: the table name is written in server.js and the icon names in server.js and the form note; widget scripts cannot import, so these must be kept in step by hand
+- GAP: the sidebar address is written in both button scripts; script text cannot take substitutions
+- GAP: a record with a layout that is neither value shows a blank page with no message
