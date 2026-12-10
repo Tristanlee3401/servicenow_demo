@@ -2,6 +2,7 @@
 // Docs: npx @servicenow/sdk explain form-api (also form-layout-guide)
 import '@servicenow/sdk/global'
 import { Form, default_view } from '@servicenow/sdk/core'
+import { TABLE_NAME } from './names'
 
 // The field hint is not shown on the form, so this note is where the step format is taught.
 // The icon names must match the parser's icon list.
