@@ -1,5 +1,5 @@
 (function () {
-	// A sys_id is always 32 hex characters, so this one pattern check the url parameter and the image ids.
+	// A sys_id is always 32 hex characters, so this one pattern checks the url parameter and the image ids.
 	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$/
 	var ATTACHMENT_URL_PREFIX = '/sys_attachment.do?sys_id='
 	var MAXIMUM_STEP_COUNT = 30
@@ -41,6 +41,9 @@
 		var steps = []
 		var lines = String(flow_steps_text || '').split(/\r?\n/)
 		for (var line_index = 0; line_index < lines.length; line_index++) {
+			if (steps.length >= MAXIMUM_STEP_COUNT)
+				break
+
 			var step = parse_flow_step(lines[line_index])
 			if (step === null)
 				continue
