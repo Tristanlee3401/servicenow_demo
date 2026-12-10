@@ -3,10 +3,15 @@
 		{{widget_controller.data.error_message}}
 	</p>
 
-	<img ng-if="widget_controller.data.customer_logo_url" class="customer_logo" ng-src="{{widget_controller.data.customer_logo_url}}" alt="Customer logo">
+	<img ng-if="widget_controller.data.customer_logo_url" class="customer_logo" ng-src="{{widget_controller.data.customer_logo_url}}" alt="{{widget_controller.data.customer_name}} logo">
+	<p ng-if="widget_controller.data.customer_name && !widget_controller.data.customer_logo_url">
+		<strong>
+			{{widget_controller.data.customer_name}}
+		</strong>
+	</p>
 
 	<section ng-if="widget_controller.data.layout === 'persona_card'">
-		<img ng-if="widget_controller.data.persona_photo_url" class="persona_photo" ng-src="{{widget_controller.data.persona_photo_url}}" alt="Persona photo">
+		<img ng-if="widget_controller.data.persona_photo_url" class="persona_photo" ng-src="{{widget_controller.data.persona_photo_url}}" alt="{{widget_controller.data.persona_name}}">
 		<h1>
 			{{widget_controller.data.persona_name}}
 		</h1>
