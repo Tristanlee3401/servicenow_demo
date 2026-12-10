@@ -9,7 +9,7 @@ export const record_value_privilege = CrossScopePrivilege({
 	$id: Now.ID['record_value_privilege'],
 	operation: 'execute',
 	status: 'allowed',
-	targetName: 'GliderecordSecure.getValue',
+	targetName: 'GlideRecordSecure.getValue',
 	targetScope: 'global',
 	targetType: 'scriptable',
 })
