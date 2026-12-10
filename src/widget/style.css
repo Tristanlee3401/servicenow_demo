@@ -1,16 +1,20 @@
 .sidebar {
+	--foreground_color: #000000;
+	--background_color: #FFFFFF;
+	--spacing: 16px;
+
 	box-sizing: border-box;
-	padding: 16px;
+	padding: var(--spacing);
 	font-family: monospace;
-	color: #000000;
-	background: #FFFFFF;
+	color: var(--foreground_color);
+	background: var(--background_color);
 	overflow-wrap: anywhere;
 }
 
 .sidebar img {
 	display: block;
 	max-width: 100%;
-	margin-bottom: 16px;
+	margin-bottom: var(--spacing);
 }
 
 .customer_logo {
@@ -30,17 +34,17 @@
 }
 
 .sidebar p {
-	margin: 0 0 16px;
+	margin: 0 0 var(--spacing);
 }
 
 .flow_steps {
 	margin: 0;
 	padding-left: 32px;
-	border-left: 2px solid #000000;
+	border-left: 2px solid var(--foreground_color);
 }
 
 .flow_steps li {
-	padding-bottom: 16px;
+	padding-bottom: var(--spacing);
 }
 
 .flow_steps strong,
