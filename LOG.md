@@ -189,3 +189,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: only the "Open sidebar" button is built (the brief says "or"); the link can be copied from the opened tab
 - OPEN: the flow_steps hint repeats the icon names (also in server.js and the form note); hover test pending; delete it in its own commit if nothing shows it
 - 22:50 OPEN: Open sidebar is a server action. Not tested: what happens to unsaved edits on the form when it is clicked. Test in step 8; until then, click it on a saved record with no pending changes.
+- 23:00 GAP: Open sidebar exists only on the form, as the brief asks. There is no shortcut on the list page (x_2342387_sidebar_demo_list.do); a consultant opens the record first.
+- 23:05 Sample data done on the PDI: persona card "Penguin" (existing record, unchanged); scenario flow "Purchase requisition to payment" for TL Fictional Industries with animal actors (Penguin, Owl, Squirrel, Magpie, Pelican).
+- 23:05 Verified on the page: 8 steps shown from 9 lines; the line with no step name was skipped; the unknown icon "rocket" fell back to [document].
