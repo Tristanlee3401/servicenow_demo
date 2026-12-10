@@ -1,12 +1,58 @@
 (function () {
 	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$/
 	var ATTACHMENT_URL_PREFIX = '/sys_attachment.do?sys_id='
+	var MAXIMUM_STEP_COUNT = 30
+	var MAXIMUM_FIELD_LENGTH = 80
+	var DEFAULT_ICON = 'document'
+	var KNOWN_ICONS = {
+		document: true,
+		user: true,
+		check: true,
+		cart: true,
+		ticket: true,
+		truck: true
+	}
 
 	// Returns an empty string when the stored value is empty or not a 32-character hex id.
 	function build_attachment_url(stored_value) {
 		if (!RECORD_IDENTIFIER_PATTERN.test(String(stored_value || '')))
 			return ''
 		return ATTACHMENT_URL_PREFIX + stored_value
+	}
+
+	function clean_field(raw_text) {
+		return String(raw_text || '').trim().substring(0, MAXIMUM_FIELD_LENGTH)
+	}
+
+	// One line is "Step name | Actor | Role note | Icon". A line without a step name is skipped.
+	function parse_flow_step(line) {
+		var fields = line.split('|')
+		var step_name = clean_field(fields[0])
+		if (step_name === '')
+			return null
+
+		var icon_name = clean_field(fields[3]).toLowerCase()
+		if (!KNOWN_ICONS.hasOwnProperty(icon_name))
+			icon_name = DEFAULT_ICON
+
+		return {
+			step_name: step_name,
+			actor: clean_field(fields[1]),
+			role_note: clean_field(fields[2]),
+			icon_name: icon_name
+		}
+	}
+
+	function parse_flow_steps(flow_steps_text) {
+		var steps = []
+		var lines = String(flow_steps_text || '').split(/\r?\n/)
+		for (var line_index = 0; line_index < lines.length && steps.length < MAXIMUM_STEP_COUNT; line_index++) {
+			var step = parse_flow_step(lines[line_index])
+			if (step === null)
+				continue
+			steps.push(step)
+		}
+		return steps
 	}
 
 	// Deny by default: every early return below leaves this message in place.
@@ -35,7 +81,7 @@
 	data.scenario_title = demo_record.getValue('scenario_title')
 	data.scenario_subtitle = demo_record.getValue('scenario_subtitle')
 
-	data.flow_steps = demo_record.getValue('flow_steps')
+	data.flow_steps = parse_flow_steps(demo_record.getValue('flow_steps'))
 
 	data.error_message = ''
 })()
