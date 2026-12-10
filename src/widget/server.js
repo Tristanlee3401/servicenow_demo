@@ -1,17 +1,11 @@
 (function () {
-	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$/
+	// A sys_id is always 32 hex characters, so this one pattern check the url parameter and the image ids.
+	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$
 	var ATTACHMENT_URL_PREFIX = '/sys_attachment.do?sys_id='
 	var MAXIMUM_STEP_COUNT = 30
 	var MAXIMUM_FIELD_LENGTH = 80
 	var DEFAULT_ICON = 'document'
-	var KNOWN_ICONS = {
-		document: true,
-		user: true,
-		check: true,
-		cart: true,
-		ticket: true,
-		truck: true
-	}
+	var KNOWN_ICONS_NAMES = ['document', 'user', 'check', 'cart', 'ticket', 'truck']
 
 	// Returns an empty string when the stored value is empty or not a 32-character hex id.
 	function build_attachment_url(stored_value) {
@@ -32,7 +26,7 @@
 			return null
 
 		var icon_name = clean_field(fields[3]).toLowerCase()
-		if (!KNOWN_ICONS.hasOwnProperty(icon_name))
+		if (KNOWN_ICON_NAMES.indexOf(icon_name) === -1)
 			icon_name = DEFAULT_ICON
 
 		return {
@@ -46,7 +40,7 @@
 	function parse_flow_steps(flow_steps_text) {
 		var steps = []
 		var lines = String(flow_steps_text || '').split(/\r?\n/)
-		for (var line_index = 0; line_index < lines.length && steps.length < MAXIMUM_STEP_COUNT; line_index++) {
+		for (var line_index = 0; line_index < lines.length; line_index++) {
 			var step = parse_flow_step(lines[line_index])
 			if (step === null)
 				continue
