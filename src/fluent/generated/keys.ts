@@ -29,6 +29,10 @@ declare global {
                         table: 'sys_ui_annotation'
                         id: 'f82f209bd4be46d38e1b335bb19e277a'
                     }
+                    open_sidebar: {
+                        table: 'sys_ui_action'
+                        id: '9ab7f67f5a684b84ab225c68cf449121'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: '52c0ddb0b5ab44e59f2819c53548bf24'
@@ -918,6 +922,19 @@ declare global {
                             }
                             element: 'scenario_subtitle'
                             position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_action_role'
+                        id: 'e9991b08bdaf4d1299237dc94526b29d'
+                        key: {
+                            sys_ui_action: '9ab7f67f5a684b84ab225c68cf449121'
+                            sys_user_role: {
+                                id: '2017f7f1215047269a7e0932c2f93a1b'
+                                key: {
+                                    name: 'x_2342387_sidebar.demo_user'
+                                }
+                            }
                         }
                     },
                     {
