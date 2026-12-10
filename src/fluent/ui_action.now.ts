@@ -6,6 +6,7 @@ import { demo_user } from './security.now'
 import { TABLE_NAME } from './names'
 
 // The address in the script is the portal suffix in portal.now.ts plus the demo parameter in server.js.
+// A client action (window.open) never showed on this form; this server redirect does.
 UiAction({
 	$id: Now.ID['open_sidebar'],
 	table: TABLE_NAME,
@@ -17,14 +18,7 @@ UiAction({
 		showButton: true,
 		style: 'primary'
 	},
-	client: {
-		isClient: true,
-		isUi16Compatible: true,
-		onClick: 'open_sidebar()'
-	},
 	roles: [demo_user],
 	order: 100,
-	script: `function open_sidebar() {
-		window.open('/x_2342387_sidebar?demo=' + g_form.getUniqueValue(), '_blank')
-}`,
+	script: `action.setRedirectURL('/x_2342387_sidebar?demo=' + current.getUniqueValue())`,
 })
