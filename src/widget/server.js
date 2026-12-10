@@ -1,6 +1,6 @@
 (function () {
 	// A sys_id is always 32 hex characters, so this one pattern check the url parameter and the image ids.
-	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$
+	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$/
 	var ATTACHMENT_URL_PREFIX = '/sys_attachment.do?sys_id='
 	var MAXIMUM_STEP_COUNT = 30
 	var MAXIMUM_FIELD_LENGTH = 80
