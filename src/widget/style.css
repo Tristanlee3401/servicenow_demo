@@ -1,17 +1,49 @@
 .sidebar {
 	box-sizing: border-box;
-	max-width: 100%;
 	padding: 16px;
-	font-family: system-ui, monospace;
+	font-family: monospace;
 	color: #000000;
 	background: #FFFFFF;
 	overflow-wrap: anywhere;
 }
 
-.sidebar pre {
-	white-space: pre-wrap;
+.sidebar img {
+	display: block;
+	max-width: 100%;
+	margin-bottom: 16px;
 }
 
-.error_message {
-	font-weight: bold;
+.customer_logo {
+	max-height: 48px;
+}
+
+.persona_photo {
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.sidebar h1 {
+	margin: 0 0 4px;
+	font-size: 2rem;
+}
+
+.sidebar p {
+	margin: 0 0 16px;
+}
+
+.flow_steps {
+	margin: 0;
+	padding-left: 32px;
+	border-left: 2px solid #000000;
+}
+
+.flow_steps li {
+	padding-bottom: 16px;
+}
+
+.flow_steps strong,
+.flow_steps span {
+	display: block;
 }

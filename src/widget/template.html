@@ -3,7 +3,36 @@
 		{{widget_controller.data.error_message}}
 	</p>
 
-	<pre ng-if="!widget_controller.data.error_message">
-		{{widget_controller.data | json}}
-	</pre>
+	<img ng-if="widget_controller.data.customer_logo_url" class="customer_logo" ng-src="{{widget_controller.data.customer_logo_url}}" alt="Customer logo">
+
+	<section ng-if="widget_controller.data.layout === 'persona_card'">
+		<img ng-if="widget_controller.data.persona_photo_url" class="persona_photo" ng-src="{{widget_controller.data.persona_photo_url}}" alt="Persona photo">
+		<h1>
+			{{widget_controller.data.persona_name}}
+		</h1>
+		<p>
+		{{widget_controller.data.persona_role}}
+		</p>
+	</section>
+	<section ng-if="widget_controller.data.layout === 'scenario_flow'">
+		<h1>
+			{{widget_controller.data.scenario_title}}
+		</h1>
+		<p>
+			{{widget_controller.data.scenario_subtitle}}
+		</p>
+		<ol class="flow_steps">
+			<li ng-repeat="step in widget_controller.data.flow_steps track by $index">
+				<strong>
+					{{step.step_name}}
+				</strong>
+				<span>
+					{{step.actor}}
+				</span>
+				<span>
+					{{step.role_note}}
+				</span>
+			</li>
+		</ol>
+	</section>
 </div>
