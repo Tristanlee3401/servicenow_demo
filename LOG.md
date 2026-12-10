@@ -192,3 +192,5 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 23:00 GAP: Open sidebar exists only on the form, as the brief asks. There is no shortcut on the list page (x_2342387_sidebar_demo_list.do); a consultant opens the record first.
 - 23:05 Sample data done on the PDI: persona card "Penguin" (existing record, unchanged); scenario flow "Purchase requisition to payment" for TL Fictional Industries with animal actors (Penguin, Owl, Squirrel, Magpie, Pelican).
 - 23:05 Verified on the page: 8 steps shown from 9 lines; the line with no step name was skipped; the unknown icon "rocket" fell back to [document].
+- 09:20 Added the Demo Sidebar menu with one module (Demo Sidebars, links to the list). Consultants create demos with New on that list.
+- 09:20 Verified: sys_app_module row (LIST, our table, active). Visible in the All menu as admin and viewer: opens up list of records, and from list, each record can be opened from the sidebar.
