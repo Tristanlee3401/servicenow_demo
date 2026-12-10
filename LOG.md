@@ -182,4 +182,5 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: icons are shown as text labels such as [cart], not drawn; no icon source chosen yet (replaces the older "not displayed" line)
 - GAP: the table name is written in server.js and the icon names in server.js and the form note; widget scripts cannot import, so these must be kept in step by hand
 - GAP: the sidebar address is written in both button scripts; script text cannot take substitutions
+-- 19:34 Dec 10: a comment above `api.controller` in client.js fails the build (TS213); the SDK checks that the file starts with the function (sdk-build-plugins, service-portal/utils.ts); the note lives in portal.now.ts 
 - GAP: a record with a layout that is neither value shows a blank page with no message
