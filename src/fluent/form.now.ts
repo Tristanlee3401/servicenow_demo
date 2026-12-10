@@ -72,7 +72,7 @@ export const demo_form = Form({
 							type: 'table_field'
 						},
 						{
-							field: 'scenario_substitle',
+							field: 'scenario_subtitle',
 							type: 'table_field'
 						},
 						{
@@ -82,7 +82,7 @@ export const demo_form = Form({
 							annotationType: 'Plain_Text',
 						},
 						{
-							field: 'flow_stpes',
+							field: 'flow_steps',
 							type: 'table_field'
 						},
 					],
