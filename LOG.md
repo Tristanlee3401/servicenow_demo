@@ -149,5 +149,13 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: image uploader accepts jpg, jpeg, png, bmp, gif, ico, svg (platform list); webp and avif are not supported
 - 12:09 Dec 10: image columns store the attachment sys_id; the file sits in sys_attachment under table_name `ZZ_YY` + table name, linked by table_sys_id
 - OPEN: can a user with only demo_user fetch /sys_attachment.do for that file? Prove in the step 3 security test
-- 12:2x Dec 10: widget returns customer_logo_url from the attachment sys_id; empty logo gives an empty string; inactive demo shows "This demo is not available."
+- 12:20 Dec 10: widget returns customer_logo_url from the attachment sys_id; empty logo gives an empty string; inactive demo shows "This demo is not available."
 - OPEN: persona_photo upload and non-png formats not yet tested on the instance
+- 12:50 Dec 10: security proof on the form: demo_viewer reads and cannot edit; demo_maintainer reads, edits and creates; demo_nobody is denied ("Security constraints prevent access")
+- 12:50 Dec 10: platform added snc_required_script_writer_permission to both role holders; not assigned by us, effect not yet examined
+- GAP: test users and passwords are created by hand on the instance, not in the repo
+- OPEN: viewer New and Delete denied? maintainer Delete? sidebar and logo URLs for each user?
+- 13:25 Dec 10: parser verified on the instance with 6 test lines: 4 steps out; blank and nameless lines skipped; unknown icon fell back to document; extra field ignored; long name cut at 80
+- GAP: security cells reported settled without per-cell output (viewer New/Delete, maintainer Delete, sidebar and logo URL per user)
+- GAP: persona_photo upload and non-png formats untested on the instance
+- GAP: Bad lines are skipped silently. The consultant gets no sign that line 3 was dropped. Steps past 30 are dropped silently too.
