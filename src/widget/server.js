@@ -14,6 +14,7 @@
 		return ATTACHMENT_URL_PREFIX + stored_value
 	}
 
+	// Trims whitespace and cuts the text to the field limit. A missing value becomes an empty string.
 	function clean_field(raw_text) {
 		return String(raw_text || '').trim().substring(0, MAXIMUM_FIELD_LENGTH)
 	}
