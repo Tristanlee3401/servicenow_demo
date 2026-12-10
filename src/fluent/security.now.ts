@@ -2,9 +2,7 @@
 // Docs: npx @servicenow/sdk explain role-api, then explain acl-api
 import '@servicenow/sdk/global'
 import { Role, Acl } from '@servicenow/sdk/core'
-
-// Must match the table name exactly. The build does not check this spelling.
-const TABLE_NAME = 'x_2342387_sidebar_demo'
+import { TABLE_NAME } from './names'
 
 export const demo_user = Role({
 	name: 'x_2342387_sidebar.demo_user',
