@@ -146,3 +146,4 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 12:00 Dec 10: frozen build failed after the field fix until keys.ts gained 2 element keys and 2 `deleted: true` markers; committed together
 - GAP: changing a column type on an installed table needs `--reinstall`, which wipes on-instance records
 - OPEN: do the uploads accept png, jpg, jpeg, webp, avif and gif?
+- GAP: image uploader accepts jpg, jpeg, png, bmp, gif, ico, svg (platform list); webp and avif are not supported
