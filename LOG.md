@@ -165,3 +165,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: steps are numbered by the browser beside a line, not drawn as circles on it; chosen for simplicity
 - GAP: not yet checked at 280 px and 480 px, and persona card layout not yet rendered
 - OPEN: does the portal block data: images? Only matters if icons are drawn later
+- 15:48 Dec 10: persona card record verified by query and by the tester on the page: layout persona_card, active, logo and photo attachment ids stored; persona photo upload works
+- OPEN: 280 px and 480 px screenshots for both layouts not yet seen
+- 15:52 Dec 10: persona card page verified by screenshot at full width: logo, round photo, name and role, no chrome, no "null"
