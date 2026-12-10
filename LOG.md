@@ -187,3 +187,4 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 19:58 Dec 10: stylesheet colours and the 16px gap are now custom properties on .sidebar; page unchanged
 - 20:28 Dec 10: the portal home page opens without id, so the sidebar address is /x_2342387_sidebar?demo=<sys_id>; verified in Firefox for the scenario record
 - GAP: only the "Open sidebar" button is built (the brief says "or"); the link can be copied from the opened tab
+- OPEN: the flow_steps hint repeats the icon names (also in server.js and the form note); hover test pending; delete it in its own commit if nothing shows it
