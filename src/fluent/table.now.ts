@@ -42,6 +42,7 @@ export const x_2342387_sidebar_demo = Table({
 			label: 'Layout',
 			mandatory: true,
 			default: 'scenario_flow',
+			dropdown: 'dropdown_without_none',
 			choices: LAYOUT_CHOICES
 		}),
 
