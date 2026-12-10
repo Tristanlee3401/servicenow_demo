@@ -141,3 +141,8 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 11:49 Dec 10: sys_scope_privilege for GlideRecordSecure.getValue has one record for our scope, no duplicate
 - GAP: plus icon on image fields is platform-controlled, cannot be changed from the SDK
 - OPEN: does `install --reinstall` apply the user_image and choice changes and remove the stale form rows?
+- 12:00 Dec 10: `install --reinstall` applied layout `choice` 3 and `user_image` on both image columns; an update install alone does not change existing column types
+- 12:00 Dec 10: form typos `scenario_substitle` and `flow_stpes` were mine, in form.now.ts; the SDK does not check field names against columns; fixed with a column/field comparison check
+- 12:00 Dec 10: frozen build failed after the field fix until keys.ts gained 2 element keys and 2 `deleted: true` markers; committed together
+- GAP: changing a column type on an installed table needs `--reinstall`, which wipes on-instance records
+- OPEN: do the uploads accept png, jpg, jpeg, webp, avif and gif?
