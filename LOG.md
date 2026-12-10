@@ -194,3 +194,4 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 23:05 Verified on the page: 8 steps shown from 9 lines; the line with no step name was skipped; the unknown icon "rocket" fell back to [document].
 - 09:20 Added the Demo Sidebar menu with one module (Demo Sidebars, links to the list). Consultants create demos with New on that list.
 - 09:20 Verified: sys_app_module row (LIST, our table, active). Visible in the All menu as admin and viewer: opens up list of records, and from list, each record can be opened from the sidebar.
+- 09:35 Step 8 done: private window as viewer, 280 and 480 px, both layouts, Chromium, three-click path all fine. Unsaved edits never show on the sidebar (it reads saved data only); use Open sidebar on a saved record.
