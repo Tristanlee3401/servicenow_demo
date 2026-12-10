@@ -288,6 +288,28 @@ declare global {
                     },
                     {
                         table: 'sys_ui_element'
+                        id: '24f1dda74fce4741b1b291b0837eccf8'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'flow_steps'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
                         id: '286b1e5401754cc4a4f2d3f110ce594b'
                         key: {
                             sys_ui_section: {
@@ -683,6 +705,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'b487e4e3b53a4a5e9116579c0a90f2bf'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
@@ -822,6 +845,7 @@ declare global {
                     {
                         table: 'sys_ui_element'
                         id: 'dfb2847d64884a7a8112430d9a199553'
+                        deleted: true
                         key: {
                             sys_ui_section: {
                                 id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
@@ -872,6 +896,28 @@ declare global {
                                     sys_domain: 'global'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'e776dbb0ae0e44c6bb600fb1cde342fa'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'scenario_subtitle'
+                            position: '1'
                         }
                     },
                     {
