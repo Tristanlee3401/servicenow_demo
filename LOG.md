@@ -159,3 +159,9 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - GAP: security cells reported settled without per-cell output (viewer New/Delete, maintainer Delete, sidebar and logo URL per user)
 - GAP: persona_photo upload and non-png formats untested on the instance
 - GAP: Bad lines are skipped silently. The consultant gets no sign that line 3 was dropped. Steps past 30 are dropped silently too.
+- 14:06 Dec 10: sidebar page drawn in black and white; scenario flow checked in Firefox at full width: logo, title, subtitle, 4 numbered steps joined by a vertical line, no platform chrome, no "null" text
+- 14:08 Dec 10: CSS typos (max_height, "width, height", "4 px") were silently ignored by the browser; found by reading the file, fixed
+- GAP: icon_name is parsed and checked but not displayed; drawing icons is a later step
+- GAP: steps are numbered by the browser beside a line, not drawn as circles on it; chosen for simplicity
+- GAP: not yet checked at 280 px and 480 px, and persona card layout not yet rendered
+- OPEN: does the portal block data: images? Only matters if icons are drawn later
