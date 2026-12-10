@@ -12,7 +12,7 @@ export const sidebar_widget = SPWidget({
 	name: 'Demo Sidebar',
 	id: 'x_2342387_sidebar_widget',
 	controllerAs: 'widget_controller',
-	clientScript: Now.include('../widget/client.js'),
+	clientScript: Now.include('../widget/client.js'), // client.js is intentionally empty: the server script prepares everything the template needs.
 	serverScript: Now.include('../widget/server.js'),
 	htmlTemplate: Now.include('../widget/template.html'),
 	customCss: Now.include('../widget/style.css'),
