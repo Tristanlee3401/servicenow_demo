@@ -1,10 +1,12 @@
 // Demo Sidebar table: one record per demo. Docs: npx @servicenow/sdk explain table-api
-// The table name is repeated in security.now.ts and widget/server.js. The build does not check it.
+// The table name comes from names.ts. widget/server.js keeps its own copy, because widget scripts cannot import.
 import { Table, StringColumn, ChoiceColumn, MultiLineTextColumn, BooleanColumn, GenericColumn } from '@servicenow/sdk/core'
+import { TABLE_NAME } from './names'
 
 const FLOW_STEPS_HINT =
 	'One per line: Step name | Actor | Role note | Icon (document, user, check, cart, ticket, truck).'
 
+// These two values are matched by name in widget/template.html. Rename them in both places.
 const LAYOUT_CHOICES = {
 	persona_card: {
 		label: 'Persona card'
@@ -19,7 +21,7 @@ const LAYOUT_CHOICES = {
 // Web service access is on only so read-only checks with now-sdk query can run.
 // Access is still decided by the ACLs in security.now.ts
 export const x_2342387_sidebar_demo = Table({
-	name: 'x_2342387_sidebar_demo',
+	name: TABLE_NAME,
 	label: 'Demo Sidebar',
 	display: 'customer_name',
 	accessibleFrom: 'package_private',
