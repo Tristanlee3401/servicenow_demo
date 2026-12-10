@@ -136,3 +136,8 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - Thu Dec 10: DECISION: the note above Flow steps lists the icon names (option B). The icon list is now in the note, the hint and the parser, so change them together.
 - Thu Dec 10: step 2b-1 applied. Layout is a ChoiceColumn. customer_logo and persona_photo are GenericColumn user_image. A Form with three sections and a note. A CrossScopePrivilege for GlideRecordSecure.getValue. Scratch build: only the expected files changed, keys.ts only grew (0 lines removed).
 - RISK: changing column types on an installed table is untested on the instance. A privilege that already exists as an auto-created record may be rejected as a duplicate.
+- 11:49 Dec 10: instance dictionary still `string` for layout, `image` for both image columns (sys_updated_on 2026-12-09 04:29:01), so an update install did not change existing column types (hypothesis, to be proven by reinstall)
+- 11:49 Dec 10: sys_ui_section has 4 rows: Customer, Persona card, Scenario flow, plus one empty-caption section from the first install (likely holds typo elements scenario_substitle, flow_stpes)
+- 11:49 Dec 10: sys_scope_privilege for GlideRecordSecure.getValue has one record for our scope, no duplicate
+- GAP: plus icon on image fields is platform-controlled, cannot be changed from the SDK
+- OPEN: does `install --reinstall` apply the user_image and choice changes and remove the stale form rows?
