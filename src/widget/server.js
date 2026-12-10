@@ -5,7 +5,7 @@
 	var MAXIMUM_STEP_COUNT = 30
 	var MAXIMUM_FIELD_LENGTH = 80
 	var DEFAULT_ICON = 'document'
-	var KNOWN_ICONS_NAMES = ['document', 'user', 'check', 'cart', 'ticket', 'truck']
+	var KNOWN_ICON_NAMES = ['document', 'user', 'check', 'cart', 'ticket', 'truck']
 
 	// Returns an empty string when the stored value is empty or not a 32-character hex id.
 	function build_attachment_url(stored_value) {
