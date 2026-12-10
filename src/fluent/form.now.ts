@@ -10,7 +10,7 @@ const FLOW_STEPS_NOTE =
 
 // The SDK shapes forces the depth here: form, sections, blocks, elements.
 export const demo_form = Form({
-	table: 'x_2342387_sidebar_demo',
+	table: TABLE_NAME,
 	view: default_view,
 	sections: [
 		{
