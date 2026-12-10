@@ -25,6 +25,14 @@ declare global {
                         table: 'sys_module'
                         id: '518a054cf9284e51872a910c6864282d'
                     }
+                    demo_sidebar_list_module: {
+                        table: 'sys_app_module'
+                        id: '3683f2cadb8649bba197a92286bd7bd5'
+                    }
+                    demo_sidebar_menu: {
+                        table: 'sys_app_application'
+                        id: '6484bd24293b454b9badf03b2bd72aaa'
+                    }
                     flow_steps_note: {
                         table: 'sys_ui_annotation'
                         id: 'f82f209bd4be46d38e1b335bb19e277a'
