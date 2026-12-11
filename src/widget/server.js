@@ -1,17 +1,16 @@
 (function () {
 	// A sys_id is always 32 hex characters, so this one pattern checks the url parameter and the image ids.
-	var RECORD_IDENTIFIER_PATTERN = /^[0-9a-f]{32}$/
 	var ATTACHMENT_URL_PREFIX = '/sys_attachment.do?sys_id='
 	var MAXIMUM_STEP_COUNT = 30
 	var MAXIMUM_FIELD_LENGTH = 80
 	var DEFAULT_ICON = 'document'
 	var KNOWN_ICON_NAMES = ['document', 'user', 'check', 'cart', 'ticket', 'truck']
 
-	// Returns an empty string when the stored value is empty or not a 32-character hex id.
+	// Returns an empty string when there is no stored value. The value is encoded, so it cannot change the address.
 	function build_attachment_url(stored_value) {
-		if (!RECORD_IDENTIFIER_PATTERN.test(String(stored_value || '')))
+		if (!stored_value)
 			return ''
-		return ATTACHMENT_URL_PREFIX + stored_value
+		return ATTACHMENT_URL_PREFIX + encodeURIComponent(stored_value)
 	}
 
 	// Trims whitespace and cuts the text to the field limit. A missing value becomes an empty string.
@@ -56,9 +55,9 @@
 	// Deny by default: every early return below leaves this message in place.
 	data.error_message = 'This demo is not available.'
 
-	// Anything that is not a 32-character hex id is refused before the database is asked.
+	// An empty parameter is refused. Any other value goes to the database, which finds a record or not.
 	var demo_record_identifier = String($sp.getParameter('demo') || '')
-	if (!RECORD_IDENTIFIER_PATTERN.test(demo_record_identifier))
+	if (demo_record_identifier === '')
 		return
 
 	// GlideRecordSecure applies the ACLs, so a user without demo_user gets nothing.
