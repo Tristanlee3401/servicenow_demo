@@ -20,7 +20,7 @@ A blank line or a line with no step name is skipped. An unknown icon falls back 
 
 ### What is built
 
-```bash
+```text
 src/
 ├── fluent/                  the app, written as code (ServiceNow SDK, Fluent)
 │   ├── generated/keys.ts    SDK-written ids. Committed. Do not edit.
