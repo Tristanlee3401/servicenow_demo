@@ -77,7 +77,6 @@
 	data.persona_photo_url = build_attachment_url(demo_record.getValue('persona_photo'))
 	data.scenario_title = demo_record.getValue('scenario_title')
 	data.scenario_subtitle = demo_record.getValue('scenario_subtitle')
-
 	data.flow_steps = parse_flow_steps(demo_record.getValue('flow_steps'))
 
 	data.error_message = ''
