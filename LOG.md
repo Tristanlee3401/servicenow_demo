@@ -201,3 +201,4 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 11:51 GAP: The two sample demos (penguin persona, TL Fictional Industries scenario) exist as rows on the PDI only. The update package has no records. Text is saved in samples/demos.json and copies of the logo and photo are in samples/images. Never use --reinstall: it wipes the rows and the uploaded images.
 - 11:51 Pack output checked by file list: table, columns, form, ACLs, roles, widget, page, portal, theme, menu, UI action are all present. Not verified: import into another instance, and the two author_elective_update files.
 - 11:51 Sample images: logo and penguin photo saved in samples/images.
+- 13:58 isEligibleSysID rejects 32-character non-hex, so it shares the regex's assumption; get() returns false without error for junk; isValidField checks field names.
