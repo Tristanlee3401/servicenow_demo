@@ -1,0 +1,22 @@
+[
+  {
+    "layout": "scenario_flow",
+    "persona_role": "",
+    "persona_name": "",
+    "scenario_subtitle": "How one request moves from the requester to the supplier",
+    "flow_steps": "Submit purchase requisition | Penguin | Requester | document\r\nReview the request | Owl | Line manager | user\r\nApprove the budget | Squirrel | Finance approver | check\r\n |  |  | \r\nCreate the purchase order | Magpie | Buyer | cart\r\nRaise a supplier ticket | Magpie | Buyer | ticket\r\nShip the goods | Northwind Pelican Freight | Supplier | truck\r\nConfirm delivery | Penguin | Requester | check\r\nClose the requisition | Owl | Line manager | document",
+    "active": "true",
+    "customer_name": "TL Fictional Industries",
+    "scenario_title": "Purchase requisition approval"
+  },
+  {
+    "layout": "persona_card",
+    "persona_role": "Baby",
+    "persona_name": "Penguin",
+    "scenario_subtitle": "",
+    "flow_steps": "",
+    "active": "true",
+    "customer_name": "TL Fictional Industries",
+    "scenario_title": ""
+  }
+]
