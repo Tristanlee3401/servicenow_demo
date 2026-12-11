@@ -195,3 +195,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 09:20 Added the Demo Sidebar menu with one module (Demo Sidebars, links to the list). Consultants create demos with New on that list.
 - 09:20 Verified: sys_app_module row (LIST, our table, active). Visible in the All menu as admin and viewer: opens up list of records, and from list, each record can be opened from the sidebar.
 - 09:35 Step 8 done: private window as viewer, 280 and 480 px, both layouts, Chromium, three-click path all fine. Unsaved edits never show on the sidebar (it reads saved data only); use Open sidebar on a saved record.
+- 11:20 Open sidebar: client action, showFormButtonV2, no clientScriptV2 (tested: button still shows, click opens the clean page in a new tab). window is null in the script, so it uses g_navigation.open.
+- 11:20 Cause of the header and the 30 px sideways scroll at 280 px: the same-tab server redirect loaded the sidebar inside the platform frame (address bar stayed on the form). The page itself was clean when opened directly. Not a CSS problem; overflow-x edit reverted.
+- 11:20 Stored SDK login became unreadable (the keyring returned a bad key); reset with the prompt, logged in again with auth --add and auth --use.
