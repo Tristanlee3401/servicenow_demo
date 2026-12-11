@@ -198,3 +198,6 @@ Newest entries at the bottom. Times come from the terminal prompt.
 - 11:20 Open sidebar: client action, showFormButtonV2, no clientScriptV2 (tested: button still shows, click opens the clean page in a new tab). window is null in the script, so it uses g_navigation.open.
 - 11:20 Cause of the header and the 30 px sideways scroll at 280 px: the same-tab server redirect loaded the sidebar inside the platform frame (address bar stayed on the form). The page itself was clean when opened directly. Not a CSS problem; overflow-x edit reverted.
 - 11:20 Stored SDK login became unreadable (the keyring returned a bad key); reset with the prompt, logged in again with auth --add and auth --use.
+- 11:51 GAP: The two sample demos (penguin persona, TL Fictional Industries scenario) exist as rows on the PDI only. The update package has no records. Text is saved in samples/demos.json and copies of the logo and photo are in samples/images. Never use --reinstall: it wipes the rows and the uploaded images.
+- 11:51 Pack output checked by file list: table, columns, form, ACLs, roles, widget, page, portal, theme, menu, UI action are all present. Not verified: import into another instance, and the two author_elective_update files.
+- 11:51 Sample images: logo and penguin photo saved in samples/images.
