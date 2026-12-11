@@ -1,4 +1,4 @@
-// The Demo Sidebar entry in the All manu: opens the list of demos.
+// The Demo Sidebar entry in the All menu: opens the list of demos.
 // Consultants create a demo with the New button on that list.
 import '@servicenow/sdk/global'
 import { ApplicationMenu, Record } from '@servicenow/sdk/core'
