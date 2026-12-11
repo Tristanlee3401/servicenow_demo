@@ -31,5 +31,5 @@ UiAction({
 	order: 100,
 	script: `function open_sidebar() {
 		g_navigation.open('/x_2342387_sidebar?demo=' + g_form.getUniqueValue(), '_blank')
-	}`,
+	}`
 })

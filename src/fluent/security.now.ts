@@ -6,14 +6,14 @@ import { TABLE_NAME } from './names'
 
 export const demo_user = Role({
 	name: 'x_2342387_sidebar.demo_user',
-	description: 'Can read demo sidebars and open the sidebar page.',
+	description: 'Can read demo sidebars and open the sidebar page.'
 })
 
 // A maintainer contains demo_user, so nobody needs two role grants.
 export const demo_maintainer = Role({
 	name: 'x_2342387_sidebar.demo_maintainer',
 	description: 'Can create, edit and delete demo sidebars. Includes demo_user.',
-	containsRoles: [demo_user],
+	containsRoles: [demo_user]
 })
 
 // Admin override is on so the admin role can manage demos without holding the demo roles.
@@ -26,7 +26,7 @@ Acl({
 	decisionType: 'allow',
 	active: true,
 	adminOverrides: true,
-	description: 'Read demo sidebars',
+	description: 'Read demo sidebars'
 })
 
 Acl({
@@ -38,7 +38,7 @@ Acl({
 	decisionType: 'allow',
 	active: true,
 	adminOverrides: true,
-	description: 'Create demo sidebars',
+	description: 'Create demo sidebars'
 })
 
 Acl({
@@ -50,7 +50,7 @@ Acl({
 	decisionType: 'allow',
 	active: true,
 	adminOverrides: true,
-	description: 'Edit demo sidebars',
+	description: 'Edit demo sidebars'
 })
 
 Acl({
@@ -62,5 +62,5 @@ Acl({
 	decisionType: 'allow',
 	active: true,
 	adminOverrides: true,
-	description: 'Delete demo sidebars',
+	description: 'Delete demo sidebars'
 })
