@@ -14,7 +14,7 @@ const LAYOUT_CHOICES = {
 
 	scenario_flow: {
 		label: 'Scenario flow'
-	},
+	}
 }
 
 // Private: no other app needs this table, and the platform default is public.

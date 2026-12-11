@@ -11,7 +11,7 @@ const demo_sidebar_menu = ApplicationMenu({
 	hint: 'Customer demos for the sidebar page',
 	roles: [demo_user],
 	active: true,
-	order: 100,
+	order: 100
 })
 
 Record({
@@ -23,6 +23,6 @@ Record({
 		link_type: 'LIST',
 		name: TABLE_NAME,
 		active: true,
-		order: 100,
+		order: 100
 	},
 })

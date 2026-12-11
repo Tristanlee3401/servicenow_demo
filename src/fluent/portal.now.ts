@@ -16,14 +16,14 @@ export const sidebar_widget = SPWidget({
 	serverScript: Now.include('../widget/server.js'),
 	htmlTemplate: Now.include('../widget/template.html'),
 	customCss: Now.include('../widget/style.css'),
-	roles: [demo_user],
+	roles: [demo_user]
 })
 
 // The page is built from the inside out, one level per constant, to stay flat.
 const sidebar_instance: SPInstance = {
 	$id: Now.ID['sidebar_instance'],
 	widget: sidebar_widget,
-	order: 1,
+	order: 1
 }
 
 const sidebar_column: SPColumn = {
@@ -50,12 +50,12 @@ export const sidebar_page = SPPage({
 	title: 'Demo Sidebar',
 	public: false,
 	roles: [demo_user],
-	containers: [sidebar_container],
+	containers: [sidebar_container]
 })
 
 export const sidebar_theme = SPTheme({
 	$id: Now.ID['sidebar_theme'],
-	name: 'Demo Sidebar Theme',
+	name: 'Demo Sidebar Theme'
 })
 
 export const sidebar_portal = ServicePortal({
@@ -63,5 +63,5 @@ export const sidebar_portal = ServicePortal({
 	title: 'Demo Sidebar',
 	urlSuffix: 'x_2342387_sidebar',
 	theme: sidebar_theme,
-	homePage: sidebar_page,
+	homePage: sidebar_page
 })

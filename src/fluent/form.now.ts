@@ -80,7 +80,7 @@ export const demo_form = Form({
 							type: 'annotation',
 							annotationId: Now.ID['flow_steps_note'],
 							text: FLOW_STEPS_NOTE,
-							annotationType: 'Plain_Text',
+							annotationType: 'Plain_Text'
 						},
 						{
 							field: 'flow_steps',
