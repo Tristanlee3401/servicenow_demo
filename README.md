@@ -39,7 +39,6 @@ src/
 │   └── client.js            an empty controller. The server does the work.
 └── jsconfig*.json           editor settings
 samples/                     the two sample demos (demos.json) and their images
-LOG.md                       dated working log
 ```
 
 #### Design
