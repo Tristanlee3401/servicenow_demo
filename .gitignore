@@ -6,3 +6,4 @@ target/
 *.tsbuildinfo
 *.swp
 .jest_cache
+LOG.md
