@@ -9,7 +9,7 @@
 	// The id is encoded so an odd stored value cannot change the address.
 	function build_attachment_url(stored_value) {
 		if (stored_value)
-			return ATTCHMENT_URL_PREFIX + encodeURIComponent(stored_value)
+			return ATTACHMENT_URL_PREFIX + encodeURIComponent(stored_value)
 		return ''
 	}
 
@@ -65,12 +65,13 @@
 	// GlideRecordSecure applies the ACLs, so a user without demo_user gets nothing.
 	// The table name is the same as TABLE_NAME in names.ts. This file cannot import it.
 	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
+	var is_found = demo_record.get(demo_record_identifier)
 	if (!is_found)
 		return
 
 	// An inactive demo is treated as missing, so a retired demo does not show.
 	var is_active = demo_record.getValue('active') === '1'
-	if(!is_active)
+	if (!is_active)
 		return
 
 	data.layout = demo_record.getValue('layout')
