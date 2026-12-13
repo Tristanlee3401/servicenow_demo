@@ -63,7 +63,8 @@
 		return
 
 	// GlideRecordSecure applies the ACLs, so a user without demo_user gets nothing.
-	// The table name is the same as TABLE_NAME in names.ts. This file cannot import it.
+	// The table name is the same as TABLE_NAME in names.ts.
+	// The SDK copies this file as text into the widget, so it keeps its own copy.
 	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
 	var is_found = demo_record.get(demo_record_identifier)
 	if (!is_found)
