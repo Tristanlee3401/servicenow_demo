@@ -39,7 +39,7 @@
 
 .flow_steps {
 	margin: 0;
-	padding-left: 32px;
+	padding-left: 5ch;
 	border-left: 2px solid var(--foreground_color);
 }
 
