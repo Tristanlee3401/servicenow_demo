@@ -5,19 +5,21 @@
 	var DEFAULT_ICON = 'document'
 	var KNOWN_ICON_NAMES = ['document', 'user', 'check', 'cart', 'ticket', 'truck']
 
-	// Returns an empty string when there is no stored value. The value is encoded, so it cannot change the address.
+	// Returns the download address for a stored attachment id, or an empty string when there is none.
+	// The id is encoded so an odd stored value cannot change the address.
 	function build_attachment_url(stored_value) {
-		if (!stored_value)
-			return ''
-		return ATTACHMENT_URL_PREFIX + encodeURIComponent(stored_value)
+		if (stored_value)
+			return ATTCHMENT_URL_PREFIX + encodeURIComponent(stored_value)
+		return ''
 	}
 
-	// Trims whitespace and cuts the text to the field limit. A missing value becomes an empty string.
+	// Returns a field as plain text that fits the sidebar. A missing value becomes an empty string.
 	function clean_field(raw_text) {
 		return String(raw_text || '').trim().substring(0, MAXIMUM_FIELD_LENGTH)
 	}
 
-	// One line is "Step name | Actor | Role note | Icon". A line without a step name is skipped.
+	// One line is "Step name | Actor | Role note | Icon".
+	// A line without a step name is skipped, so one bad line cannot break the page.
 	function parse_flow_step(line) {
 		var fields = line.split('|')
 		var step_name = clean_field(fields[0])
@@ -36,6 +38,7 @@
 		}
 	}
 
+	// Returns the clean steps, capped so the sidebar stays short.
 	function parse_flow_steps(flow_steps_text) {
 		var steps = []
 		var lines = String(flow_steps_text || '').split(/\r?\n/)
@@ -51,21 +54,23 @@
 		return steps
 	}
 
-	// Deny by default: every early return below leaves this message in place.
+	// Deny by default: the page shows this message unless the checks below pass.
 	data.error_message = 'This demo is not available.'
 
-	// An empty parameter is refused. Any other value goes to the database, which finds a record or not.
+	// Refuses an empty parameter. The lookup below decides whether any other value is a real demo.
 	var demo_record_identifier = String($sp.getParameter('demo') || '')
 	if (demo_record_identifier === '')
 		return
 
 	// GlideRecordSecure applies the ACLs, so a user without demo_user gets nothing.
+	// The table name is the same as TABLE_NAME in names.ts. This file cannot import it.
 	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
-	if (!demo_record.get(demo_record_identifier))
+	if (!is_found)
 		return
 
-	// getValue returns "1" for a ticked Active box. An inactive demo looks the same as a missing one.
-	if (demo_record.getValue('active') !== '1')
+	// An inactive demo is treated as missing, so a retired demo does not show.
+	var is_active = demo_record.getValue('active') === '1'
+	if(!is_active)
 		return
 
 	data.layout = demo_record.getValue('layout')
