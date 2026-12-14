@@ -29,6 +29,9 @@
 		<ol class="flow_steps">
 			<li ng-repeat="step in widget_controller.data.flow_steps track by $index">
 				<strong>
+					<i class="fa"
+						ng-class="step.icon_class"
+						aria-hidden="true"></i>
 					{{step.step_name}}
 				</strong>
 				<span>
@@ -36,9 +39,6 @@
 				</span>
 				<span>
 					{{step.role_note}}
-				</span>
-				<span>
-					[{{step.icon_name}}]
 				</span>
 			</li>
 		</ol>
