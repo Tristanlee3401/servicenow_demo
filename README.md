@@ -4,14 +4,10 @@ A small scoped ServiceNow app (`x_2342387_sidebar`) on a PDI (`https://dev509982
 
 Names start with the app scope: `x_` marks a custom scoped app, `2342387` is the instance's company code, and `sidebar` is the app name. The table is therefore `x_2342387_sidebar_demo`.
 
-### How to use
+## How to use
 
 1. Open **All > Demo Sidebar > Demo Sidebars** and click **New**.
 2. Fill in the Customer section, then either the Persona card or the Scenario flow section. Set **Active**.
-
-    > [!NOTE]
-    >
-    > Supported image file types: .jpg, .png, .bmp, .gif, .jpeg, .ico, .svg
 
 3. Save/Update, then click **Open sidebar**. It opens `/x_2342387_sidebar?demo=<sys_id>` in a new tab.
 4. Put the two tabs side by side with the browser's split view.
@@ -21,7 +17,7 @@ Flow steps, one per line: `Step name | Actor | Role note | Icon`.
 The icon is one of `document`, `user`, `check`, `cart`, `ticket`, `truck`. A blank line or
 a line with no step name is skipped. An unknown icon shows `document`.
 
-### What is built
+## What is built
 
 ```text
 src/
@@ -44,7 +40,7 @@ src/
 samples/                     the two sample demos, and their images
 ```
 
-#### Design
+## Design
 
 - One table. The Layout dropdown decides which layout the page shows.
 - `server.js` loads the record with `GlideRecordSecure`, so the viewer's access rules apply. It parses the steps and gives the template clean data.
@@ -55,7 +51,16 @@ samples/                     the two sample demos, and their images
 
 ## Why Service Portal, not UI Builder
 
-Built with the ServiceNow SDK, which writes the Portal records as code. The page is four plain files, and it reads the record id from the URL with `$sp.getParameter`. A portal theme with no header gives the bare page the brief asks for. I did not build a UI Builder version, so there is no comparison.
+ServiceNow's community article says to choose by audience, requester or fulfiller. This app does not fit that model: nobody asks for work or fulfils it. The article says to use its comparison table in that case. I chose Service Portal on the rows that matter for a narrow read-only page: it is responsive and pixel-perfect there, while UI Builder is described as partly responsive and not pixel-perfect. The article is from 2022 and says UI Builder has gained features since, so this gap may have closed.
+
+I also used it for what I could check on this instance:
+
+- The SDK documents Service Portal and writes it as code, so the page is four plain files in this repository. My search of its docs found no UI Builder support.
+- A portal theme with no header or footer gives the bare page the brief asks for.
+
+I did not build a UI Builder version, so this is not a measured comparison. It is listed under Next steps.
+
+source: <https://www.servicenow.com/community/next-experience-articles/ui-builder-and-service-portal/ta-p/2370515>
 
 ## Setup
 
@@ -66,14 +71,16 @@ To install on another instance (needs Node):
 ```text
 npm ci
 npm run build -- --frozenKeys
-npx @servicenow/sdk auth --add <your instance URL> --type basic --alias pdi_admin --username admin --password-stdin
+
+read -rsp 'Admin password: ' admin_password && echo && printf '%s' "$admin_password" | npx @servicenow/sdk auth --add <your instance URL> --type basic --alias pdi_admin --username admin --password-stdin; unset admin_password
+
 npx @servicenow/sdk auth --use pdi_admin
 npm run deploy
 ```
 
 Then:
 
-1. Assign `x_2342387_sidebar.demo_user` (read, open) or `demo_maintainer` (edit) to your users. Roles comes with the app. Who holds them does not.
+1. Assign `x_2342387_sidebar.demo_user` (read, open) or `demo_maintainer` (edit) to your users. The roles come with the app. Who holds them does not.
 2. Import the two sample demos from `samples/` and upload their images if they are missing (see Known gaps).
 
 ## Sample demos
