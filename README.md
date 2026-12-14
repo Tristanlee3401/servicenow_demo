@@ -2,6 +2,8 @@
 
 A small scoped ServiceNow app (`x_2342387_sidebar`) on a PDI (`https://dev509982.service-now.com/`, release Brazil). The admin and viewer logins are sent separately, not in this file. A consultant fills in a form, and a narrow page beside it shows the customer's logo and either a persona or a scenario flow. It replaces a hand-made PowerPoint slide that was slow to update.
 
+Names start with the app scope: `x_` marks a custom scoped app, `2342387` is the instance's company code, and `sidebar` is the app name. The table is therefore `x_2342387_sidebar_demo`.
+
 ### How to use
 
 1. Open **All > Demo Sidebar > Demo Sidebars** and click **New**.
@@ -16,7 +18,8 @@ A small scoped ServiceNow app (`x_2342387_sidebar`) on a PDI (`https://dev509982
 
 Flow steps, one per line: `Step name | Actor | Role note | Icon`.
 
-A blank line or a line with no step name is skipped. An unknown icon falls back to `document`.
+The icon is one of `document`, `user`, `check`, `cart`, `ticket`, `truck`. A blank line or
+a line with no step name is skipped. An unknown icon shows `document`.
 
 ### What is built
 
@@ -38,7 +41,7 @@ src/
 │   ├── style.css            the look at 280-480 px
 │   └── client.js            an empty controller. The server does the work.
 └── jsconfig*.json           editor settings
-samples/                     the two sample demos (demos.json) and their images
+samples/                     the two sample demos, and their images
 ```
 
 #### Design
@@ -48,7 +51,7 @@ samples/                     the two sample demos (demos.json) and their images
 - A demo that is missing, inactive or not allowed shows "This demo is not available." The page does not say which.
 - `demo_user` reads and opens. `demo_maintainer` includes `demo_user` and edits. The widget and the page both require `demo_user`.
 - The theme sets no header or footer. The button opens a new tab because inside the platform frame the page got a ServiceNow header and a 310 px minimum width.
-- Icons are text labels, such as `[cart]`.
+- `server.js` keeps its own copy of the table name. The SDK copies the script as text into the widget (checked in `dist/`), so it cannot import `names.ts`.
 
 ## Why Service Portal, not UI Builder
 
@@ -68,7 +71,10 @@ npx @servicenow/sdk auth --use pdi_admin
 npm run deploy
 ```
 
-Roles come with the app. Who holds them does not: assign `x_2342387_sidebar.demo_user` (read, open) or `demo_maintainer` (edit) to your users.
+Then:
+
+1. Assign `x_2342387_sidebar.demo_user` (read, open) or `demo_maintainer` (edit) to your users. Roles comes with the app. Who holds them does not.
+2. Import the two sample demos from `samples/` and upload their images if they are missing (see Known gaps).
 
 ## Sample demos
 
@@ -77,19 +83,27 @@ Roles come with the app. Who holds them does not: assign `x_2342387_sidebar.demo
 
 ## Known gaps
 
-- Sample records and images are not in the update set. They are in `samples/` for testing purposes.
+- The scope name uses this PDI's company code. How that behaves on an instance with a different code is untested.
+- The sample demos are not in the update set. They are exported as XML in `samples/`,
+  and importing them into another instance is untested.
+- Importing the app into another instance is untested.
 - Role assignments and test users are instance data, not code.
-- Importing the update set into another instance is unverified.
+- The icon is typed in the step line, so there is no dropdown. A dropdown needs a table
+  with one record per step.
 - Unsaved edits do not show on the sidebar.
-- Why the button needed `showFormButtonV2`, and why `window` is null in its script, is not explained.
+- Why the button needed `showFormButtonV2`, and why `window` is null in its script, is
+  not explained.
 - The steps column holds 4000 characters. The page allows 30 steps.
+- On Linux the SDK may report "Stored credentials could not be read". The SDK docs list
+  `SN_SDK_KEY_SOURCE=env` as the fix.
 
 ## Next steps
 
-- Include the sample data in the update set.
+- A step table, so an admin picks each icon from a list.
+- The persona photo beside the matching actor.
+- Sample data in the update set. The SDK's Record docs say nothing about attachments.
 - A UI Builder version, to compare.
-- Drawn icons instead of text labels.
 - Editing from the sidebar itself.
-- Open sidebar button from records list.
-- Show a specific message for each failure case, which is currently hidden on purpose.
-- Ship a group that carries demo_user, and the admin adds people to the group.
+- An Open sidebar button on the records list.
+- A specific message for each failure case, which is hidden on purpose now.
+- A group that carries `demo_user`, so an admin adds people to the group.
