@@ -3,8 +3,8 @@
 import '@servicenow/sdk/global'
 import { CrossScopePrivilege } from '@servicenow/sdk/core'
 
-// The instance auto-created this record on the first page load. Declaring it here means a
-// reviewer's instance does not depend on auto-grant to run the widget.
+// The permission the widget needs to call GlideRecordSecure.getValue.
+// Declared here so a new instance has it without waiting for the platform.
 export const record_value_privilege = CrossScopePrivilege({
 	$id: Now.ID['record_value_privilege'],
 	operation: 'execute',
