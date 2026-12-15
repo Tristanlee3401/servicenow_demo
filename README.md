@@ -71,9 +71,16 @@ To install on another instance (needs Node):
 ```text
 npm ci
 npm run build -- --frozenKeys
+read -rsp 'Admin password: ' admin_password && echo
 
-read -rsp 'Admin password: ' admin_password && echo && printf '%s' "$admin_password" | npx @servicenow/sdk auth --add <your instance URL> --type basic --alias pdi_admin --username admin --password-stdin; unset admin_password
+printf '%s' "$admin_password" | npx @servicenow/sdk auth \
+  --add <your instance URL> \
+  --type basic \
+  --alias pdi_admin \
+  --username admin \
+  --password-stdin
 
+unset admin_password
 npx @servicenow/sdk auth --use pdi_admin
 npm run deploy
 ```
