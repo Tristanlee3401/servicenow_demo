@@ -10,47 +10,31 @@ import { TABLE_NAME } from './names'
 UiPolicy({
 	$id: Now.ID['hide_scenario_flow_policy'],
 	table: TABLE_NAME,
-	shortDescription: 'Hide the flow fields for a persona card',
+	shortDescription: 'Hide the flow tab for a persona card',
 	conditions: 'layout=persona_card',
-	actions: [
-		{
-			field: 'scenario_title',
-			visible: false
-		},
-		{
-			field: 'scenario_subtitle',
-			visible: false
-		},
-		{
-			field: 'flow_steps',
-			visible: false
-		}
-	],
+	runScripts: true,
+	scriptTrue: `function onCondition() {
+		g_form.setSectionDisplay('scenario_flow', false)
+	}`,
+	scriptFalse: `function onCondition() {
+		g_form.setSectionDisplay('scenario_flow', true)
+	}`,
 	global: true,
 	onLoad: true,
-	reverseIfFalse: true
 })
 
 UiPolicy({
 	$id: Now.ID['hide_persona_card_policy'],
 	table: TABLE_NAME,
-	shortDescription: 'Hide out the persona fields for a scenario flow',
+	shortDescription: 'Hide out the persona tab for a scenario flow',
 	conditions: 'layout=scenario_flow',
-	actions: [
-		{
-			field: 'persona_name',
-			visible: false
-		},
-		{
-			field: 'persona_role',
-			visible: false
-		},
-		{
-			field: 'persona_photo',
-			visible: false
-		}
-	],
+	runScripts: true,
+	scriptTrue: `function onCondition() {
+		g_form.setSectionDisplay('scenario_flow', false)
+	}`,
+	scriptFalse: `function onCondition() {
+		g_form.setSectionDisplay('scenario_flow', true)
+	}`,
 	global: true,
 	onLoad: true,
-	reverseIfFalse: true
 })
