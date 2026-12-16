@@ -169,6 +169,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy'
+                        id: '0e66cc6eb2804076a2d7f1d094962fa5'
+                        key: {
+                            table: 'x_2342387_sidebar_demo'
+                            short_description: 'Grey out the flow fields for a persona card'
+                        }
+                    },
+                    {
                         table: 'sys_ui_form_section'
                         id: '0e9b7cd8451d404db058162c6ffe5f06'
                         deleted: true
@@ -343,6 +351,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: '2b4b97be545849b794e73e094cfd448d'
+                        key: {
+                            ui_policy: {
+                                id: '0e66cc6eb2804076a2d7f1d094962fa5'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Grey out the flow fields for a persona card'
+                                }
+                            }
+                            field: 'flow_steps'
+                        }
+                    },
+                    {
                         table: 'sys_user_role_contains'
                         id: '35be69e90fd64b3bbc7015c4cc27c41c'
                         key: {
@@ -380,6 +402,20 @@ declare global {
                             }
                             element: 'scenario_title'
                             position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: '3d93f3d7a81e4c0f889f5a0f419dcf93'
+                        key: {
+                            ui_policy: {
+                                id: '0e66cc6eb2804076a2d7f1d094962fa5'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Grey out the flow fields for a persona card'
+                                }
+                            }
+                            field: 'scenario_subtitle'
                         }
                     },
                     {
@@ -682,6 +718,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: '851f71ce609e41b18cacfa1f61f46949'
+                        key: {
+                            ui_policy: {
+                                id: '0e66cc6eb2804076a2d7f1d094962fa5'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Grey out the flow fields for a persona card'
+                                }
+                            }
+                            field: 'scenario_title'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '928001d1bdb24e4e9814b7a4b1d62ebc'
                         key: {
@@ -788,6 +838,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: 'cd664002a0824b48bc6e6f6c8da8c800'
+                        key: {
+                            ui_policy: {
+                                id: 'f0c7695b4a804319b60f29bf021d2552'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Grey out the persona fields for a scenario flow'
+                                }
+                            }
+                            field: 'persona_role'
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: 'ce3fe8feaa3d4dd5bd7b61767c1ad06f'
                         key: {
@@ -852,6 +916,20 @@ declare global {
                             name: 'x_2342387_sidebar_demo'
                             element: 'scenario_title'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: 'deadf9bfb35c46289ec6471701a2fcbe'
+                        key: {
+                            ui_policy: {
+                                id: 'f0c7695b4a804319b60f29bf021d2552'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Grey out the persona fields for a scenario flow'
+                                }
+                            }
+                            field: 'persona_photo'
                         }
                     },
                     {
@@ -943,6 +1021,28 @@ declare global {
                                     name: 'x_2342387_sidebar.demo_user'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: 'ec0c5e6a35904517a479339542adc2ba'
+                        key: {
+                            ui_policy: {
+                                id: 'f0c7695b4a804319b60f29bf021d2552'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Grey out the persona fields for a scenario flow'
+                                }
+                            }
+                            field: 'persona_name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy'
+                        id: 'f0c7695b4a804319b60f29bf021d2552'
+                        key: {
+                            table: 'x_2342387_sidebar_demo'
+                            short_description: 'Grey out the persona fields for a scenario flow'
                         }
                     },
                     {
