@@ -30,10 +30,10 @@ UiPolicy({
 	conditions: 'layout=scenario_flow',
 	runScripts: true,
 	scriptTrue: `function onCondition() {
-		g_form.setSectionDisplay('scenario_flow', false)
+		g_form.setSectionDisplay('persona_card', false)
 	}`,
 	scriptFalse: `function onCondition() {
-		g_form.setSectionDisplay('scenario_flow', true)
+		g_form.setSectionDisplay('persona_card', true)
 	}`,
 	global: true,
 	onLoad: true,
