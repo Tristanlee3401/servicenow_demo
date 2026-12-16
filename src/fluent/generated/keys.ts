@@ -549,6 +549,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy'
+                        id: '4fefeb37ccbf4193af7b0d234bd63c55'
+                        key: {
+                            table: 'x_2342387_sidebar_demo'
+                            short_description: 'Hide the flow tab for a persona card'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '501a3968746e4f2792274bc39af96650'
                         key: {
@@ -744,8 +752,17 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy'
+                        id: '956101cfaf0841d4a7abcd64d1e73275'
+                        key: {
+                            table: 'x_2342387_sidebar_demo'
+                            short_description: 'Hide out the persona tab for a scenario flow'
+                        }
+                    },
+                    {
                         table: 'sys_ui_policy_action'
                         id: '994fe98fd93d4fdf9aed213f2810ea03'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'a60f1ef0d403474a9475e6b6044d320e'
@@ -776,6 +793,7 @@ declare global {
                     {
                         table: 'sys_ui_policy'
                         id: 'a60f1ef0d403474a9475e6b6044d320e'
+                        deleted: true
                         key: {
                             table: 'x_2342387_sidebar_demo'
                             short_description: 'Hide the flow fields for a persona card'
@@ -838,6 +856,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'b65bb22c4cd34a8d8d0bfccdbdb512fc'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'e06ced189faa4e6d8583c75146658762'
@@ -867,6 +886,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'bfe4041a1b8d43e0a0dac96aa7c9628c'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'a60f1ef0d403474a9475e6b6044d320e'
@@ -1014,6 +1034,7 @@ declare global {
                     {
                         table: 'sys_ui_policy'
                         id: 'e06ced189faa4e6d8583c75146658762'
+                        deleted: true
                         key: {
                             table: 'x_2342387_sidebar_demo'
                             short_description: 'Hide out the persona fields for a scenario flow'
@@ -1105,6 +1126,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'eeed469beed34dc68d61203fa3ad40f1'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'e06ced189faa4e6d8583c75146658762'
@@ -1139,6 +1161,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'f762ed9e9d1f49e69380f15f2df99091'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'e06ced189faa4e6d8583c75146658762'
@@ -1161,6 +1184,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'f968775d09864d62b37da5befdbf6a78'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'a60f1ef0d403474a9475e6b6044d320e'
