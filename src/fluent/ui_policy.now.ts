@@ -1,29 +1,29 @@
-// Greys out the fields of the layout that is not chosen on the Demo Sidebar form.
+// Shows only the fields of the chosen layout on the Demo Sidebar form.
 // Docs: npx @servicenow/sdk explain uipolicy-api
 import '@servicenow/sdk/global'
 import { UiPolicy } from '@servicenow/sdk/core'
 import { TABLE_NAME } from './names'
 
-// The page shows one layout, so filling in both would be wasted work.
-// A saved demo opens already greyed out, and changing the layout undoes it.
+// The page shows one layout, so the other layout's fields only confuse.
+// A saved demo opens with the other layout hidden. A new choice undoes it.
 
 UiPolicy({
-	$id: Now.ID['grey_out_scenario_flow_policy'],
+	$id: Now.ID['hide_scenario_flow_policy'],
 	table: TABLE_NAME,
-	shortDescription: 'Grey out the flow fields for a persona card',
+	shortDescription: 'Hide the flow fields for a persona card',
 	conditions: 'layout=persona_card',
 	actions: [
 		{
 			field: 'scenario_title',
-			readOnly: true
+			visible: false
 		},
 		{
 			field: 'scenario_subtitle',
-			readOnly: true
+			visible: false
 		},
 		{
 			field: 'flow_steps',
-			readOnly: true
+			visible: false
 		}
 	],
 	global: true,
@@ -32,22 +32,22 @@ UiPolicy({
 })
 
 UiPolicy({
-	$id: Now.ID['grey_out_persona_card_policy'],
+	$id: Now.ID['hide_persona_card_policy'],
 	table: TABLE_NAME,
-	shortDescription: 'Grey out the persona fields for a scenario flow',
+	shortDescription: 'Hide out the persona fields for a scenario flow',
 	conditions: 'layout=scenario_flow',
 	actions: [
 		{
 			field: 'persona_name',
-			readOnly: true
+			visible: false
 		},
 		{
 			field: 'persona_role',
-			readOnly: true
+			visible: false
 		},
 		{
 			field: 'persona_photo',
-			readOnly: true
+			visible: false
 		}
 	],
 	global: true,
