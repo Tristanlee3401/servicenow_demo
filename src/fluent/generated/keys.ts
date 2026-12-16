@@ -171,6 +171,7 @@ declare global {
                     {
                         table: 'sys_ui_policy'
                         id: '0e66cc6eb2804076a2d7f1d094962fa5'
+                        deleted: true
                         key: {
                             table: 'x_2342387_sidebar_demo'
                             short_description: 'Grey out the flow fields for a persona card'
@@ -353,6 +354,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: '2b4b97be545849b794e73e094cfd448d'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: '0e66cc6eb2804076a2d7f1d094962fa5'
@@ -407,6 +409,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: '3d93f3d7a81e4c0f889f5a0f419dcf93'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: '0e66cc6eb2804076a2d7f1d094962fa5'
@@ -720,6 +723,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: '851f71ce609e41b18cacfa1f61f46949'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: '0e66cc6eb2804076a2d7f1d094962fa5'
@@ -740,6 +744,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: '994fe98fd93d4fdf9aed213f2810ea03'
+                        key: {
+                            ui_policy: {
+                                id: 'a60f1ef0d403474a9475e6b6044d320e'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Hide the flow fields for a persona card'
+                                }
+                            }
+                            field: 'scenario_subtitle'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '99b51af87c4f4897b6d918949ab8418c'
                         key: {
@@ -753,6 +771,14 @@ declare global {
                             name: 'x_2342387_sidebar_demo'
                             element: 'active'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy'
+                        id: 'a60f1ef0d403474a9475e6b6044d320e'
+                        key: {
+                            table: 'x_2342387_sidebar_demo'
+                            short_description: 'Hide the flow fields for a persona card'
                         }
                     },
                     {
@@ -810,6 +836,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: 'b65bb22c4cd34a8d8d0bfccdbdb512fc'
+                        key: {
+                            ui_policy: {
+                                id: 'e06ced189faa4e6d8583c75146658762'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Hide out the persona fields for a scenario flow'
+                                }
+                            }
+                            field: 'persona_role'
+                        }
+                    },
+                    {
                         table: 'sys_db_object'
                         id: 'b9107cc614ba49a980c2a46d21d0785a'
                         key: {
@@ -822,6 +862,20 @@ declare global {
                         key: {
                             name: 'x_2342387_sidebar_demo'
                             element: 'persona_role'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: 'bfe4041a1b8d43e0a0dac96aa7c9628c'
+                        key: {
+                            ui_policy: {
+                                id: 'a60f1ef0d403474a9475e6b6044d320e'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Hide the flow fields for a persona card'
+                                }
+                            }
+                            field: 'scenario_title'
                         }
                     },
                     {
@@ -840,6 +894,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'cd664002a0824b48bc6e6f6c8da8c800'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'f0c7695b4a804319b60f29bf021d2552'
@@ -921,6 +976,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'deadf9bfb35c46289ec6471701a2fcbe'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'f0c7695b4a804319b60f29bf021d2552'
@@ -953,6 +1009,14 @@ declare global {
                             }
                             element: 'flow_stpes'
                             position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy'
+                        id: 'e06ced189faa4e6d8583c75146658762'
+                        key: {
+                            table: 'x_2342387_sidebar_demo'
+                            short_description: 'Hide out the persona fields for a scenario flow'
                         }
                     },
                     {
@@ -1026,6 +1090,7 @@ declare global {
                     {
                         table: 'sys_ui_policy_action'
                         id: 'ec0c5e6a35904517a479339542adc2ba'
+                        deleted: true
                         key: {
                             ui_policy: {
                                 id: 'f0c7695b4a804319b60f29bf021d2552'
@@ -1038,8 +1103,23 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: 'eeed469beed34dc68d61203fa3ad40f1'
+                        key: {
+                            ui_policy: {
+                                id: 'e06ced189faa4e6d8583c75146658762'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Hide out the persona fields for a scenario flow'
+                                }
+                            }
+                            field: 'persona_name'
+                        }
+                    },
+                    {
                         table: 'sys_ui_policy'
                         id: 'f0c7695b4a804319b60f29bf021d2552'
+                        deleted: true
                         key: {
                             table: 'x_2342387_sidebar_demo'
                             short_description: 'Grey out the persona fields for a scenario flow'
@@ -1057,11 +1137,39 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: 'f762ed9e9d1f49e69380f15f2df99091'
+                        key: {
+                            ui_policy: {
+                                id: 'e06ced189faa4e6d8583c75146658762'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Hide out the persona fields for a scenario flow'
+                                }
+                            }
+                            field: 'persona_photo'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'f76a9cf1481e4e5ab02715bd8d9fbdf7'
                         key: {
                             name: 'x_2342387_sidebar_demo'
                             element: 'persona_name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: 'f968775d09864d62b37da5befdbf6a78'
+                        key: {
+                            ui_policy: {
+                                id: 'a60f1ef0d403474a9475e6b6044d320e'
+                                key: {
+                                    table: 'x_2342387_sidebar_demo'
+                                    short_description: 'Hide the flow fields for a persona card'
+                                }
+                            }
+                            field: 'flow_steps'
                         }
                     },
                     {
