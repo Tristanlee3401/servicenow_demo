@@ -30,7 +30,7 @@ src/
 │   ├── portal.now.ts        the widget, page, theme and portal
 │   ├── privilege.now.ts     a cross-scope permission the widget needs
 │   ├── ui_action.now.ts     the Open sidebar button
-│   ├── ui_policy.now.ts     greys out the fields of the layout not chosen
+│   ├── ui_policy.now.ts     hides the tab of the layout not chosen
 │   └── menu.now.ts          the Demo Sidebar entry in the All menu
 ├── widget/                  the sidebar page itself
 │   ├── server.js            reads the record, checks it, parses the steps
