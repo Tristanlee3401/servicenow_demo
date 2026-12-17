@@ -129,12 +129,9 @@ Then:
 
 ## Known gaps
 
-- The scope name uses this PDI's company code. How that behaves on an instance
-  with a different code is untested.
-- The sample demos are not in the update set. They are XML exports in
-  `samples/`, and importing them into another instance is untested.
-- The update set was previewed on the PDI only, so importing the app into
-  another instance is untested.
+- Nothing was tested on a second instance. That covers the scope name, which
+  uses this PDI's company code, importing the update set, and importing the
+  sample XML exports (the demos are not in the update set).
 - Role assignments and test users are instance data, not code.
 - The icon is typed in the step line, so there is no dropdown. A dropdown needs
   a table with one record per step.
