@@ -153,3 +153,5 @@ Then:
 - An Open sidebar button on the records list.
 - A specific message for each failure case, which is hidden on purpose now.
 - A group that carries `demo_user`, so an admin adds people to the group.
+- A shorter, hyphenated portal address, such as `/demo-sidebar`, in place of
+  the scope-prefixed one.
