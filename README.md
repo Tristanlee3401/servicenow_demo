@@ -2,8 +2,7 @@
 
 A small scoped ServiceNow app (`x_2342387_sidebar`) on a PDI
 (`https://dev509982.service-now.com/`, release Brazil). The admin and viewer
-logins are sent separately, not in this file. A consultant fills in a form, and
-a narrow page beside it shows the customer's logo and either a persona or a
+logins are sent separately, not in this file. A consultant fills in a form, and opens the sidebar page in a new browser tab - it shows the customer's logo and either a persona or a
 scenario flow. It replaces a hand-made PowerPoint slide that was slow to update.
 
 Names start with the app scope: `x_` marks a custom scoped app, `2342387` is
