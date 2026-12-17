@@ -4,6 +4,8 @@ A small scoped ServiceNow app (`x_2342387_sidebar`) on a PDI (`https://dev509982
 
 Names start with the app scope: `x_` marks a custom scoped app, `2342387` is the instance's company code, and `sidebar` is the app name. The table is therefore `x_2342387_sidebar_demo`.
 
+<video src='demonstration.mp4' width=180/>
+
 ## How to use
 
 1. Open **All > Demo Sidebar > Demo Sidebars** and click **New**.
