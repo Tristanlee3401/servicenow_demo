@@ -1,12 +1,10 @@
-
-
-https://github.com/user-attachments/assets/5f0c081d-a992-49a9-9f05-ac3d5f96fe7e
-
 # Demo Sidebar
 
 A small scoped ServiceNow app (`x_2342387_sidebar`) on a PDI (`https://dev509982.service-now.com/`, release Brazil). The admin and viewer logins are sent separately, not in this file. A consultant fills in a form, and a narrow page beside it shows the customer's logo and either a persona or a scenario flow. It replaces a hand-made PowerPoint slide that was slow to update.
 
 Names start with the app scope: `x_` marks a custom scoped app, `2342387` is the instance's company code, and `sidebar` is the app name. The table is therefore `x_2342387_sidebar_demo`.
+
+https://github.com/user-attachments/assets/d382eda0-1763-44b7-bbdb-b0687eb4c823
 
 ## How to use
 
