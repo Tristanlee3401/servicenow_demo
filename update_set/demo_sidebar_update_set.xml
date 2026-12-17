@@ -1,0 +1,1890 @@
+<?xml version="1.0" encoding="UTF-8"?><unload unload_date="2026-12-17 01:25:42">
+<sys_remote_update_set action="INSERT_OR_UPDATE">
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<application_name>Demo Sidebar</application_name>
+<application_scope>x_2342387_sidebar</application_scope>
+<application_version>0.0.1</application_version>
+<collisions/>
+<commit_date/>
+<deleted/>
+<description> </description>
+<inserted/>
+<name>Demo Sidebar</name>
+<origin_sys_id/>
+<parent display_value=""/>
+<release_date/>
+<remote_base_update_set display_value=""/>
+<remote_parent_id/>
+<remote_sys_id>644da6c47359975095fbf8ec4ab8b71a</remote_sys_id>
+<state>loaded</state>
+<summary/>
+<sys_class_name>sys_remote_update_set</sys_class_name>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b7ce26c87359975095fbf8ec4ab8b7d9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<update_set display_value=""/>
+<update_source display_value=""/>
+<updated/>
+</sys_remote_update_set>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_container_159dd115fef540d49c7076562b9e74e9</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_container"><sp_container action="INSERT_OR_UPDATE"><aria_label/><background_color/><background_image/><background_style>default</background_style><bootstrap_alt>false</bootstrap_alt><class_name/><container_class_name/><name>Demo Sidebar - Container 1</name><order>1</order><semantic_tag/><sp_page display_value="x_2342387_sidebar_home">d53f2d86f191432dab7478685218d54d</sp_page><subheader>false</subheader><sys_class_name>sp_container</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:55</sys_created_on><sys_id>159dd115fef540d49c7076562b9e74e9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Demo Sidebar - Container 1</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sp_container_159dd115fef540d49c7076562b9e74e9</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:55</sys_updated_on><title/><width>container</width></sp_container></record_update>]]></payload>
+<payload_hash>-194271228</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>33ce26c87359975095fbf8ec4ab8b7da</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba270000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Demo Sidebar - Container 1</target_name>
+<type>Container</type>
+<update_domain>global</update_domain>
+<update_guid>ebd4ae3d7ec19710280042b224f9c0a1</update_guid>
+<update_guid_history>ebd4ae3d7ec19710280042b224f9c0a1:0,d9c4aef986c197103f274db7be90e16a:-466017160,d01cc22113051710f9e45ad0abb4095f:-1976829320</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_layout</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="layout" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>3</choice><choice_field/><choice_table/><column_label>Layout</column_label><comments/><create_roles/><default_value>scenario_flow</default_value><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>layout</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Choice">choice</internal_type><mandatory>true</mandatory><max_length>40</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>a2d42e3d73c1971095fbf8ec4ab8b7a6</sys_id><sys_name>Layout</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_layout</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>237613208</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>33ce26c87359975095fbf8ec4ab8b7df</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b8e70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Layout</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>9fd4ae3dfac197102c96d0573f601f3b</update_guid>
+<update_guid_history>9fd4ae3dfac197102c96d0573f601f3b:0,f8c46ef9a9c19710af191444f5b3f9d8:1373565364,c5cc61f5a04d5710f838fb169f660c7e:0,c41c82216c05171028d6339929b523c8:0,cc1c82212f051710a5b1367507781ec0:-1185837069</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_scenario_title_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="scenario_title" label="Scenario title" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>scenario_title</element><help/><hint/><label>Scenario title</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Scenario titles</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>e2d42e3d73c1971095fbf8ec4ab8b7c2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Scenario title</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_scenario_title_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1198195736</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>33ce26c87359975095fbf8ec4ab8b7e4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9fb0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Scenario title</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>1bd46e3d89c19710961593ab388098f7</update_guid>
+<update_guid_history>1bd46e3d89c19710961593ab388098f7:0,ccc42ef982c197109eab67f5f5e09b93:-463940824,b30c8221390517104a9f2610e4da9a3d:0,3f0c8221200517106cbbe4cd3ad5f438:1198195736</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_list_x_2342387_sidebar_demo_null</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_list parent="" relationship="" sys_domain="global" table="x_2342387_sidebar_demo" version="2" view=""><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>active</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>0</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>cc20b2b17345971095fbf8ec4ab8b7c5</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>customer_logo</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>1</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>4c20b2b17345971095fbf8ec4ab8b7c6</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>customer_name</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>2</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>c020b2b17345971095fbf8ec4ab8b7c7</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>flow_steps</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>3</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>4820b2b17345971095fbf8ec4ab8b7c7</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>layout</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>4</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>cc20b2b17345971095fbf8ec4ab8b7c7</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>persona_name</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>5</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>4420b2b17345971095fbf8ec4ab8b7c8</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>persona_photo</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>6</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>c820b2b17345971095fbf8ec4ab8b7c8</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>persona_role</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>7</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>4020b2b17345971095fbf8ec4ab8b7c9</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>scenario_subtitle</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>8</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>c420b2b17345971095fbf8ec4ab8b7c9</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list_element action="INSERT_OR_UPDATE"><average_value>false</average_value><element>scenario_title</element><list_id display_value="x_2342387_sidebar_demo" element="NULL" name="x_2342387_sidebar_demo" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c020b2b17345971095fbf8ec4ab8b7c4</list_id><max_value>false</max_value><min_value>false</min_value><position>9</position><sum>false</sum><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_id>4c20b2b17345971095fbf8ec4ab8b7c9</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on></sys_ui_list_element><sys_ui_list action="INSERT_OR_UPDATE"><average_value>false</average_value><element/><max_value>false</max_value><min_value>false</min_value><name>x_2342387_sidebar_demo</name><parent/><position/><relationship/><sum>false</sum><sys_class_name>sys_ui_list</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 01:45:06</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>c020b2b17345971095fbf8ec4ab8b7c4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_ui_list_x_2342387_sidebar_demo_null</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 01:45:06</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_list></sys_ui_list></record_update>]]></payload>
+<payload_hash>-410368286</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>33ce26c87359975095fbf8ec4ab8b7e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bc670000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>List Layout</type>
+<update_domain>global</update_domain>
+<update_guid>44203ab1d3459710f402210de217c926</update_guid>
+<update_guid_history>44203ab1d3459710f402210de217c926:-410368286</update_guid_history>
+<update_set display_value=""/>
+<view>Default view</view>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_row_76ebb17e01d34e58b399cbc0c59f769b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_row"><sp_row action="INSERT_OR_UPDATE"><aria_label/><class_name/><order>1</order><semantic_tag/><sp_column/><sp_container display_value="Demo Sidebar - Container 1">159dd115fef540d49c7076562b9e74e9</sp_container><sys_class_name>sp_row</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:55</sys_created_on><sys_id>76ebb17e01d34e58b399cbc0c59f769b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sp_row_76ebb17e01d34e58b399cbc0c59f769b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:55</sys_updated_on></sp_row></record_update>]]></payload>
+<payload_hash>-1220338974</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>37ce26c87359975095fbf8ec4ab8b7db</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba760000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>1</target_name>
+<type>Row</type>
+<update_domain>global</update_domain>
+<update_guid>ebd4ae3d09c19710821d7f71f4a6c6b7</update_guid>
+<update_guid_history>ebd4ae3d09c19710821d7f71f4a6c6b7:0,d9c4aef9ddc1971043d157445c5ed764:464301168,541cc221ae051710d5310b9e1785c585:1591813384</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_persona_role</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="persona_role" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Persona role</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>persona_role</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>80</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>6ed42e3d73c1971095fbf8ec4ab8b7b9</sys_id><sys_name>Persona role</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_persona_role</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1978264507</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>37ce26c87359975095fbf8ec4ab8b7e0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9b70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Persona role</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>2fd4ae3d4dc19710e9bf0cb0a8a50d80</update_guid>
+<update_guid_history>2fd4ae3d4dc19710e9bf0cb0a8a50d80:0,30c46ef96bc19710624365f8340c52e8:-145016583,dc1cc221e905171015882d50aa39652c:0,dc1cc221d70517100152ef9b2db47f25:-6812771</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_scope_privilege_74f2cb047208442c9b9199e414b107f8</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_scope_privilege"><sys_scope_privilege action="INSERT_OR_UPDATE"><operation>execute</operation><source_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</source_scope><status>allowed</status><sys_class_name>sys_scope_privilege</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>74f2cb047208442c9b9199e414b107f8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>GliderecordSecure.getValue</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_scope_privilege_74f2cb047208442c9b9199e414b107f8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><target_name>GlideRecordSecure.getValue</target_name><target_scope display_value="Global">global</target_scope><target_type>scriptable</target_type></sys_scope_privilege></record_update>]]></payload>
+<payload_hash>-98247743</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>37ce26c87359975095fbf8ec4ab8b7e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb340000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>GlideRecordSecure.getValue</target_name>
+<type>Cross scope privilege</type>
+<update_domain>global</update_domain>
+<update_guid>52f16c46a981d7103f2dfe293c9b06f6</update_guid>
+<update_guid_history>52f16c46a981d7103f2dfe293c9b06f6:0,75cce1f5ea4d5710f689005c26c4c311:-748174424</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_579c32467b1c41a898917391575b9868</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Customer" section_id="579c32467b1c41a898917391575b9868" sys_domain="global" table="x_2342387_sidebar_demo" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>customer_name</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>7f24913da1d044959d372c9f4f56aa11</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Customer" display_value="Customer" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">579c32467b1c41a898917391575b9868</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>customer_logo</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>b49b5ec80f18493aaaf2e8c3f712783a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Customer" display_value="Customer" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">579c32467b1c41a898917391575b9868</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>layout</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>1f58ddb9c3fc44eaaa6d11e452e1852a</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Customer" display_value="Customer" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">579c32467b1c41a898917391575b9868</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>active</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>81cbbf32788a4ecbace3a0557c2c2cfc</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Customer" display_value="Customer" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">579c32467b1c41a898917391575b9868</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Customer</caption><header>false</header><name>x_2342387_sidebar_demo</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>579c32467b1c41a898917391575b9868</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_overrides/><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_ui_section_579c32467b1c41a898917391575b9868</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-1959031263</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>37ce26c87359975095fbf8ec4ab8b7ea</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb230000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>37d4ee3d6bc19710834a9b322b703e8f</update_guid>
+<update_guid_history>37d4ee3d6bc19710834a9b322b703e8f:0,80c42ef961c19710ff92be867396ad48:152994186,8acce1f5e24d57102f8ed20895c3fc94:-853981479</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_ee867cbf74d64f329d18545dd7592b7d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app"><sys_app action="INSERT_OR_UPDATE"><active>true</active><application_runtime_policy>none</application_runtime_policy><can_edit_in_studio>true</can_edit_in_studio><enforce_license>log</enforce_license><guided_setup_guid/><hide_on_ui>false</hide_on_ui><ide_created/><installed_as_dependency>false</installed_as_dependency><js_level>es_latest</js_level><licensable>true</licensable><license/><license_category>none</license_category><license_definition/><license_model>none</license_model><logo/><menu/><name>Demo Sidebar</name><package_json display_value="x_2342387_sidebar/demo_sidebar/0.0.1/package.json" path="x_2342387_sidebar/demo_sidebar/0.0.1/package.json">x_2342387_sidebar/demo_sidebar/0.0.1/package.json</package_json><package_resolver_version>1.0.0</package_resolver_version><private>false</private><restrict_table_access>false</restrict_table_access><runtime_access_tracking>permissive</runtime_access_tracking><scope>x_2342387_sidebar</scope><scoped_administration>false</scoped_administration><short_description/><sn_managed>false</sn_managed><source>x_2342387_sidebar</source><store_correlation_id/><store_url/><subscription_entitlement/><sys_class_name>sys_app</sys_class_name><sys_code/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>ee867cbf74d64f329d18545dd7592b7d</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><template/><trackable>true</trackable><uninstall_blocked>false</uninstall_blocked><user_role/><vendor/><vendor_prefix/><version>0.0.1</version></sys_app><sys_translated_text action="delete_multiple" query="documentkey=ee867cbf74d64f329d18545dd7592b7d"/></record_update>]]></payload>
+<payload_hash>-684778061</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3bce26c87359975095fbf8ec4ab8b7dc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b7e20000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Demo Sidebar</target_name>
+<type>Custom Application</type>
+<update_domain>global</update_domain>
+<update_guid>2dd4ea3d3bc19710e6e2a551ccdd3c21</update_guid>
+<update_guid_history>2dd4ea3d3bc19710e6e2a551ccdd3c21:1969207879,1ac4223d0cc19710635bcb3089d72eaa:-1187477061</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_customer_logo_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="customer_logo" label="Customer logo" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>customer_logo</element><help/><hint/><label>Customer logo</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Customer logos</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>aad42e3d73c1971095fbf8ec4ab8b7a3</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Customer logo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_customer_logo_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>2100712844</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3bce26c87359975095fbf8ec4ab8b7e1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9010000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Customer logo</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>07d46e3df2c19710a1012fa2c652c2a0</update_guid>
+<update_guid_history>07d46e3df2c19710a1012fa2c652c2a0:0,04c42ef9b2c19710efeeb7d524b796c3:132361884,3f0c4221ff05171012611f10080879ed:0,b70c4221b00517101a2d21a3a5d5ffe9:2100712844</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_e9f5ce8e2bae4c1a8ec57a2faf63d1f8</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Read demo sidebars</description><local_or_existing>Existing</local_or_existing><name>x_2342387_sidebar_demo</name><operation display_value="read">read</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>e9f5ce8e2bae4c1a8ec57a2faf63d1f8</sys_id><sys_mod_count>1</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_security_acl_e9f5ce8e2bae4c1a8ec57a2faf63d1f8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 11:21:36</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1348076695</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3bce26c87359975095fbf8ec4ab8b7e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bc940000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>37d4ae3d3ec1971090bf1498687f8ded</update_guid>
+<update_guid_history>37d4ae3d3ec1971090bf1498687f8ded:0,a3b4eaf911c197105b80891940d0e6b4:-1599315701,e81cc22149051710a81ccd1639795fc1:-143674342</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_contains_35be69e90fd64b3bbc7015c4cc27c41c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains"><sys_user_role_contains action="INSERT_OR_UPDATE"><contains display_value="x_2342387_sidebar.demo_user" name="x_2342387_sidebar.demo_user">2017f7f1215047269a7e0932c2f93a1b</contains><role display_value="x_2342387_sidebar.demo_maintainer" name="x_2342387_sidebar.demo_maintainer">47c11385b00047ba872dc88ca1888a5a</role><sys_class_name>sys_user_role_contains</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 11:26:47</sys_created_on><sys_id>35be69e90fd64b3bbc7015c4cc27c41c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar.demo_user.x_2342387_sidebar.demo_maintainer</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_user_role_contains_35be69e90fd64b3bbc7015c4cc27c41c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 11:26:47</sys_updated_on></sys_user_role_contains></record_update>]]></payload>
+<payload_hash>1889325213</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3bce26c87359975095fbf8ec4ab8b7eb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bcde0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar.demo_user.x_2342387_sidebar.demo_maintainer</target_name>
+<type>Contained Role</type>
+<update_domain>global</update_domain>
+<update_guid>b045f88a1205d7105a4ce8540057647c</update_guid>
+<update_guid_history>b045f88a1205d7105a4ce8540057647c:0,f014f40aa105d7107ab37eb5b097aa3f:-931026721,c4e4ee3d6bc1971006899bf1612b05cf:0,11c4aef962c19710c7865e48d4d028aa:117328103,201cc22157051710dec427334429cbfe:1226647628</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_active</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="active" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Active</column_label><comments/><create_roles/><default_value>true</default_value><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>active</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="">boolean</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>b6d42e3d73c1971095fbf8ec4ab8b7d8</sys_id><sys_name>Active</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_active</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-745283024</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3fce26c87359975095fbf8ec4ab8b7dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9e60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Active</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>9bd4ae3d6ac197100f8ea0539c71f60f</update_guid>
+<update_guid_history>9bd4ae3d6ac197100f8ea0539c71f60f:0,60c46ef96cc197105287bbac21f6bc7e:-2081843228,0c1c822159051710ce0261b7d9969a4a:0,bb0c822100051710f8ab844c8978ae42:203678283</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_persona_name_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="persona_name" label="Persona name" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>persona_name</element><help/><hint/><label>Persona name</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Persona names</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>66d42e3d73c1971095fbf8ec4ab8b7b7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Persona name</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_persona_name_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-712215834</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3fce26c87359975095fbf8ec4ab8b7e2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9a10000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Persona name</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>8bd46e3dc1c19710853ee77600f11abf</update_guid>
+<update_guid_history>8bd46e3dc1c19710853ee77600f11abf:0,18c42ef950c1971017995c50bfb8f2d2:1728779638,370c8221e5051710118bb3f094c10915:0,bf0c8221cc051710ec82d069186b1f10:-712215834</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_d632baff9f4742baa970b3021fcbcf56</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>d632baff9f4742baa970b3021fcbcf56</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_maintainer</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_security_acl display_value="x_2342387_sidebar_demo">32ca742b0b7646ea87f42f7096e8a8ed</sys_security_acl><sys_update_name>sys_security_acl_role_d632baff9f4742baa970b3021fcbcf56</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><sys_user_role display_value="x_2342387_sidebar.demo_maintainer" name="x_2342387_sidebar.demo_maintainer">47c11385b00047ba872dc88ca1888a5a</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-1456470714</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>3fce26c87359975095fbf8ec4ab8b7e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb990000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_maintainer</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>73d4ee3d26c19710a88567e8b8912218</update_guid>
+<update_guid_history>73d4ee3d26c19710a88567e8b8912218:0,53b4eaf910c19710c828789e70b8c72a:128032171,a41cc221af051710024d4d5974ad02de:-837039280</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_customer_logo</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="customer_logo" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Customer logo</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>customer_logo</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="">user_image</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>2ad42e3d73c1971095fbf8ec4ab8b7a2</sys_id><sys_name>Customer logo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_customer_logo</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>90366430</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>73ce26c87359975095fbf8ec4ab8b7de</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b8c50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Customer logo</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>1fd4ae3d2dc1971086eb62d7db67ba1a</update_guid>
+<update_guid_history>1fd4ae3d2dc1971086eb62d7db67ba1a:0,e0c46ef954c1971005bf7b50ba18d85f:466324561,4dcc61f5e64d57109e269d8f2b49e264:0,481c8221870517101b2f3b0e0c42e495:0,8c1c8221d10517103b6703745a41e84f:222028952</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_persona_photo_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="persona_photo" label="Persona photo" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>persona_photo</element><help/><hint/><label>Persona photo</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Persona photos</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>6ad42e3d73c1971095fbf8ec4ab8b7be</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Persona photo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_persona_photo_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1431275292</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>73ce26c87359975095fbf8ec4ab8b7e3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9aa0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Persona photo</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>c3d46e3d84c1971062719b91ef0894c7</update_guid>
+<update_guid_history>c3d46e3d84c1971062719b91ef0894c7:0,00c42ef99cc19710de2c076d075b0eb4:-2033128204,770c82214e051710bc410bda6065a21f:0,ff0c8221c60517105fff752f0ea8d61a:-1431275292</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_action_9ab7f67f5a684b84ab225c68cf449121</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_action"&gt;&lt;sys_ui_action action="INSERT_OR_UPDATE"&gt;&lt;action_name&gt;open_sidebar&lt;/action_name&gt;&lt;active&gt;true&lt;/active&gt;&lt;client&gt;true&lt;/client&gt;&lt;client_script_v2/&gt;&lt;comments/&gt;&lt;condition/&gt;&lt;form_action&gt;true&lt;/form_action&gt;&lt;form_button&gt;true&lt;/form_button&gt;&lt;form_button_icon/&gt;&lt;form_button_v2&gt;true&lt;/form_button_v2&gt;&lt;form_context_menu&gt;false&lt;/form_context_menu&gt;&lt;form_link&gt;false&lt;/form_link&gt;&lt;form_menu_button_v2&gt;false&lt;/form_menu_button_v2&gt;&lt;form_style&gt;primary&lt;/form_style&gt;&lt;format_for_configurable_workspace&gt;false&lt;/format_for_configurable_workspace&gt;&lt;hint/&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;list_action&gt;false&lt;/list_action&gt;&lt;list_banner_button&gt;false&lt;/list_banner_button&gt;&lt;list_button&gt;false&lt;/list_button&gt;&lt;list_button_icon/&gt;&lt;list_choice&gt;false&lt;/list_choice&gt;&lt;list_context_menu&gt;false&lt;/list_context_menu&gt;&lt;list_link&gt;false&lt;/list_link&gt;&lt;list_save_with_form_button&gt;false&lt;/list_save_with_form_button&gt;&lt;list_style/&gt;&lt;messages/&gt;&lt;name&gt;Open sidebar&lt;/name&gt;&lt;onclick&gt;open_sidebar()&lt;/onclick&gt;&lt;order&gt;100&lt;/order&gt;&lt;script&gt;&lt;![CDATA[function open_sidebar() {
+		g_navigation.open('/x_2342387_sidebar?demo=' + g_form.getUniqueValue(), '_blank')
+	}]]&gt;&lt;/script&gt;&lt;show_form_icon_only&gt;false&lt;/show_form_icon_only&gt;&lt;show_insert&gt;false&lt;/show_insert&gt;&lt;show_list_icon_only&gt;false&lt;/show_list_icon_only&gt;&lt;show_multiple_update&gt;false&lt;/show_multiple_update&gt;&lt;show_query&gt;false&lt;/show_query&gt;&lt;show_update&gt;true&lt;/show_update&gt;&lt;sys_class_name&gt;sys_ui_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-10 10:02:32&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;9ab7f67f5a684b84ab225c68cf449121&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_name&gt;Open sidebar&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_action_9ab7f67f5a684b84ab225c68cf449121&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-10 11:16:39&lt;/sys_updated_on&gt;&lt;table&gt;x_2342387_sidebar_demo&lt;/table&gt;&lt;ui11_compatible&gt;false&lt;/ui11_compatible&gt;&lt;ui16_compatible&gt;false&lt;/ui16_compatible&gt;&lt;/sys_ui_action&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-128248326</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>73ce26c87359975095fbf8ec4ab8b7e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bc7c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Open sidebar</target_name>
+<type>UI Action</type>
+<update_domain>global</update_domain>
+<update_guid>68e86bce30091b1097eef4163db3ba95</update_guid>
+<update_guid_history>68e86bce30091b1097eef4163db3ba95:0,cf33ef0639091b10a8c883b2aae850a1:0,d212ab82c0091b10896e1a7763b58171:0,a6102f8e15c51b10950d49b9d7692894:0,5445f88a7d05d7102387e29b05969900:0,94f274863205d7108263c4329385be49:-1437435694,eaf1ac461681d71017bec6b42c211d7d:-187163668</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_instance_48a98ccd276b4b7181726522dba6bcf2</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_instance"&gt;&lt;sp_instance action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;advanced_placeholder_dimensions&gt;false&lt;/advanced_placeholder_dimensions&gt;&lt;async_load&gt;false&lt;/async_load&gt;&lt;async_load_device_type&gt;desktop,tablet,mobile&lt;/async_load_device_type&gt;&lt;async_load_trigger&gt;viewport&lt;/async_load_trigger&gt;&lt;class_name/&gt;&lt;color&gt;default&lt;/color&gt;&lt;css/&gt;&lt;glyph/&gt;&lt;id/&gt;&lt;order&gt;1&lt;/order&gt;&lt;placeholder_dimensions&gt;{
+	"mobile": {
+		"height": "250px",
+		"width": "100%"
+	},
+	"desktop": {
+		"height": "250px",
+		"width": "100%"
+	},
+	"tablet": {
+		"height": "250px",
+		"width": "100%"
+	}
+}&lt;/placeholder_dimensions&gt;&lt;placeholder_dimensions_script&gt;&lt;![CDATA[function evaluateConfig(options) { return {
+	"mobile": {
+		"height": "250px",
+		"width": "100%"
+	},
+	"desktop": {
+		"height": "250px",
+		"width": "100%"
+	},
+	"tablet": {
+		"height": "250px",
+		"width": "100%"
+	}
+}; }]]&gt;&lt;/placeholder_dimensions_script&gt;&lt;placeholder_template&gt;&amp;lt;!--
+	AngularJS template with configurable options.
+	Use the "options" object to control dynamic behavior.
+	Example: Display an element when max row count is 10:
+	&amp;lt;div ng-if="options.maxRowCount === 10"&amp;gt;&amp;lt;/div&amp;gt;
+	The "skeleton-container" class is used for loading placeholders.
+--&amp;gt;
+	&amp;lt;div class="skeleton-container"&amp;gt;
+	&amp;lt;!-- Header Skeleton --&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-header"&amp;gt;&amp;lt;/div&amp;gt;
+	&amp;lt;!-- Body Skeleton --&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-line"&amp;gt;&amp;lt;/div&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-line small"&amp;gt;&amp;lt;/div&amp;gt;
+	&amp;lt;div class="skeleton-box skeleton-line medium"&amp;gt;&amp;lt;/div&amp;gt;
+&amp;lt;/div&amp;gt;&lt;/placeholder_template&gt;&lt;preserve_placeholder_size&gt;false&lt;/preserve_placeholder_size&gt;&lt;roles/&gt;&lt;short_description/&gt;&lt;size&gt;md&lt;/size&gt;&lt;sp_column display_value="1"&gt;989c512e00814213ac48df6bd548cb28&lt;/sp_column&gt;&lt;sp_widget display_value="Demo Sidebar"&gt;e947f0b3bace4f0ca9c4b69e25940f32&lt;/sp_widget&gt;&lt;sys_class_name&gt;sp_instance&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-10 00:55:55&lt;/sys_created_on&gt;&lt;sys_id&gt;48a98ccd276b4b7181726522dba6bcf2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name/&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_instance_48a98ccd276b4b7181726522dba6bcf2&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-10 00:55:55&lt;/sys_updated_on&gt;&lt;title/&gt;&lt;url/&gt;&lt;widget_parameters/&gt;&lt;/sp_instance&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=48a98ccd276b4b7181726522dba6bcf2"/&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1528690898</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>77ce26c87359975095fbf8ec4ab8b7da</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba5d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name/>
+<type>Instance</type>
+<update_domain>global</update_domain>
+<update_guid>23d4ae3de7c197101b865b3cb94cd7a7</update_guid>
+<update_guid_history>23d4ae3de7c197101b865b3cb94cd7a7:0,c1c4aef9a3c19710c7955dac5d92385b:804316319,181cc2213f0517101023b4df6910d772:84350883</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_null</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice>1</choice><choice_field/><choice_table/><column_label/><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element/><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="Collection">collection</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>66d42e3d73c1971095fbf8ec4ab8b74b</sys_id><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_NULL</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1475243359</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>77ce26c87359975095fbf8ec4ab8b7df</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b8d70000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>9bd4ae3d23c19710c42e5265e62a315f</update_guid>
+<update_guid_history>9bd4ae3d23c19710c42e5265e62a315f:0,bcc4aef967c197104deecf4313530e06:978543123,401c8221ac051710c1324aa22e4144d5:0,c01c8221790517107534829f75881fce:1024178226</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo__en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="" label="Demo Sidebar" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element/><help/><hint/><label>Demo Sidebar</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Demo Sidebars</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>aed42e3d73c1971095fbf8ec4ab8b74e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Demo Sidebar</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo__en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1278674352</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>77ce26c87359975095fbf8ec4ab8b7e4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9110000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>cfd46e3df0c19710b6f8b90705871b90</update_guid>
+<update_guid_history>d3b4eaf9cdc1971062b7e175f75ec909:-723311456,ef0c4221de0517102b891a044304fc75:1278674352</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_4fefeb37ccbf4193af7b0d234bd63c55</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="x_2342387_sidebar_demo"&gt;layout=persona_card&lt;item display_value="Persona card" endquery="false" field="layout" goto="false" newquery="false" operator="=" or="false" value="persona_card"/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;true&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+		g_form.setSectionDisplay('scenario_flow', true)
+	}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+		g_form.setSectionDisplay('scenario_flow', false)
+	}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;Hide the flow tab for a persona card&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 22:59:13&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;4fefeb37ccbf4193af7b0d234bd63c55&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Hide the flow tab for a persona card&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_4fefeb37ccbf4193af7b0d234bd63c55&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 22:59:13&lt;/sys_updated_on&gt;&lt;table&gt;x_2342387_sidebar_demo&lt;/table&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>952471767</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>77ce26c87359975095fbf8ec4ab8b7e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bd820000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Hide the flow tab for a persona card</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>9a4d4a4cc8559750630066a4e26cd083</update_guid>
+<update_guid_history>9a4d4a4cc8559750630066a4e26cd083:703658985</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_theme_25fec2088c3f46d59f6fdb09e81fd943</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_theme"><sp_theme action="INSERT_OR_UPDATE"><css_variables/><footer/><footer_fixed>true</footer_fixed><header/><icon/><logo/><logo_alt_text/><matching_now_experience_theme/><name>Demo Sidebar Theme</name><navbar_fixed>true</navbar_fixed><sys_class_name>sp_theme</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:55</sys_created_on><sys_id>25fec2088c3f46d59f6fdb09e81fd943</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Demo Sidebar Theme</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sp_theme_25fec2088c3f46d59f6fdb09e81fd943</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:55</sys_updated_on><turn_off_scss_compilation>false</turn_off_scss_compilation></sp_theme><sys_translated_text action="delete_multiple" query="documentkey=25fec2088c3f46d59f6fdb09e81fd943"/></record_update>]]></payload>
+<payload_hash>-82234469</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7bce26c87359975095fbf8ec4ab8b7db</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba340000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Demo Sidebar Theme</target_name>
+<type>Theme</type>
+<update_domain>global</update_domain>
+<update_guid>23d4ae3d04c19710e260f2337d19f8bd</update_guid>
+<update_guid_history>23d4ae3d04c19710e260f2337d19f8bd:0,4ec4eef98dc197109bfe56daf0de45e4:-1934827761,5c1cc221c50517100decbafb8acaa58a:1641762499</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_scenario_subtitle</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="scenario_subtitle" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Scenario subtitle</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>scenario_subtitle</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>120</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>a2d42e3d73c1971095fbf8ec4ab8b7d1</sys_id><sys_name>Scenario subtitle</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_scenario_subtitle</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1038022604</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7bce26c87359975095fbf8ec4ab8b7e0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9cf0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Scenario subtitle</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>2fd4ae3d03c19710abf4452b9565b58b</update_guid>
+<update_guid_history>2fd4ae3d03c19710abf4452b9565b58b:0,20c46ef92cc197101f1114852a8b7a37:-1577088104,501cc221c005171002d7752d59ba9b46:0,501cc2218a05171061490f70f7ab143f:536629804</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_32ca742b0b7646ea87f42f7096e8a8ed</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Edit demo sidebars</description><local_or_existing>Existing</local_or_existing><name>x_2342387_sidebar_demo</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>32ca742b0b7646ea87f42f7096e8a8ed</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_security_acl_32ca742b0b7646ea87f42f7096e8a8ed</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1640015111</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7bce26c87359975095fbf8ec4ab8b7e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194babe0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>a3d4ae3d1bc19710794dd70331bb7bda</update_guid>
+<update_guid_history>a3d4ae3d1bc19710794dd70331bb7bda:0,1fb4eaf9bbc19710cbcd5c111feb725b:-420629381,d41cc2219b0517102d76003c3fbaf8a3:1462934610</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_fc3c25f3a8094e539e1e7bf6d9fade1a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Scenario flow" section_id="fc3c25f3a8094e539e1e7bf6d9fade1a" sys_domain="global" table="x_2342387_sidebar_demo" version="3" view=""><sys_ui_annotation action="INSERT_OR_UPDATE"><is_plain_text>true</is_plain_text><name/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>f82f209bd4be46d38e1b335bb19e277a</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><text>One step per line: Step name | Actor | Role note | Icon. Icons: document, user, check, cart, ticket, truck.</text><type display_value="Plain Text">8e7fdb04531300109686ddeeff7b127d</type></sys_ui_annotation><sys_ui_element action="INSERT_OR_UPDATE"><element>scenario_title</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>39e381b6786b4e589370037e157caf39</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Scenario flow" display_value="Scenario flow" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">fc3c25f3a8094e539e1e7bf6d9fade1a</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>scenario_subtitle</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>e776dbb0ae0e44c6bb600fb1cde342fa</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Scenario flow" display_value="Scenario flow" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">fc3c25f3a8094e539e1e7bf6d9fade1a</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>f82f209bd4be46d38e1b335bb19e277a</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>44e2f250db0344168c3e3ede2628099f</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Scenario flow" display_value="Scenario flow" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">fc3c25f3a8094e539e1e7bf6d9fade1a</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type>annotation</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>flow_steps</element><position>3</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>24f1dda74fce4741b1b291b0837eccf8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Scenario flow" display_value="Scenario flow" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">fc3c25f3a8094e539e1e7bf6d9fade1a</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Scenario flow</caption><header>false</header><name>x_2342387_sidebar_demo</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:57</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>fc3c25f3a8094e539e1e7bf6d9fade1a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_overrides/><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_ui_section_fc3c25f3a8094e539e1e7bf6d9fade1a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:57</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-1258434751</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7bce26c87359975095fbf8ec4ab8b7ea</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bbfa0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>c07526bdbfc19710b823d023fe0a0aaf</update_guid>
+<update_guid_history>c07526bdbfc19710b823d023fe0a0aaf:0,80e4ee3da9c19710120759596142adb1:0,00c42ef92bc19710ed94f0a83390e851:2143508893,06cce1f59b4d57109248468a7f76aabb:-1377601596</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_module_3683f2cadb8649bba197a92286bd7bd5</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Demo Sidebar">6484bd24293b454b9badf03b2bd72aaa</application><assessment/><device_type/><filter/><hint/><homepage/><image/><karuna_route/><link_type>LIST</link_type><map_page/><mobile_title/><mobile_view_name>Mobile</mobile_view_name><name>x_2342387_sidebar_demo</name><order>100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 22:13:43</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>3683f2cadb8649bba197a92286bd7bd5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Demo Sidebars</sys_name><sys_overrides/><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_app_module_3683f2cadb8649bba197a92286bd7bd5</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 22:13:43</sys_updated_on><timeline_page/><title>Demo Sidebars</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+<payload_hash>-207509990</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7fce26c87359975095fbf8ec4ab8b7dc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bced0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebars</target_name>
+<type>Module</type>
+<update_domain>global</update_domain>
+<update_guid>51598b06b0451b10e6b07a3227b02b80</update_guid>
+<update_guid_history>51598b06b0451b10e6b07a3227b02b80:-1642819001</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_customer_name_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="customer_name" label="Customer name" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>customer_name</element><help/><hint/><label>Customer name</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Customer names</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>22d42e3d73c1971095fbf8ec4ab8b7a0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Customer name</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_customer_name_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1838458380</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7fce26c87359975095fbf8ec4ab8b7e1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b89e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Customer name</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>c3d46e3d0ec19710266bee5ba71ed5a8</update_guid>
+<update_guid_history>c3d46e3d0ec19710266bee5ba71ed5a8:0,9cc42ef97dc1971083562bd8b73ff4ca:1417203484,f70c42217d0517104fb4105a5eb349f7:0,730c4221d40517108d0fcd055af99cf3:1838458380</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_1467b5751f4c4156823422c6c878d64c</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>1467b5751f4c4156823422c6c878d64c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_maintainer</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_security_acl display_value="x_2342387_sidebar_demo">8bcbeef036af4f37b30c713be4594b53</sys_security_acl><sys_update_name>sys_security_acl_role_1467b5751f4c4156823422c6c878d64c</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><sys_user_role display_value="x_2342387_sidebar.demo_maintainer" name="x_2342387_sidebar.demo_maintainer">47c11385b00047ba872dc88ca1888a5a</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-1888894174</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7fce26c87359975095fbf8ec4ab8b7e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194baab0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_maintainer</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>77d4ae3d61c1971003ce6e123f4a4bf5</update_guid>
+<update_guid_history>77d4ae3d61c1971003ce6e123f4a4bf5:0,dbb4eaf98fc19710c838ad74b51c4f69:-304391289,201cc22131051710e4099543243874c9:574313972</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>ua_table_licensing_config_72d46e3d73c1971095fbf8ec4ab8b70b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ua_table_licensing_config"><ua_table_licensing_config action="INSERT_OR_UPDATE"><is_fulfillment>false</is_fulfillment><license_condition/><license_model>none</license_model><license_roles/><name>x_2342387_sidebar_demo</name><op_delete>true</op_delete><op_insert>true</op_insert><op_update>true</op_update><owner_condition/><sys_class_name>ua_table_licensing_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>72d46e3d73c1971095fbf8ec4ab8b70b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>ua_table_licensing_config_72d46e3d73c1971095fbf8ec4ab8b70b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on></ua_table_licensing_config></record_update>]]></payload>
+<payload_hash>1272707935</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>7fce26c87359975095fbf8ec4ab8b7eb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9c30000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar_demo</target_name>
+<type>Table Subscription Configuration</type>
+<update_domain>global</update_domain>
+<update_guid/>
+<update_guid_history/>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_choice_x_2342387_sidebar_demo_layout</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_choice action="INSERT_OR_UPDATE" field="layout" table="x_2342387_sidebar_demo" version="3"><sys_choice_set action="INSERT_OR_UPDATE"><element>layout</element><name>x_2342387_sidebar_demo</name><sys_class_name>sys_choice_set</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>3ad46e3d73c1971095fbf8ec4ab8b71a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>layout</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_choice_x_2342387_sidebar_demo_layout</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on></sys_choice_set><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>layout</element><hint/><inactive>false</inactive><label>Persona card</label><language>en</language><name>x_2342387_sidebar_demo</name><sequence/><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f336c5fe73dc4120b2c09b990a087ac1</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:25</sys_updated_on><value>persona_card</value></sys_choice><sys_choice action="INSERT_OR_UPDATE"><dependent_value/><element>layout</element><hint/><inactive>false</inactive><label>Scenario flow</label><language>en</language><name>x_2342387_sidebar_demo</name><sequence/><synonyms/><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:25</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>4bb8f9c3f6e346e991587fa2d381c844</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:25</sys_updated_on><value>scenario_flow</value></sys_choice></sys_choice></record_update>]]></payload>
+<payload_hash>-1967510060</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b3ce26c87359975095fbf8ec4ab8b7dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b97a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Layout</target_name>
+<type>Choice list</type>
+<update_domain>global</update_domain>
+<update_guid>64e4627dd9c197101e0ddde79ab017d3</update_guid>
+<update_guid_history>ffb42ef92fc197109c0c2984d781da15:-166550406,ffb42ef96cc197100062fd1a63a86111:-1426512196,201c0621150517105a187c7c28c7ef03:-1967510060</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_flow_steps_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="flow_steps" label="Flow steps" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>flow_steps</element><help/><hint>One per line: Step name | Actor | Role note | Icon (document, user, check, cart, ticket, truck).</hint><label>Flow steps</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Flow steps</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>aed42e3d73c1971095fbf8ec4ab8b7d5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Flow steps</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_flow_steps_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-1299727060</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b3ce26c87359975095fbf8ec4ab8b7e2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9d90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Flow steps</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>0fd46e3dcac19710455ce78d1dc076af</update_guid>
+<update_guid_history>0fd46e3dcac19710455ce78d1dc076af:0,1cc42ef92ac197105dc68ce6df9d9be5:1123103772,3b0c82210e051710052b60d04f06ca01:0,b30c422197051710ac8625b07cd476fd:-1299727060</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_c82a5cd11dff4cf1b453e0141d0fa836</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>c82a5cd11dff4cf1b453e0141d0fa836</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_maintainer</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_security_acl display_value="x_2342387_sidebar_demo">bf1578367e374f76bb77162ac2c27de2</sys_security_acl><sys_update_name>sys_security_acl_role_c82a5cd11dff4cf1b453e0141d0fa836</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><sys_user_role display_value="x_2342387_sidebar.demo_maintainer" name="x_2342387_sidebar.demo_maintainer">47c11385b00047ba872dc88ca1888a5a</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-712321084</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b3ce26c87359975095fbf8ec4ab8b7e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb7a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_maintainer</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>bbd4ae3d80c197106b12698a645899fc</update_guid>
+<update_guid_history>bbd4ae3d80c197106b12698a645899fc:0,efb4eaf931c197101d5266e0f45b608a:872181801,241cc2218c051710d84db386dbbe91d0:-1957160174</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_customer_name</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="customer_name" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Customer name</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>true</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>customer_name</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>true</mandatory><max_length>80</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>a6d42e3d73c1971095fbf8ec4ab8b79e</sys_id><sys_name>Customer name</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_customer_name</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1878921423</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b7ce26c87359975095fbf8ec4ab8b7de</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b8f60000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Customer name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>1fd4ae3d93c19710855e555edf234625</update_guid>
+<update_guid_history>1fd4ae3d93c19710855e555edf234625:0,e8c46ef9afc19710787135ce43cfeb27:-1064257819,4c1c8221940517105634f678ef0610ae:0,4c1c822162051710c953821925574aa7:-777190341</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_persona_role_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="persona_role" label="Persona role" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>persona_role</element><help/><hint/><label>Persona role</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Persona roles</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>eed42e3d73c1971095fbf8ec4ab8b7ba</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Persona role</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_persona_role_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>2079319824</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b7ce26c87359975095fbf8ec4ab8b7e3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba140000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Persona role</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>13d46e3d06c19710c028955f0d34e1e8</update_guid>
+<update_guid_history>13d46e3d06c19710c028955f0d34e1e8:0,44c42ef984c19710886a4b46de50988c:-691932768,b70c8221f2051710abc77a979a67d729:0,330c82214a05171040fa95a6962e7d25:2079319824</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_action_role_e9991b08bdaf4d1299237dc94526b29d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action_role"><sys_ui_action_role action="INSERT_OR_UPDATE"><sys_class_name>sys_ui_action_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 11:26:46</sys_created_on><sys_id>e9991b08bdaf4d1299237dc94526b29d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Open sidebar.</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_ui_action display_value="Open sidebar">9ab7f67f5a684b84ab225c68cf449121</sys_ui_action><sys_update_name>sys_ui_action_role_e9991b08bdaf4d1299237dc94526b29d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 11:26:46</sys_updated_on><sys_user_role display_value="x_2342387_sidebar.demo_user" name="x_2342387_sidebar.demo_user">2017f7f1215047269a7e0932c2f93a1b</sys_user_role></sys_ui_action_role></record_update>]]></payload>
+<payload_hash>-1842490147</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>b7ce26c87359975095fbf8ec4ab8b7e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bcc40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Open sidebar.</target_name>
+<type>UI Action Role</type>
+<update_domain>global</update_domain>
+<update_guid>d445f88aa105d7100bbf2f8d3100e313</update_guid>
+<update_guid_history>d445f88aa105d7100bbf2f8d3100e313:0,a014f40adf05d710303fbcc14ca20701:1425919471,e2f1ac46fc81d710b4989993c32e03da:1461952300</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_page_d53f2d86f191432dab7478685218d54d</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_page"><sp_page action="INSERT_OR_UPDATE"><category>custom</category><css/><draft>false</draft><dynamic_title_structure/><human_readable_url_structure/><id>x_2342387_sidebar_home</id><internal>false</internal><omit_watcher>false</omit_watcher><public>false</public><roles>x_2342387_sidebar.demo_user</roles><seo_script/><short_description/><sys_class_name>sp_page</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:55</sys_created_on><sys_id>d53f2d86f191432dab7478685218d54d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_home</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sp_page_d53f2d86f191432dab7478685218d54d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:55</sys_updated_on><title>Demo Sidebar</title><use_seo_script>false</use_seo_script></sp_page><sys_translated_text action="delete_multiple" query="documentkey=d53f2d86f191432dab7478685218d54d"/></record_update>]]></payload>
+<payload_hash>-2041291530</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bbce26c87359975095fbf8ec4ab8b7da</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba950000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar_home</target_name>
+<type>Page</type>
+<update_domain>global</update_domain>
+<update_guid>2fd4ae3dc8c197103f9387cee803abac</update_guid>
+<update_guid_history>2fd4ae3dc8c197103f9387cee803abac:0,dac4223d8bc1971026c98a83309e4080:689048225,d01cc221a6051710653482e713748179:-281180179</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_persona_name</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="persona_name" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Persona name</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>persona_name</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>80</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>2ed42e3d73c1971095fbf8ec4ab8b7a9</sys_id><sys_name>Persona name</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_persona_name</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>1645093263</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bbce26c87359975095fbf8ec4ab8b7df</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b94d0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Persona name</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>abd4ae3d41c19710f62e07ac20ab456a</update_guid>
+<update_guid_history>abd4ae3d41c19710f62e07ac20ab456a:0,28c46ef9dcc197106408bf5f373f496e:-816626109,481c8221d105171073dfd8c39a9517fa:0,481c8221090517108b60d47b2e79f3f3:-2021290531</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_module_518a054cf9284e51872a910c6864282d</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_module"&gt;&lt;sys_module action="INSERT_OR_UPDATE"&gt;&lt;content&gt;&lt;![CDATA[{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.14.4",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "demo_sidebar",
+      "version": "0.0.1",
+      "bom-ref": "pkg:servicenow/demo_sidebar@0.0.1?sys_scope_id=ee867cbf74d64f329d18545dd7592b7d",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/demo_sidebar@0.0.1?sys_scope_id=ee867cbf74d64f329d18545dd7592b7d"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/demo_sidebar@0.0.1?sys_scope_id=ee867cbf74d64f329d18545dd7592b7d"
+    }
+  ]
+}]]&gt;&lt;/content&gt;&lt;external_source&gt;false&lt;/external_source&gt;&lt;path&gt;x_2342387_sidebar/demo_sidebar/0.0.1/bom.json&lt;/path&gt;&lt;sys_class_name&gt;sys_module&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-10 00:55:56&lt;/sys_created_on&gt;&lt;sys_id&gt;518a054cf9284e51872a910c6864282d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;x_2342387_sidebar/demo_sidebar/0.0.1/bom.json&lt;/sys_name&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_module_518a054cf9284e51872a910c6864282d&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-10 00:55:56&lt;/sys_updated_on&gt;&lt;/sys_module&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-24243287</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bbce26c87359975095fbf8ec4ab8b7e4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194baf00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar/demo_sidebar/0.0.1/bom.json</target_name>
+<type>EcmaScript Module</type>
+<update_domain>global</update_domain>
+<update_guid/>
+<update_guid_history/>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_policy_956101cfaf0841d4a7abcd64d1e73275</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_policy"&gt;&lt;sys_ui_policy action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;conditions table="x_2342387_sidebar_demo"&gt;layout=scenario_flow&lt;item display_value="Scenario flow" endquery="false" field="layout" goto="false" newquery="false" operator="=" or="false" value="scenario_flow"/&gt;&lt;/conditions&gt;&lt;description/&gt;&lt;global&gt;true&lt;/global&gt;&lt;inherit&gt;false&lt;/inherit&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;model_id/&gt;&lt;model_table/&gt;&lt;on_load&gt;true&lt;/on_load&gt;&lt;order&gt;100&lt;/order&gt;&lt;reverse_if_false&gt;true&lt;/reverse_if_false&gt;&lt;run_scripts&gt;true&lt;/run_scripts&gt;&lt;script_false&gt;&lt;![CDATA[function onCondition() {
+		g_form.setSectionDisplay('persona_card', true)
+	}]]&gt;&lt;/script_false&gt;&lt;script_true&gt;&lt;![CDATA[function onCondition() {
+		g_form.setSectionDisplay('persona_card', false)
+	}]]&gt;&lt;/script_true&gt;&lt;set_values/&gt;&lt;short_description&gt;Hide out the persona tab for a scenario flow&lt;/short_description&gt;&lt;sys_class_name&gt;sys_ui_policy&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-16 22:59:13&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;956101cfaf0841d4a7abcd64d1e73275&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Hide out the persona tab for a scenario flow&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_policy_956101cfaf0841d4a7abcd64d1e73275&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-16 22:59:13&lt;/sys_updated_on&gt;&lt;table&gt;x_2342387_sidebar_demo&lt;/table&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_ui_policy&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1667073007</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bbce26c87359975095fbf8ec4ab8b7e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bd900000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Hide out the persona tab for a scenario flow</target_name>
+<type>UI Policy</type>
+<update_domain>global</update_domain>
+<update_guid>273e0acc2355975031a9d6b0364c1cf4</update_guid>
+<update_guid_history>273e0acc2355975031a9d6b0364c1cf4:0,1a4d4a4ca45597503df3107fd85c2988:-1933026953</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_widget_e947f0b3bace4f0ca9c4b69e25940f32</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sp_widget"&gt;&lt;sp_widget action="INSERT_OR_UPDATE"&gt;&lt;category&gt;custom&lt;/category&gt;&lt;client_script&gt;&lt;![CDATA[api.controller = function () {}
+]]&gt;&lt;/client_script&gt;&lt;controller_as&gt;widget_controller&lt;/controller_as&gt;&lt;css&gt;.sidebar {
+	--foreground_color: #000000;
+	--background_color: #FFFFFF;
+	--spacing: 16px;
+
+	box-sizing: border-box;
+	padding: var(--spacing);
+	font-family: monospace;
+	color: var(--foreground_color);
+	background: var(--background_color);
+	overflow-wrap: anywhere;
+}
+
+.sidebar img {
+	display: block;
+	max-width: 100%;
+	margin-bottom: var(--spacing);
+}
+
+.customer_logo {
+	max-height: 48px;
+}
+
+.persona_photo {
+	width: 120px;
+	height: 120px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.sidebar h1 {
+	margin: 0 0 4px;
+	font-size: 2rem;
+}
+
+.sidebar p {
+	margin: 0 0 var(--spacing);
+}
+
+.flow_steps {
+	margin: 0;
+	padding-left: 5ch;
+	border-left: 2px solid var(--foreground_color);
+}
+
+.flow_steps li {
+	padding-bottom: var(--spacing);
+}
+
+.flow_steps strong,
+.flow_steps span {
+	display: block;
+}
+&lt;/css&gt;&lt;data_table&gt;sp_instance&lt;/data_table&gt;&lt;demo_data/&gt;&lt;description/&gt;&lt;docs/&gt;&lt;field_list/&gt;&lt;has_preview&gt;false&lt;/has_preview&gt;&lt;id&gt;x_2342387_sidebar_widget&lt;/id&gt;&lt;internal&gt;false&lt;/internal&gt;&lt;link&gt;&lt;![CDATA[function link(scope, element, attrs, controller) {
+}]]&gt;&lt;/link&gt;&lt;name&gt;Demo Sidebar&lt;/name&gt;&lt;option_schema/&gt;&lt;public&gt;false&lt;/public&gt;&lt;roles&gt;x_2342387_sidebar.demo_user&lt;/roles&gt;&lt;script&gt;&lt;![CDATA[(function () {
+	var ATTACHMENT_URL_PREFIX = '/sys_attachment.do?sys_id='
+	var MAXIMUM_STEP_COUNT = 30
+	var MAXIMUM_FIELD_LENGTH = 80
+	var DEFAULT_ICON = 'document'
+
+	// Font Awesome 4.7 classes. The instance already serves the font.
+	// The keys are the names a consultant types in the Icon position.
+	var ICON_CLASS_BY_NAME = {
+		document: 'fa-file-text-o',
+		user: 'fa-user',
+		check: 'fa-check',
+		cart: 'fa-shopping-cart',
+		ticket: 'fa-ticket',
+		truck: 'fa-truck'
+	}
+
+	// Returns the value as text. A missing value becomes an empty string.
+	function to_text(value) {
+		return String(value || '')
+	}
+
+	// Returns a field as plain text that fits the sidebar.
+	function clean_field(raw_text) {
+		var trimmed_text = to_text(raw_text).trim()
+		return trimmed_text.substring(0, MAXIMUM_FIELD_LENGTH)
+	}
+
+	// Returns the download address for the attachment stored in a field,
+	// or an empty string when the field holds none. The id is encoded so
+	// an odd stored value cannot change the address.
+	function read_attachment_url(record, field_name) {
+		var stored_value = record.getValue(field_name)
+		if (!stored_value)
+			return ''
+		return ATTACHMENT_URL_PREFIX + encodeURIComponent(stored_value)
+	}
+
+	// One line is "Step name | Actor | Role note | Icon". A line without
+	// a step name is skipped, so one bad line cannot break the page.
+	function parse_flow_step(line) {
+		var fields = line.split('|')
+		var step_name = clean_field(fields[0])
+		if (step_name === '')
+			return null
+
+		var requested_icon_name = clean_field(fields[3]).toLowerCase()
+		var icon_class = ICON_CLASS_BY_NAME[DEFAULT_ICON]
+
+		// An inherited name such as "constructor" must not count.
+		if (ICON_CLASS_BY_NAME.hasOwnProperty(requested_icon_name))
+			icon_class = ICON_CLASS_BY_NAME[requested_icon_name]
+
+		return {
+			step_name: step_name,
+			actor: clean_field(fields[1]),
+			role_note: clean_field(fields[2]),
+			icon_class: icon_class
+		}
+	}
+
+	// Returns the clean steps, capped so the sidebar stays short.
+	function parse_flow_steps(flow_steps_text) {
+		var steps = []
+		var lines = to_text(flow_steps_text).split(/\r?\n/)
+		for (var index = 0; index &lt; lines.length; index++) {
+			if (steps.length &gt;= MAXIMUM_STEP_COUNT)
+				break
+
+			var step = parse_flow_step(lines[index])
+			if (step !== null)
+				steps.push(step)
+		}
+		return steps
+	}
+
+	// Deny by default: the page shows this message unless the checks
+	// below pass.
+	data.error_message = 'This demo is not available.'
+
+	// Refuses an empty parameter. The lookup below decides whether any
+	// other value is a real demo.
+	var demo_record_identifier = to_text($sp.getParameter('demo'))
+	if (demo_record_identifier === '')
+		return
+
+	// GlideRecordSecure applies the ACLs, so a user without demo_user
+	// gets nothing. The table name is the same as TABLE_NAME in
+	// names.ts. The SDK copies this file as text into the widget, so it
+	// keeps its own copy.
+	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
+	var is_found = demo_record.get(demo_record_identifier)
+	if (!is_found)
+		return
+
+	// An inactive demo is treated as missing, so a retired demo does not
+	// show.
+	var is_active = demo_record.getValue('active') === '1'
+	if (!is_active)
+		return
+
+	data.layout = demo_record.getValue('layout')
+	data.customer_name = demo_record.getValue('customer_name')
+	data.customer_logo_url = read_attachment_url(demo_record,
+		'customer_logo')
+
+	data.persona_name = demo_record.getValue('persona_name')
+	data.persona_role = demo_record.getValue('persona_role')
+	data.persona_photo_url = read_attachment_url(demo_record,
+		'persona_photo')
+
+	data.scenario_title = demo_record.getValue('scenario_title')
+	data.scenario_subtitle = demo_record.getValue('scenario_subtitle')
+	data.flow_steps = parse_flow_steps(demo_record.getValue('flow_steps'))
+
+	data.error_message = ''
+})()
+]]&gt;&lt;/script&gt;&lt;servicenow&gt;false&lt;/servicenow&gt;&lt;sys_class_name&gt;sp_widget&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-10 00:55:56&lt;/sys_created_on&gt;&lt;sys_id&gt;e947f0b3bace4f0ca9c4b69e25940f32&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;Demo Sidebar&lt;/sys_name&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sp_widget_e947f0b3bace4f0ca9c4b69e25940f32&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-10 00:55:56&lt;/sys_updated_on&gt;&lt;template&gt;&lt;![CDATA[&lt;div class="sidebar"&gt;
+	&lt;p ng-if="widget_controller.data.error_message" class="error_message"&gt;
+		{{widget_controller.data.error_message}}
+	&lt;/p&gt;
+
+	&lt;img ng-if="widget_controller.data.customer_logo_url" class="customer_logo" ng-src="{{widget_controller.data.customer_logo_url}}" alt="{{widget_controller.data.customer_name}} logo"&gt;
+	&lt;p ng-if="widget_controller.data.customer_name &amp;&amp; !widget_controller.data.customer_logo_url"&gt;
+		&lt;strong&gt;
+			{{widget_controller.data.customer_name}}
+		&lt;/strong&gt;
+	&lt;/p&gt;
+
+	&lt;section ng-if="widget_controller.data.layout === 'persona_card'"&gt;
+		&lt;img ng-if="widget_controller.data.persona_photo_url" class="persona_photo" ng-src="{{widget_controller.data.persona_photo_url}}" alt="{{widget_controller.data.persona_name}}"&gt;
+		&lt;h1&gt;
+			{{widget_controller.data.persona_name}}
+		&lt;/h1&gt;
+		&lt;p&gt;
+			{{widget_controller.data.persona_role}}
+		&lt;/p&gt;
+	&lt;/section&gt;
+	&lt;section ng-if="widget_controller.data.layout === 'scenario_flow'"&gt;
+		&lt;h1&gt;
+			{{widget_controller.data.scenario_title}}
+		&lt;/h1&gt;
+		&lt;p&gt;
+			{{widget_controller.data.scenario_subtitle}}
+		&lt;/p&gt;
+		&lt;ol class="flow_steps"&gt;
+			&lt;li ng-repeat="step in widget_controller.data.flow_steps track by $index"&gt;
+				&lt;strong&gt;
+					&lt;i class="fa fa-fw"
+						ng-class="step.icon_class"
+						aria-hidden="true"&gt;&lt;/i&gt;
+					{{step.step_name}}
+				&lt;/strong&gt;
+				&lt;span&gt;
+					{{step.actor}}
+				&lt;/span&gt;
+				&lt;span&gt;
+					{{step.role_note}}
+				&lt;/span&gt;
+			&lt;/li&gt;
+		&lt;/ol&gt;
+	&lt;/section&gt;
+&lt;/div&gt;
+]]&gt;&lt;/template&gt;&lt;/sp_widget&gt;&lt;/record_update&gt;</payload>
+<payload_hash>-1362143484</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bfce26c87359975095fbf8ec4ab8b7db</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bbad0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Demo Sidebar</target_name>
+<type>Widget</type>
+<update_domain>global</update_domain>
+<update_guid>3ebd4ddbffc5135073ed6168416b3fb6</update_guid>
+<update_guid_history>3ebd4ddbffc5135073ed6168416b3fb6:0,bb4ba05bcac11350ed6f5c37a628cfc4:0,70c8d04f2e059f103dc38440ffee643c:0,c156580bf7059f1039f09671cb56c4d4:0,a31d8812574d1b1006de74eeb520ed94:0,b979009a940d1b1095e7579a80b92ee3:0,79f16c465b81d7108ecb974172bfc3d5:0,b3455339f74997103a1d6873c980dfef:0,933f4f3d24099710f11238063010dfe9:0,250f073d07099710d0676d03027960a5:0,638ec3f9450997109cb8286ae6a11bb2:0,521ec3b9da099710d60f3875707a829e:0,dfeccff53a0997108059b41cb8702cbd:0,929c83f5b80997107d72e2c1524a199f:0,6e4cc7b5870997102bf37d9639ef5d32:0,217b0f35840997109d04028dbd367f38:0,7e904371e7c597108dd8e1ffddb6fe2d:0,d0e73e312f8597107802e6601fcd081c:0,979aeef5de059710a89124b0b22e5f17:0,6bd4ae3d70c197106b48dd4e4ef6e9c2:0,d2c4223dc2c1971000b50ac02b0e97a0:753574382,941cc221de051710b3c45f7e29d1e292:461452591</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_scenario_title</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="scenario_title" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Scenario title</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>scenario_title</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="String">string</internal_type><mandatory>false</mandatory><max_length>80</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>62d42e3d73c1971095fbf8ec4ab8b7c1</sys_id><sys_name>Scenario title</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_scenario_title</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-848717055</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bfce26c87359975095fbf8ec4ab8b7e0</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9870000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Scenario title</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>a7d4ae3d40c19710f81ac3f983392a96</update_guid>
+<update_guid_history>a7d4ae3d40c19710f81ac3f983392a96:0,74c46ef9d9c197104e4964b10294fff7:90753973,941cc2211c051710fe258057048a2152:0,941cc2210e051710006e735d396e274b:-157372071</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_8bcbeef036af4f37b30c713be4594b53</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Delete demo sidebars</description><local_or_existing>Existing</local_or_existing><name>x_2342387_sidebar_demo</name><operation display_value="delete">delete</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>8bcbeef036af4f37b30c713be4594b53</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_security_acl_8bcbeef036af4f37b30c713be4594b53</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>1570422038</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bfce26c87359975095fbf8ec4ab8b7e5</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb5e0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>bbd4ae3dccc19710994ad299b8974ae0</update_guid>
+<update_guid_history>bbd4ae3dccc19710994ad299b8974ae0:0,1fb4eaf9a8c1971092be7100e27f8e71:1577775754,901cc221f80517109daf3ffd929a88a9:407654149</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_2017f7f1215047269a7e0932c2f93a1b</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Can read demo sidebars and open the sidebar page.</description><elevated_privilege>false</elevated_privilege><federated_id>Ce2pHJZZMgNpF4ruLz7ZOi4BAj1coFgQ+jCJ011cfsM=</federated_id><grantable>true</grantable><includes_roles/><name>x_2342387_sidebar.demo_user</name><scoped_admin>false</scoped_admin><suffix>demo_user</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 11:26:47</sys_created_on><sys_id>2017f7f1215047269a7e0932c2f93a1b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar.demo_user</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_user_role_2017f7f1215047269a7e0932c2f93a1b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 11:26:47</sys_updated_on></sys_user_role></record_update>]]></payload>
+<payload_hash>-1640134044</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>bfce26c87359975095fbf8ec4ab8b7ea</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bcd00000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar.demo_user</target_name>
+<type>Role</type>
+<update_domain>global</update_domain>
+<update_guid>6045f88a4c05d710032c1b47b8c32369</update_guid>
+<update_guid_history>6045f88a4c05d710032c1b47b8c32369:0,6914380a2c05d71044ad3057b4d4bc0a:-327315240,c0e4ee3defc197103974d539a6e9a5bb:0,c2c4eef995c19710724ab5dd9dbb16c8:-327315240,681cc2211b0517104f5d89d2944fa8ea:-562196095</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_app_application_6484bd24293b454b9badf03b2bd72aaa</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_application"><sys_app_application action="INSERT_OR_UPDATE"><active>true</active><category/><description/><device_type>browser</device_type><hint>Customer demos for the sidebar page</hint><name/><order>100</order><roles>x_2342387_sidebar.demo_user</roles><sys_class_name>sys_app_application</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 22:13:43</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6484bd24293b454b9badf03b2bd72aaa</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Demo Sidebar</sys_name><sys_overrides/><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_app_application_6484bd24293b454b9badf03b2bd72aaa</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 22:13:43</sys_updated_on><title>Demo Sidebar</title><view_name/></sys_app_application></record_update>]]></payload>
+<payload_hash>-1458810266</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f3ce26c87359975095fbf8ec4ab8b7dc</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bcf90000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Demo Sidebar</target_name>
+<type>Application Menu</type>
+<update_domain>global</update_domain>
+<update_guid>15598b0618451b10745daabed0f12a79</update_guid>
+<update_guid_history>15598b0618451b10745daabed0f12a79:-1517198146</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_active_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="active" label="Active" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>active</element><help/><hint/><label>Active</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Active</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>3ad42e3d73c1971095fbf8ec4ab8b7d9</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Active</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_active_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>302337487</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f3ce26c87359975095fbf8ec4ab8b7e1</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9690000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Active</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>47d46e3d17c197105fdb4cb7b88baa98</update_guid>
+<update_guid_history>47d46e3d17c197105fdb4cb7b88baa98:0,90c42ef918c19710dca15c4e83cb21da:-1173761537,fb0c4221c2051710cc3d35ca2e713fe3:0,230c4221da051710c3caf8f6f077edba:302337487</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_bf1578367e374f76bb77162ac2c27de2</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Create demo sidebars</description><local_or_existing>Existing</local_or_existing><name>x_2342387_sidebar_demo</name><operation display_value="create">create</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_id>bf1578367e374f76bb77162ac2c27de2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_security_acl_bf1578367e374f76bb77162ac2c27de2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+<payload_hash>-1976084535</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f3ce26c87359975095fbf8ec4ab8b7e6</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb6c0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo</target_name>
+<type>Access Control</type>
+<update_domain>global</update_domain>
+<update_guid>3fd4ae3db0c19710bcc8cfa2412161e6</update_guid>
+<update_guid_history>3fd4ae3db0c19710bcc8cfa2412161e6:0,67b4eaf9f3c197103a2a27189643dc9f:-1968730819,a81cc22176051710e3d4f4c2716bd9bb:1256771316</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_user_role_47c11385b00047ba872dc88ca1888a5a</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role"><sys_user_role action="INSERT_OR_UPDATE"><assignable_by/><can_delegate>true</can_delegate><description>Can create, edit and delete demo sidebars. Includes demo_user.</description><elevated_privilege>false</elevated_privilege><federated_id>5BYXzg0bmGkQNsZkitSyYelLRrJiLIj8gysGrI3C5uo=</federated_id><grantable>true</grantable><includes_roles/><name>x_2342387_sidebar.demo_maintainer</name><scoped_admin>false</scoped_admin><suffix>demo_maintainer</suffix><sys_class_name>sys_user_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:57</sys_created_on><sys_id>47c11385b00047ba872dc88ca1888a5a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar.demo_maintainer</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_user_role_47c11385b00047ba872dc88ca1888a5a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:57</sys_updated_on></sys_user_role></record_update>]]></payload>
+<payload_hash>-1201949705</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f3ce26c87359975095fbf8ec4ab8b7eb</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bbbd0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar.demo_maintainer</target_name>
+<type>Role</type>
+<update_domain>global</update_domain>
+<update_guid>80e4ee3df5c197104e119c1c9a8767c8</update_guid>
+<update_guid_history>80e4ee3df5c197104e119c1c9a8767c8:0,8ac4223db4c19710f3298611fa31cd39:2037899011,a41cc221ec051710d77f3c8bd06f38f7:-248982379</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_db_object_e2d42e3d73c1971095fbf8ec4ab8b748</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access>package_private</access><actions_access>false</actions_access><alter_access>false</alter_access><caller_access/><client_scripts_access>false</client_scripts_access><configuration_access>false</configuration_access><create_access>false</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_data_interface>false</is_data_interface><is_df_table>false</is_df_table><is_extendable>false</is_extendable><label>Demo Sidebar</label><live_feed_enabled>false</live_feed_enabled><name>x_2342387_sidebar_demo</name><number_ref/><provider_class/><read_access>false</read_access><scriptable_table>false</scriptable_table><super_class/><sys_class_name>sys_db_object</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>e2d42e3d73c1971095fbf8ec4ab8b748</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Sidebar Demo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_db_object_e2d42e3d73c1971095fbf8ec4ab8b748</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><update_access>false</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+<payload_hash>861208700</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f7ce26c87359975095fbf8ec4ab8b7dd</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9330000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Table</type>
+<update_domain>global</update_domain>
+<update_guid/>
+<update_guid_history/>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_layout_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="layout" label="Layout" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>layout</element><help/><hint/><label>Layout</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Layouts</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:51</sys_created_on><sys_id>26d42e3d73c1971095fbf8ec4ab8b7a7</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Layout</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_layout_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:51</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>-689141806</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f7ce26c87359975095fbf8ec4ab8b7e2</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b8b40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Layout</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>cbd46e3d58c197109753c62d58a8f6b7</update_guid>
+<update_guid_history>cbd46e3d58c197109753c62d58a8f6b7:0,4cc42ef9f0c19710519d5d1331b6e46b:-461755998,7b0c8221df051710180a3c5f37d79e0b:0,f30c8221e80517103ae971d21498c307:-689141806</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_security_acl_role_ce89c66b402b4a9cb9cc0aa4b97ce789</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 11:26:45</sys_created_on><sys_id>ce89c66b402b4a9cb9cc0aa4b97ce789</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_user</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_security_acl display_value="x_2342387_sidebar_demo">e9f5ce8e2bae4c1a8ec57a2faf63d1f8</sys_security_acl><sys_update_name>sys_security_acl_role_ce89c66b402b4a9cb9cc0aa4b97ce789</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 11:26:45</sys_updated_on><sys_user_role display_value="x_2342387_sidebar.demo_user" name="x_2342387_sidebar.demo_user">2017f7f1215047269a7e0932c2f93a1b</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+<payload_hash>-41507047</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>f7ce26c87359975095fbf8ec4ab8b7e7</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bcb50000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>x_2342387_sidebar_demo.x_2342387_sidebar.demo_user</target_name>
+<type>Access Roles</type>
+<update_domain>global</update_domain>
+<update_guid>9c45b88af905d7100e98c99e55dd3fef</update_guid>
+<update_guid_history>9c45b88af905d7100e98c99e55dd3fef:0,3814f40a5f05d710f2f0d6e1b640a519:1575886323,3fd4ee3d2bc1971066baad0d319fbb10:0,e3b4eaf9a3c19710a38f6181df3fffac:-749148098,281cc221ad051710746eb911d09b6ad7:-1497258774</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_column_989c512e00814213ac48df6bd548cb28</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_column"><sp_column action="INSERT_OR_UPDATE"><aria_label/><class_name/><order>1</order><semantic_tag/><size>12</size><size_lg/><size_sm/><size_xs/><sp_row display_value="1">76ebb17e01d34e58b399cbc0c59f769b</sp_row><sys_class_name>sp_column</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:55</sys_created_on><sys_id>989c512e00814213ac48df6bd548cb28</sys_id><sys_mod_count>0</sys_mod_count><sys_name>1</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sp_column_989c512e00814213ac48df6bd548cb28</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:55</sys_updated_on></sp_column></record_update>]]></payload>
+<payload_hash>-1557588798</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>fbce26c87359975095fbf8ec4ab8b7d9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba830000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>1</target_name>
+<type>Column</type>
+<update_domain>global</update_domain>
+<update_guid>a7d4ae3dbbc197104a88e394bf851d9c</update_guid>
+<update_guid_history>a7d4ae3dbbc197104a88e394bf851d9c:0,ddc4aef95ec197104674cf24c9c04b5f:-526312173,d01cc22142051710331484bd6eaaa059:-409263731</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_flow_steps</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="flow_steps" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Flow steps</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>flow_steps</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="">multi_two_lines</internal_type><mandatory>false</mandatory><max_length>4000</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>2ed42e3d73c1971095fbf8ec4ab8b7d4</sys_id><sys_name>Flow steps</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_flow_steps</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-400588193</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>fbce26c87359975095fbf8ec4ab8b7de</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b95b0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Flow steps</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>1fd4ae3db4c19710945df54cebe14c30</update_guid>
+<update_guid_history>1fd4ae3db4c19710945df54cebe14c30:0,f8c46ef985c19710caef5ff3dd97a8a5:1563933227,c81c822160051710eb8a819a4fab25bb:0,c81c8221a5051710432d9fe07692bcb4:324171012</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_documentation_x_2342387_sidebar_demo_scenario_subtitle_en</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_documentation element="scenario_subtitle" label="Scenario subtitle" language="en" table="x_2342387_sidebar_demo"><sys_documentation action="INSERT_OR_UPDATE"><element>scenario_subtitle</element><help/><hint/><label>Scenario subtitle</label><language>en</language><name>x_2342387_sidebar_demo</name><plural>Scenario subtitles</plural><sys_class_name>sys_documentation</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>26d42e3d73c1971095fbf8ec4ab8b7d2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Scenario subtitle</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_documentation_x_2342387_sidebar_demo_scenario_subtitle_en</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><url/><url_target/></sys_documentation></sys_documentation></record_update>]]></payload>
+<payload_hash>1272684608</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>fbce26c87359975095fbf8ec4ab8b7e3</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194b9400000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Scenario subtitle</target_name>
+<type>Field Label</type>
+<update_domain>global</update_domain>
+<update_guid>5bd46e3d1bc19710a484cedbac201def</update_guid>
+<update_guid_history>5bd46e3d1bc19710a484cedbac201def:0,88c42ef9dec19710483829e6f6d35abb:2114757072,730c8221c205171092091ef1aa300933:0,fb0c82213005171062385b253688492e:1272684608</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_form_sections_798f2a7569864f449686be9c5736b84e</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_form_sections form_id="798f2a7569864f449686be9c5736b84e" sys_domain="global" table="x_2342387_sidebar_demo" version="3"><sys_ui_form_section action="INSERT_OR_UPDATE"><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>e3c6fe6b850a4e0bac9d20a2e3a40920</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_2342387_sidebar_demo" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">798f2a7569864f449686be9c5736b84e</sys_ui_form><sys_ui_section caption="Customer" display_value="Customer" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">579c32467b1c41a898917391575b9868</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>09007503d39f4744be4d1ed5d75352ec</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_2342387_sidebar_demo" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">798f2a7569864f449686be9c5736b84e</sys_ui_form><sys_ui_section caption="Persona card" display_value="Persona card" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">51828db6b61d45a4ba1a3695b41d04ee</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on></sys_ui_form_section><sys_ui_form_section action="INSERT_OR_UPDATE"><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>42d70090f3d44ed3b7435c47d78cf606</sys_id><sys_mod_count>0</sys_mod_count><sys_overrides/><sys_ui_form display_value="x_2342387_sidebar_demo" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">798f2a7569864f449686be9c5736b84e</sys_ui_form><sys_ui_section caption="Scenario flow" display_value="Scenario flow" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">fc3c25f3a8094e539e1e7bf6d9fade1a</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on></sys_ui_form_section><sys_ui_form action="INSERT_OR_UPDATE"><name>x_2342387_sidebar_demo</name><roles/><sys_class_name>sys_ui_form</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>798f2a7569864f449686be9c5736b84e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_overrides/><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_ui_form_sections_798f2a7569864f449686be9c5736b84e</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><sys_user/><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_form></sys_ui_form_sections></record_update>]]></payload>
+<payload_hash>488506642</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>fbce26c87359975095fbf8ec4ab8b7e8</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb500000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Form Sections</type>
+<update_domain>global</update_domain>
+<update_guid>77d4ee3dd9c197100b1d18c16b34325c</update_guid>
+<update_guid_history>77d4ee3dd9c197100b1d18c16b34325c:0,33b42ef94ec19710bd9f18325abc8c00:1393096738,85a1b131d68d571048e46e1b9520bc84:0,c2cce1f5d44d5710f7470bd08f39687f:1471189429</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sp_portal_3744857c5d0a46a5b02aac1d4a81771f</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sp_portal"><sp_portal action="INSERT_OR_UPDATE"><alternate_portal/><communication_channels/><css_variables/><dark_theme/><default>false</default><embeddable_macroponents/><enable_ais>false</enable_ais><enable_certificate_based_authentication>false</enable_certificate_based_authentication><enable_embeddables>false</enable_embeddables><enable_favorites>false</enable_favorites><hide_portal_name>false</hide_portal_name><homepage display_value="x_2342387_sidebar_home">d53f2d86f191432dab7478685218d54d</homepage><icon/><inactive>false</inactive><kb_knowledge_base/><kb_knowledge_page/><login_page/><logo/><logo_alt_text/><notfound_page/><quick_start_config/><rtl_enabled>false</rtl_enabled><sc_catalog/><sc_catalog_page/><sc_category_page/><search_application/><search_results_configuration/><sp_chat_queue/><sp_rectangle_menu/><sys_class_name>sp_portal</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:55</sys_created_on><sys_id>3744857c5d0a46a5b02aac1d4a81771f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Demo Sidebar</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sp_portal_3744857c5d0a46a5b02aac1d4a81771f</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:55</sys_updated_on><theme display_value="Demo Sidebar Theme">25fec2088c3f46d59f6fdb09e81fd943</theme><title>Demo Sidebar</title><ts_index_group/><url_suffix>x_2342387_sidebar</url_suffix></sp_portal><sys_translated_text action="delete_multiple" query="documentkey=3744857c5d0a46a5b02aac1d4a81771f"/></record_update>]]></payload>
+<payload_hash>-1168712892</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>ffce26c87359975095fbf8ec4ab8b7da</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba470000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>Demo Sidebar</target_name>
+<type>Service Portal</type>
+<update_domain>global</update_domain>
+<update_guid>e3d4ae3d68c197108d24d01117ee64b2</update_guid>
+<update_guid_history>e3d4ae3d68c197108d24d01117ee64b2:0,c6c4eef921c19710c82742e8a16e03fb:-2103661800,4ec4eef995c19710c53cd0a4210951dc:0,541cc221530517103ae931ba9c96ed80:80266670</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_dictionary_x_2342387_sidebar_demo_persona_photo</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_dictionary action="INSERT_OR_UPDATE" element="persona_photo" table="x_2342387_sidebar_demo"><active>true</active><array>false</array><attributes/><audit>false</audit><calculation/><choice/><choice_field/><choice_table/><column_label>Persona photo</column_label><comments/><create_roles/><default_value/><defaultsort/><delete_roles/><dependent/><dependent_on_field/><display>false</display><dynamic_creation>false</dynamic_creation><dynamic_creation_script/><dynamic_default_value/><dynamic_ref_qual/><element>persona_photo</element><element_reference>false</element_reference><foreign_database/><formula/><function_definition/><function_field>false</function_field><internal_type display_value="">user_image</internal_type><mandatory>false</mandatory><max_length>40</max_length><name>x_2342387_sidebar_demo</name><next_element/><primary>false</primary><read_only>false</read_only><read_only_option/><read_roles/><reference/><reference_cascade_rule/><reference_floats>false</reference_floats><reference_key/><reference_qual/><reference_qual_condition/><reference_type/><spell_check>false</spell_check><staged>false</staged><sys_class_name>sys_dictionary</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:52</sys_created_on><sys_id>e6d42e3d73c1971095fbf8ec4ab8b7bd</sys_id><sys_name>Persona photo</sys_name><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_dictionary_x_2342387_sidebar_demo_persona_photo</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:52</sys_updated_on><table_reference>false</table_reference><text_index>false</text_index><unique>false</unique><use_dependent_field>false</use_dependent_field><use_dynamic_default>false</use_dynamic_default><use_reference_qualifier>simple</use_reference_qualifier><virtual>false</virtual><virtual_type>script</virtual_type><widget/><write_roles/><xml_view>false</xml_view></sys_dictionary></record_update>]]></payload>
+<payload_hash>-1357536288</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>ffce26c87359975095fbf8ec4ab8b7df</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194ba0a0000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar.Persona photo</target_name>
+<type>Dictionary</type>
+<update_domain>global</update_domain>
+<update_guid>2fd4ae3dbcc197102b176b832a90cd75</update_guid>
+<update_guid_history>2fd4ae3dbcc197102b176b832a90cd75:0,d8c46ef9c8c19710df9dd380ea7cbc0b:-981578157,89cc61f5834d5710ba65042ff27cc697:0,4c1cc221c1051710db1015a646a0fd13:0,441cc221dc05171074cd3193b6a7550c:627621850</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_module_52c0ddb0b5ab44e59f2819c53548bf24</name>
+<payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="sys_module"&gt;&lt;sys_module action="INSERT_OR_UPDATE"&gt;&lt;content&gt;&lt;![CDATA[{
+  "name": "demo_sidebar",
+  "version": "0.0.1",
+  "description": "",
+  "license": "UNLICENSED",
+  "imports": {
+    "#now:*": "./@types/servicenow/fluent/*/index.js"
+  },
+  "scripts": {
+    "build": "now-sdk build",
+    "deploy": "now-sdk install",
+    "transform": "now-sdk transform",
+    "types": "now-sdk dependencies"
+  },
+  "devDependencies": {
+    "@servicenow/sdk": "4.14.4",
+    "@servicenow/glide": "27.0.5"
+  }
+}]]&gt;&lt;/content&gt;&lt;external_source&gt;false&lt;/external_source&gt;&lt;path&gt;x_2342387_sidebar/demo_sidebar/0.0.1/package.json&lt;/path&gt;&lt;sys_class_name&gt;sys_module&lt;/sys_class_name&gt;&lt;sys_created_by&gt;admin&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2026-12-10 00:55:56&lt;/sys_created_on&gt;&lt;sys_id&gt;52c0ddb0b5ab44e59f2819c53548bf24&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;x_2342387_sidebar/demo_sidebar/0.0.1/package.json&lt;/sys_name&gt;&lt;sys_package display_value="Demo Sidebar" source="x_2342387_sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="Demo Sidebar"&gt;ee867cbf74d64f329d18545dd7592b7d&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_module_52c0ddb0b5ab44e59f2819c53548bf24&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;admin&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2026-12-10 00:55:56&lt;/sys_updated_on&gt;&lt;/sys_module&gt;&lt;/record_update&gt;</payload>
+<payload_hash>1357668592</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>ffce26c87359975095fbf8ec4ab8b7e4</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bb070000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table/>
+<target_name>x_2342387_sidebar/demo_sidebar/0.0.1/package.json</target_name>
+<type>EcmaScript Module</type>
+<update_domain>global</update_domain>
+<update_guid/>
+<update_guid_history/>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+<sys_update_xml action="INSERT_OR_UPDATE">
+<action>INSERT_OR_UPDATE</action>
+<application display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</application>
+<category>customer</category>
+<comments/>
+<name>sys_ui_section_51828db6b61d45a4ba1a3695b41d04ee</name>
+<payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Persona card" section_id="51828db6b61d45a4ba1a3695b41d04ee" sys_domain="global" table="x_2342387_sidebar_demo" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>persona_name</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>286b1e5401754cc4a4f2d3f110ce594b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Persona card" display_value="Persona card" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">51828db6b61d45a4ba1a3695b41d04ee</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>persona_role</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>3edca05b61144ba18fa0670a83803433</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Persona card" display_value="Persona card" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">51828db6b61d45a4ba1a3695b41d04ee</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>persona_photo</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-16 23:03:24</sys_created_on><sys_id>03b5dd63c7364bd0840ec8ca0da7d62b</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Persona card" display_value="Persona card" name="x_2342387_sidebar_demo" sys_domain="global" view="Default view">51828db6b61d45a4ba1a3695b41d04ee</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-16 23:03:24</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Persona card</caption><header>false</header><name>x_2342387_sidebar_demo</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-10 00:55:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>51828db6b61d45a4ba1a3695b41d04ee</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2342387_sidebar_demo</sys_name><sys_overrides/><sys_package display_value="Demo Sidebar" source="x_2342387_sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_package><sys_policy/><sys_scope display_value="Demo Sidebar">ee867cbf74d64f329d18545dd7592b7d</sys_scope><sys_update_name>sys_ui_section_51828db6b61d45a4ba1a3695b41d04ee</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-10 00:55:56</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+<payload_hash>-1602021969</payload_hash>
+<remote_update_set display_value="Demo Sidebar">b7ce26c87359975095fbf8ec4ab8b7d9</remote_update_set>
+<replace_on_upgrade>false</replace_on_upgrade>
+<sys_created_by>admin</sys_created_by>
+<sys_created_on>2026-12-17 01:25:41</sys_created_on>
+<sys_id>ffce26c87359975095fbf8ec4ab8b7e9</sys_id>
+<sys_mod_count>0</sys_mod_count>
+<sys_recorded_at>1a28194bae40000001</sys_recorded_at>
+<sys_updated_by>admin</sys_updated_by>
+<sys_updated_on>2026-12-17 01:25:41</sys_updated_on>
+<table>x_2342387_sidebar_demo</table>
+<target_name>Demo Sidebar</target_name>
+<type>Form Layout</type>
+<update_domain>global</update_domain>
+<update_guid>77d4ee3d20c19710926942398158986e</update_guid>
+<update_guid_history>77d4ee3d20c19710926942398158986e:0,04c42ef948c19710879a486ceb1f8a3f:1602794885,81a1b131628d5710fc88080dae0289b1:1158279443</update_guid_history>
+<update_set display_value=""/>
+<view/>
+</sys_update_xml>
+</unload>
