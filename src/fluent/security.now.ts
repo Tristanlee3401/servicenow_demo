@@ -14,7 +14,7 @@ export const demo_user = Role({
 // A maintainer contains demo_user, so nobody needs two role grants.
 export const demo_maintainer = Role({
 	name: 'x_2342387_sidebar.demo_maintainer',
-	description: 'Can create, edit and delete demo sidebars. Includes demo_user.',
+	description: 'Can create, edit and delete demo sidebars.',
 	containsRoles: [demo_user]
 })
 
