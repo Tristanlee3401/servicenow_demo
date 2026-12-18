@@ -4,8 +4,10 @@
 	var MAXIMUM_FIELD_LENGTH = 80
 	var DEFAULT_ICON = 'document'
 
-	// Font Awesome 4.7 classes. The instance already serves the font.
-	// The keys are the names a consultant types in the Icon position.
+	/*
+	 * Font Awesome 4.7 classes. The instance already serves the font.
+	 * The keys are the names a consultant types in the Icon position.
+	 */
 	var ICON_CLASS_BY_NAME = {
 		document: 'fa-file-text-o',
 		user: 'fa-user',
@@ -26,9 +28,11 @@
 		return trimmed_text.substring(0, MAXIMUM_FIELD_LENGTH)
 	}
 
-	// Returns the download address for the attachment stored in a field,
-	// or an empty string when the field holds none. The id is encoded so
-	// an odd stored value cannot change the address.
+	/*
+	 * Returns the download address for the attachment stored in a field,
+	 * or an empty string when the field holds none.
+	 * The id is encoded so an odd stored value cannot change the address.
+	 */
 	function read_attachment_url(record, field_name) {
 		var stored_value = record.getValue(field_name)
 		if (stored_value)
@@ -37,8 +41,10 @@
 		return ''
 	}
 
-	// One line is "Step name | Actor | Role note | Icon". A line without
-	// a step name is skipped, so one bad line cannot break the page.
+	/*
+	 * One line is "Step name | Actor | Role note | Icon". A line without
+	 * a step name is skipped, so one bad line cannot break the page.
+	 */
 	function parse_flow_step(line) {
 		var fields = line.split('|')
 		var step_name = clean_field(fields[0])
@@ -76,28 +82,36 @@
 		return steps
 	}
 
-	// Deny by default: the page shows this message unless the checks
-	// below pass.
+	/*
+	 * Deny by default: the page shows this message unless the checks
+	 * below pass.
+	 */
 	data.error_message = 'This demo is not available.'
 
-	// Refuses an empty parameter. The lookup below decides whether any
-	// other value is a real demo.
+	/*
+	 * Refuses an empty parameter. The lookup below decides whether any
+	 * other value is a real demo.
+	 */
 	var demo_record_identifier = to_text($sp.getParameter('demo'))
 	var is_empty = demo_record_identifier === ''
 	if (is_empty)
 		return
 
-	// GlideRecordSecure applies the ACLs, so a user without demo_user
-	// gets nothing. The table name is the same as TABLE_NAME in
-	// names.ts. The SDK copies this file as text into the widget, so it
-	// keeps its own copy.
+	/*
+	 * GlideRecordSecure applies the ACLs, so a user without demo_user
+	 * gets nothing. The table name is the same as TABLE_NAME in names.ts.
+	 * The SDK copies this file as text into the widget, so it keeps
+	 * its own copy.
+	 */
 	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
 	var is_missing = !demo_record.get(demo_record_identifier)
 	if (is_missing)
 		return
 
-	// An inactive demo is treated as missing, so a retired demo does not
-	// show.
+	/*
+	 * An inactive demo is treated as missing, so a retired demo does not
+	 * show.
+	 */
 	var is_inactive = demo_record.getValue('active') !== '1'
 	if (is_inactive)
 		return
