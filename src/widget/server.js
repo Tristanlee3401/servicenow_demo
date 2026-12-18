@@ -31,9 +31,10 @@
 	// an odd stored value cannot change the address.
 	function read_attachment_url(record, field_name) {
 		var stored_value = record.getValue(field_name)
-		if (!stored_value)
-			return ''
-		return ATTACHMENT_URL_PREFIX + encodeURIComponent(stored_value)
+		if (stored_value)
+			return ATTACHMENT_URL_PREFIX +
+				encodeURIComponent(stored_value)
+		return ''
 	}
 
 	// One line is "Step name | Actor | Role note | Icon". A line without
@@ -41,7 +42,8 @@
 	function parse_flow_step(line) {
 		var fields = line.split('|')
 		var step_name = clean_field(fields[0])
-		if (step_name === '')
+		var is_blank = step_name === ''
+		if (is_blank)
 			return null
 
 		var requested_icon_name = clean_field(fields[3]).toLowerCase()
@@ -81,7 +83,8 @@
 	// Refuses an empty parameter. The lookup below decides whether any
 	// other value is a real demo.
 	var demo_record_identifier = to_text($sp.getParameter('demo'))
-	if (demo_record_identifier === '')
+	var is_empty = demo_record_identifier === ''
+	if (is_empty)
 		return
 
 	// GlideRecordSecure applies the ACLs, so a user without demo_user
@@ -89,14 +92,14 @@
 	// names.ts. The SDK copies this file as text into the widget, so it
 	// keeps its own copy.
 	var demo_record = new GlideRecordSecure('x_2342387_sidebar_demo')
-	var is_found = demo_record.get(demo_record_identifier)
-	if (!is_found)
+	var is_missing = !demo_record.get(demo_record_identifier)
+	if (is_missing)
 		return
 
 	// An inactive demo is treated as missing, so a retired demo does not
 	// show.
-	var is_active = demo_record.getValue('active') === '1'
-	if (!is_active)
+	var is_inactive = demo_record.getValue('active') !== '1'
+	if (is_inactive)
 		return
 
 	data.layout = demo_record.getValue('layout')
