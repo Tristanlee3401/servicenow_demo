@@ -1,18 +1,43 @@
-// The sidebar portal: widget, page, theme and portal record. Widget files are in src/widget.
-// Docs: npx @servicenow/sdk explain spwidget-api (also sppage-api, sptheme-api, serviceportal-api)
+/*
+ * The sidebar portal: widget, page, theme and portal record. Widget files are
+ * in src/widget.
+ *
+ * Docs: npx @servicenow/sdk explain spwidget-api
+ * (also sppage-api, sptheme-api, serviceportal-api)
+ */
 import '@servicenow/sdk/global'
-import { SPWidget, SPPage, SPTheme, ServicePortal } from '@servicenow/sdk/core'
-import type { SPInstance, SPColumn, SPRow, SPContainer } from '@servicenow/sdk/core'
+
+import {
+	SPWidget,
+	SPPage,
+	SPTheme,
+	ServicePortal
+} from '@servicenow/sdk/core'
+
+import type {
+	SPInstance,
+	SPColumn,
+	SPRow,
+	SPContainer
+} from '@servicenow/sdk/core'
+
 import { demo_user } from './security.now'
 
-// Identifiers start with the app scope, as the SDK guide requires.
-// The widget and the page both demand demo_user, so a missing role fails at either gate.
+/*
+ * Identifiers start with the app scope, as the SDK guide requires.
+ * The widget and the page both demand demo_user, so a missing role fails
+ * at either gate.
+ */
 export const sidebar_widget = SPWidget({
 	$id: Now.ID['sidebar_widget'],
 	name: 'Demo Sidebar',
 	id: 'x_2342387_sidebar_widget',
 	controllerAs: 'widget_controller',
-	clientScript: Now.include('../widget/client.js'), // client.js is intentionally empty: the server script prepares everything the template needs.
+	/*
+	 * client.js is intentionally empty:
+	 * the server script prepares everything the template needs.
+	 */
+	clientScript: Now.include('../widget/client.js'),
 	serverScript: Now.include('../widget/server.js'),
 	htmlTemplate: Now.include('../widget/template.html'),
 	customCss: Now.include('../widget/style.css'),

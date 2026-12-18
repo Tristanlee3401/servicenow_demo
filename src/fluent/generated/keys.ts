@@ -37,6 +37,10 @@ declare global {
                         table: 'sys_ui_annotation'
                         id: 'f82f209bd4be46d38e1b335bb19e277a'
                     }
+                    icons_note: {
+                        table: 'sys_ui_annotation'
+                        id: '582e30faf5a64b07979f68d7ced22177'
+                    }
                     open_sidebar: {
                         table: 'sys_ui_action'
                         id: '9ab7f67f5a684b84ab225c68cf449121'
@@ -1156,6 +1160,28 @@ declare global {
                             value: 'persona_card'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'f574df5489df448fb5cd1a14466e5c5b'
+                        key: {
+                            sys_ui_section: {
+                                id: 'fc3c25f3a8094e539e1e7bf6d9fade1a'
+                                key: {
+                                    name: 'x_2342387_sidebar_demo'
+                                    caption: 'Scenario flow'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '582e30faf5a64b07979f68d7ced22177'
+                            position: '4'
                         }
                     },
                     {

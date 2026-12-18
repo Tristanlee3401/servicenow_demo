@@ -1,12 +1,15 @@
-// Shows only the fields of the chosen layout on the Demo Sidebar form.
-// Docs: npx @servicenow/sdk explain uipolicy-api
+/*
+ * Shows only the tabs of the chosen layout on the Demo Sidebar form.
+ * Docs: npx @servicenow/sdk explain uipolicy-api
+ */
 import '@servicenow/sdk/global'
 import { UiPolicy } from '@servicenow/sdk/core'
 import { TABLE_NAME } from './names'
 
-// The page shows one layout, so the other layout's fields only confuse.
-// A saved demo opens with the other layout hidden. A new choice undoes it.
-
+/*
+ * The page shows one layout, so the other layout's fields only confuse.
+ * A saved demo opens with the other layout hidden. A new choice undoes it.
+ */
 UiPolicy({
 	$id: Now.ID['hide_scenario_flow_policy'],
 	table: TABLE_NAME,
@@ -20,7 +23,7 @@ UiPolicy({
 		g_form.setSectionDisplay('scenario_flow', true)
 	}`,
 	global: true,
-	onLoad: true,
+	onLoad: true
 })
 
 UiPolicy({
@@ -36,5 +39,5 @@ UiPolicy({
 		g_form.setSectionDisplay('persona_card', true)
 	}`,
 	global: true,
-	onLoad: true,
+	onLoad: true
 })

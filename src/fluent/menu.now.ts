@@ -1,5 +1,7 @@
-// The Demo Sidebar entry in the All menu: opens the list of demos.
-// Consultants create a demo with the New button on that list.
+/*
+ * The Demo Sidebar entry in the All menu: opens the list of demos.
+ * Consultants create a demo with the New button on that list.
+ */
 import '@servicenow/sdk/global'
 import { ApplicationMenu, Record } from '@servicenow/sdk/core'
 import { demo_user } from './security.now'
@@ -24,5 +26,5 @@ Record({
 		name: TABLE_NAME,
 		active: true,
 		order: 100
-	},
+	}
 })

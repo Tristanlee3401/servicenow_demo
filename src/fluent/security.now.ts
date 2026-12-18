@@ -1,5 +1,7 @@
-// Roles and access rules for the Demo Sidebar table.
-// Docs: npx @servicenow/sdk explain role-api, then explain acl-api
+/*
+ * Roles and access rules for the Demo Sidebar table.
+ * Docs: npx @servicenow/sdk explain role-api, then explain acl-api
+ */
 import '@servicenow/sdk/global'
 import { Role, Acl } from '@servicenow/sdk/core'
 import { TABLE_NAME } from './names'
@@ -16,8 +18,10 @@ export const demo_maintainer = Role({
 	containsRoles: [demo_user]
 })
 
-// Admin override is on so the admin role can manage demos without holding
-// the demo roles.
+/*
+ * Admin override is on so the admin role can manage demos without holding
+ * the demo roles.
+ */
 Acl({
 	$id: Now.ID['access_control_read'],
 	type: 'record',
